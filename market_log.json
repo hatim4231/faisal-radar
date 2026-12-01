@@ -12,6 +12,16 @@
    "res": "stop",
    "ret_pct": -15.8,
    "max_pct": 9.7
+  },
+  {
+   "symbol": "LICN",
+   "D": "2026-11-30",
+   "N": "2026-12-01",
+   "entry": 1.6554,
+   "target": 1.9865,
+   "stop": 1.41,
+   "tested": false,
+   "jump_pct": 24.4
   }
  ]
 }
