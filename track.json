@@ -265,12 +265,12 @@
    "name": "PN Smart Energy Limited",
    "why": "موجة 2.71→15.40 · دعم 2.14 · اختبر 5 مرات · تماسك 23 جلسة",
    "dilution": "medium",
-   "sessions": 17,
-   "last": 2.15,
-   "last_date": "2026-12-01",
+   "sessions": 18,
+   "last": 2.1,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.4,
    "max_dd_pct": -15.8,
-   "ret_pct": -9.7,
+   "ret_pct": -11.8,
    "stop_old": 2.1186,
    "closed": null,
    "t1_date": null,
@@ -294,12 +294,12 @@
    "name": "SPRINGVIEW HOLDINGS LTD",
    "why": "موجة 2.02→5.94 · دعم 2.25 · اختبر 3 مرات · تماسك 6 جلسة",
    "dilution": "none",
-   "sessions": 17,
-   "last": 2.41,
-   "last_date": "2026-12-01",
+   "sessions": 18,
+   "last": 2.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 13.8,
    "max_dd_pct": -2.6,
-   "ret_pct": 4.3,
+   "ret_pct": 5.2,
    "stop_old": 2.2275,
    "closed": null,
    "t1_date": "2026-11-25",
@@ -323,12 +323,12 @@
    "name": "CAMP4 THERAPEUTICS CORPORATION",
    "why": "موجة 2.90→6.00 · دعم 3.48 · اختبر 2 مرات · تماسك 7 جلسة",
    "dilution": "medium",
-   "sessions": 17,
-   "last": 4.13,
-   "last_date": "2026-12-01",
+   "sessions": 18,
+   "last": 4.3,
+   "last_date": "2026-12-02",
    "max_gain_pct": 33.6,
    "max_dd_pct": -3.8,
-   "ret_pct": 11.0,
+   "ret_pct": 15.6,
    "stop_old": 3.4452,
    "closed": null,
    "t1_date": "2026-11-09",
@@ -434,16 +434,16 @@
    "name": "Yunji Inc. - American Depositor",
    "why": "موجة 1.18→6.00 · دعم 1.10 · اختبر 3 مرات · تماسك 11 جلسة",
    "dilution": "none",
-   "sessions": 16,
-   "last": 1.21,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.15,
+   "last_date": "2026-12-02",
    "stop_old": 1.089,
    "closed": null,
    "t1_date": "2026-11-12",
    "sweeps": [],
    "max_gain_pct": 21.6,
    "max_dd_pct": -11.0,
-   "ret_pct": 6.6
+   "ret_pct": 1.3
   },
   {
    "id": "abdullah:LONA:2026-11-06",
@@ -718,12 +718,12 @@
    "name": "Zhengye Biotechnology Holding L",
    "why": "RSI 52.1 · دعم 1.38 (عنه 4.0%) · منطقة الطلب 1.38–1.52",
    "dilution": "none",
-   "sessions": 16,
-   "last": 1.755,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.7313,
+   "last_date": "2026-12-02",
    "max_gain_pct": 25.0,
    "max_dd_pct": -6.2,
-   "ret_pct": 21.9
+   "ret_pct": 20.2
   },
   {
    "id": "faisal_orig:JZXN:2026-11-06",
@@ -853,12 +853,12 @@
    "name": "LQR House Inc.",
    "why": "RSI 37.4 · دعم 1.21 (عنه 20.7%) · منطقة الطلب 1.21–1.33",
    "dilution": "medium",
-   "sessions": 16,
-   "last": 1.62,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.71,
+   "last_date": "2026-12-02",
    "max_gain_pct": 40.8,
    "max_dd_pct": -3.4,
-   "ret_pct": 11.0,
+   "ret_pct": 17.1,
    "t1_date": "2026-11-16"
   },
   {
@@ -1095,12 +1095,12 @@
    "name": "Rain Enhancement Technologies H",
    "why": "موجة 0.649→1.54 · دعم 0.500 · اختبر 2 مرات · تماسك 11 جلسة",
    "dilution": "none",
-   "sessions": 16,
-   "last": 0.6971,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 0.6621,
+   "last_date": "2026-12-02",
    "max_gain_pct": 134.0,
    "max_dd_pct": -8.0,
-   "ret_pct": 39.4,
+   "ret_pct": 32.4,
    "stop_warned": "2026-11-12",
    "t1_date": "2026-11-13"
   },
@@ -1123,12 +1123,12 @@
    "name": "Chemomab Therapeutics Ltd.",
    "why": "موجة 1.36→2.88 · دعم 1.14 · اختبر 3 مرات · تماسك 5 جلسة",
    "dilution": "high",
-   "sessions": 16,
-   "last": 1.53,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.575,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.3,
    "max_dd_pct": -16.7,
-   "ret_pct": 15.9,
+   "ret_pct": 19.3,
    "t1_date": "2026-11-09"
   },
   {
@@ -1320,12 +1320,12 @@
    "name": "Orangekloud Technology Inc.",
    "why": "RSI 53.3 · دعم 0.887 (عنه 14.4%) · منطقة الطلب 0.887–0.976",
    "dilution": "none",
-   "sessions": 16,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 0.9711,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.5,
    "max_dd_pct": -13.3,
-   "ret_pct": -1.5
+   "ret_pct": -4.3
   },
   {
    "id": "abdullah:DAIC:2026-11-06",
@@ -1454,12 +1454,12 @@
    "name": "Cre8 Enterprise Limited",
    "why": "قاعدة 48 جلسة بين 2.49 و 3.11",
    "dilution": "none",
-   "sessions": 16,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": 25.2,
    "max_dd_pct": -12.0,
-   "ret_pct": -4.4,
+   "ret_pct": 0.8,
    "t1_date": "2026-11-12"
   },
   {
@@ -1524,12 +1524,12 @@
    "name": "Citius Pharmaceuticals, Inc.",
    "why": "قاعدة 10 جلسة بين 0.433 و 0.614",
    "dilution": "none",
-   "sessions": 16,
-   "last": 0.556,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 0.5502,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.7,
    "max_dd_pct": -15.4,
-   "ret_pct": 2.0
+   "ret_pct": 1.0
   },
   {
    "id": "accumulation:DAIC:2026-11-06",
@@ -2519,12 +2519,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 1.66,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 15.4,
+   "sessions": 17,
+   "last": 1.68,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 15.8,
    "max_dd_pct": -13.7,
-   "ret_pct": 13.7,
+   "ret_pct": 15.1,
    "t1_date": "2026-11-23"
   },
   {
@@ -2599,13 +2599,13 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 0.8717,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 0.8849,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
    "max_gain_pct": 57.0,
    "max_dd_pct": -8.6,
-   "ret_pct": 18.0,
+   "ret_pct": 19.8,
    "t1_date": "2026-11-24"
   },
   {
@@ -2763,13 +2763,13 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 4.615,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 4.63,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
    "max_gain_pct": 6.8,
    "max_dd_pct": -1.5,
-   "ret_pct": 0.5,
+   "ret_pct": 0.9,
    "stop_warned": "2026-11-10"
   },
   {
@@ -2964,13 +2964,13 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 5.75,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 5.87,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
    "max_gain_pct": 7.9,
    "max_dd_pct": -7.7,
-   "ret_pct": -3.4
+   "ret_pct": -1.3
   },
   {
    "id": "faisal_orig:ANGI:2026-11-06",
@@ -3363,13 +3363,13 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 8.07,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 8.2207,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
    "max_gain_pct": 0.1,
    "max_dd_pct": -6.8,
-   "ret_pct": -3.8
+   "ret_pct": -2.0
   },
   {
    "id": "abdullah:LSTA:2026-11-06",
@@ -3670,12 +3670,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 3.65,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 3.665,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.8,
    "max_dd_pct": -21.7,
-   "ret_pct": -4.7,
+   "ret_pct": -4.3,
    "t1_date": "2026-11-09"
   },
   {
@@ -3752,12 +3752,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 1.66,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 15.4,
+   "sessions": 17,
+   "last": 1.68,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 15.8,
    "max_dd_pct": -13.7,
-   "ret_pct": 13.7,
+   "ret_pct": 15.1,
    "zone_alerted": "2026-11-10",
    "t1_date": "2026-12-01"
   },
@@ -3788,13 +3788,13 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 2.16,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 2.165,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
    "max_gain_pct": 10.4,
    "max_dd_pct": -9.0,
-   "ret_pct": 1.9
+   "ret_pct": 2.1
   },
   {
    "id": "abdullah:AVX:2026-11-06",
@@ -4171,13 +4171,13 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 1.76,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.92,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-06",
-   "max_gain_pct": 9.8,
+   "max_gain_pct": 12.1,
    "max_dd_pct": -13.2,
-   "ret_pct": 1.1
+   "ret_pct": 10.3
   },
   {
    "id": "abdullah:HUIZ:2026-11-06",
@@ -4206,12 +4206,12 @@
    "accum": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 16,
-   "last": 2.245,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 2.275,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.6,
    "max_dd_pct": -13.6,
-   "ret_pct": -1.5
+   "ret_pct": -0.2
   },
   {
    "id": "abdullah:RRGB:2026-11-06",
@@ -4419,12 +4419,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 9.54,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 9.1999,
+   "last_date": "2026-12-02",
    "max_gain_pct": 46.3,
-   "max_dd_pct": -5.7,
-   "ret_pct": -2.4,
+   "max_dd_pct": -7.7,
+   "ret_pct": -5.8,
    "t1_date": "2026-11-09"
   },
   {
@@ -4454,9 +4454,9 @@
    "accum": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 16,
+   "sessions": 17,
    "last": 3.31,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 4.6,
    "max_dd_pct": -7.2,
    "ret_pct": -1.2,
@@ -4553,12 +4553,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 6.49,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 6.525,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.7,
    "max_dd_pct": -6.6,
-   "ret_pct": -2.1
+   "ret_pct": -1.6
   },
   {
    "id": "insiders:QTEX:2026-11-06",
@@ -4800,12 +4800,12 @@
    "dilution": "none",
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 16,
-   "last": 7.45,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 7.4751,
+   "last_date": "2026-12-02",
    "max_gain_pct": 31.0,
    "max_dd_pct": -0.7,
-   "ret_pct": 22.3,
+   "ret_pct": 22.7,
    "t1_date": "2026-11-09"
   },
   {
@@ -4861,12 +4861,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 5.75,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 5.87,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.9,
    "max_dd_pct": -7.7,
-   "ret_pct": -3.4,
+   "ret_pct": -1.3,
    "t1_date": "2026-11-09"
   },
   {
@@ -5014,12 +5014,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 4.64,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 30.6,
+   "sessions": 17,
+   "last": 4.57,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 31.1,
    "max_dd_pct": -11.9,
-   "ret_pct": 28.9,
+   "ret_pct": 26.9,
    "t1_date": "2026-11-24"
   },
   {
@@ -5075,12 +5075,12 @@
    "dilution": "low",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 0.925,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 0.9401,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.4,
    "max_dd_pct": -6.0,
-   "ret_pct": 10.5,
+   "ret_pct": 12.3,
    "t1_date": "2026-11-10"
   },
   {
@@ -5105,12 +5105,12 @@
    "dilution": "none",
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 16,
-   "last": 2.245,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 2.275,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.6,
    "max_dd_pct": -13.6,
-   "ret_pct": -1.5
+   "ret_pct": -0.2
   },
   {
    "id": "accumulation:ICG:2026-11-06",
@@ -5134,12 +5134,12 @@
    "dilution": "none",
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 16,
-   "last": 1.12,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 1.09,
+   "last_date": "2026-12-02",
    "max_gain_pct": 4.9,
-   "max_dd_pct": -21.1,
-   "ret_pct": -21.1,
+   "max_dd_pct": -23.2,
+   "ret_pct": -23.2,
    "t1_date": "2026-11-09"
   },
   {
@@ -5164,12 +5164,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 8.49,
-   "last_date": "2026-12-01",
+   "sessions": 17,
+   "last": 8.525,
+   "last_date": "2026-12-02",
    "max_gain_pct": 67.8,
    "max_dd_pct": -2.4,
-   "ret_pct": 62.6,
+   "ret_pct": 63.3,
    "t1_date": "2026-11-10"
   },
   {
@@ -5224,12 +5224,12 @@
    "dilution": "medium",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 16,
-   "last": 1.76,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 9.8,
+   "sessions": 17,
+   "last": 1.92,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 12.1,
    "max_dd_pct": -13.2,
-   "ret_pct": 1.1
+   "ret_pct": 10.3
   },
   {
    "id": "schools:BYAH:2026-11-06",
@@ -8235,12 +8235,12 @@
    "dilution": "medium",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 15,
-   "last": 4.13,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 4.3,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.2,
    "max_dd_pct": -14.0,
-   "ret_pct": -0.8,
+   "ret_pct": 3.2,
    "t1_date": "2026-11-10"
   },
   {
@@ -8364,12 +8364,12 @@
    "rand_p": 0.214,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 15,
-   "last": 5.34,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 5.6202,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.4,
    "max_dd_pct": -29.7,
-   "ret_pct": -8.4
+   "ret_pct": -3.6
   },
   {
    "id": "faisal_orig:IPST:2026-11-09",
@@ -8515,12 +8515,12 @@
    "accum": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 15,
-   "last": 1.755,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 1.7313,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.2,
    "max_dd_pct": -10.6,
-   "ret_pct": 16.2,
+   "ret_pct": 14.7,
    "t1_date": "2026-11-13"
   },
   {
@@ -8775,12 +8775,12 @@
    "dilution": "none",
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 15,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.3,
    "max_dd_pct": -23.1,
-   "ret_pct": -4.3,
+   "ret_pct": 1.4,
    "t1_date": "2026-11-13"
   },
   {
@@ -8945,9 +8945,9 @@
    "rand_p": 0.215,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 15,
+   "sessions": 16,
    "last": 1.18,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 0.0,
    "max_dd_pct": -27.2,
    "ret_pct": -21.9
@@ -9634,12 +9634,12 @@
    "rand_p": 0.079,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 14,
-   "last": 10.4,
-   "last_date": "2026-12-01",
+   "sessions": 15,
+   "last": 10.03,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.6,
    "max_dd_pct": -37.6,
-   "ret_pct": -30.2
+   "ret_pct": -32.6
   },
   {
    "id": "highrisk:HKIT:2026-11-10",
@@ -11019,12 +11019,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 13,
-   "last": 2.06,
-   "last_date": "2026-12-01",
+   "sessions": 14,
+   "last": 2.04,
+   "last_date": "2026-12-02",
    "max_gain_pct": 44.6,
    "max_dd_pct": -24.9,
-   "ret_pct": 16.4,
+   "ret_pct": 15.3,
    "t1_date": "2026-11-12"
   },
   {
@@ -11749,12 +11749,12 @@
    "accum": null,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 12,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 13,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": -5.8,
    "max_dd_pct": -26.4,
-   "ret_pct": -20.1
+   "ret_pct": -15.7
   },
   {
    "id": "abdullah:YHC:2026-11-12",
@@ -13270,9 +13270,9 @@
    "rand_p": 0.134,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 11,
+   "sessions": 12,
    "last": 2.1,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 132.8,
    "max_dd_pct": 12.3,
    "ret_pct": 72.1,
@@ -13703,12 +13703,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 11,
-   "last": 2.48,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 37.8,
+   "sessions": 12,
+   "last": 2.49,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 39.4,
    "max_dd_pct": -2.4,
-   "ret_pct": 33.0,
+   "ret_pct": 33.5,
    "t1_date": "2026-11-18"
   },
   {
@@ -13733,12 +13733,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 11,
-   "last": 2.48,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 37.8,
+   "sessions": 12,
+   "last": 2.49,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 39.4,
    "max_dd_pct": -2.4,
-   "ret_pct": 33.0,
+   "ret_pct": 33.5,
    "t1_date": "2026-11-19"
   },
   {
@@ -14777,12 +14777,12 @@
    "accum": null,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 10,
-   "last": 7.45,
-   "last_date": "2026-12-01",
+   "sessions": 11,
+   "last": 7.4751,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.2,
    "max_dd_pct": -0.6,
-   "ret_pct": 10.4,
+   "ret_pct": 10.7,
    "t1_date": "2026-11-17"
   },
   {
@@ -14812,14 +14812,15 @@
    "accum": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 10,
-   "last": 0.9802,
-   "last_date": "2026-12-01",
+   "sessions": 11,
+   "last": 1.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.9,
    "max_dd_pct": -30.0,
-   "ret_pct": -8.0,
+   "ret_pct": -6.1,
    "t1_date": "2026-11-18",
    "sweeps": [
+    "2026-11-24",
     "2026-11-24",
     "2026-11-24",
     "2026-11-24",
@@ -14994,14 +14995,15 @@
    "dilution": "none",
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 10,
-   "last": 0.9802,
-   "last_date": "2026-12-01",
+   "sessions": 11,
+   "last": 1.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.8,
    "max_dd_pct": -26.1,
-   "ret_pct": -3.0,
+   "ret_pct": -1.0,
    "t1_date": "2026-11-18",
    "sweeps": [
+    "2026-11-24",
     "2026-11-24",
     "2026-11-24",
     "2026-11-24",
@@ -15569,12 +15571,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 10,
-   "last": 2.29,
-   "last_date": "2026-12-01",
+   "sessions": 11,
+   "last": 2.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.4,
    "max_dd_pct": -3.2,
-   "ret_pct": 3.2
+   "ret_pct": 5.9
   },
   {
    "id": "accumulation:WYHG:2026-11-16",
@@ -16727,7 +16729,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-11-17 14:38",
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "symbol": "IFRX",
    "status": "near",
@@ -16752,13 +16754,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 20% · RSI 32.0 · دعم 1.15 (عنه 2.6%) · منطقة الطلب 1.15–1.265 · ارتكاز، Former Runner، Gap Fill",
-   "sessions": 9,
-   "last": 1.24,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.28,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-17",
    "max_gain_pct": 14.2,
    "max_dd_pct": -12.7,
-   "ret_pct": 5.1,
+   "ret_pct": 8.5,
    "stop_warned": "2026-11-20",
    "sweeps": [
     "2026-11-20",
@@ -16865,9 +16867,11 @@
     "2026-11-20",
     "2026-11-20",
     "2026-11-20",
+    "2026-11-20",
     "2026-11-20"
    ],
-   "t1_date": "2026-11-23"
+   "t1_date": "2026-11-23",
+   "closed": "2026-12-02"
   },
   {
    "id": "merged:SHIM:2026-11-17",
@@ -17228,12 +17232,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 9,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 2.007,
+   "last_date": "2026-12-02",
    "max_gain_pct": 27.9,
    "max_dd_pct": -5.6,
-   "ret_pct": 1.0,
+   "ret_pct": 1.9,
    "t1_date": "2026-11-18"
   },
   {
@@ -17242,7 +17246,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": true,
    "opened_at": "2026-11-17 17:03",
-   "result": "open",
+   "result": "expired",
    "horizon": 10,
    "symbol": "PNBK",
    "status": "near",
@@ -17269,13 +17273,14 @@
     "⚠ تحت 1$ من 36 جلسة — غالباً عنده إنذار عدم امتثال، المهلة تقريباً لين 2027-05-08 (باقي 172 يوم)"
    ],
    "why": "🎯 ثبات · أعلى 20% · RSI 50.8 · دعم 0.8 (عنه 9.2%) · منطقة الطلب 0.8–0.88 · ارتكاز، Former Runner، Gap Fill، W، تحت 1$ (امتثال)، ⚠ امتثال ناسداك\n⛔ <b>تحذير شطب عالي</b>: ⚠ تحت 1$ من 36 جلسة — غالباً عنده إنذار عدم امتثال، المهلة تقريباً لين 2027-05-08 (باقي 172 يوم)",
-   "sessions": 9,
-   "last": 0.8413,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 0.8479,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-17",
    "max_gain_pct": 0.7,
    "max_dd_pct": -8.4,
-   "ret_pct": -3.7
+   "ret_pct": -2.9,
+   "closed": "2026-12-02"
   },
   {
    "id": "merged:SNAL:2026-11-17",
@@ -17283,7 +17288,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-11-17 17:03",
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "symbol": "SNAL",
    "status": "near",
@@ -17310,14 +17315,15 @@
     "✂️ تقسيم عكسي 1:5 قبل 134 يوم"
    ],
    "why": "🚀 طيران · أعلى 20% · RSI 42.3 · دعم 1.8001 (عنه 7.2%) · منطقة الطلب 1.8001–1.9801 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 9,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 2.007,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-17",
    "max_gain_pct": 30.6,
    "max_dd_pct": -3.6,
-   "ret_pct": 3.1,
-   "t1_date": "2026-11-18"
+   "ret_pct": 4.0,
+   "t1_date": "2026-11-18",
+   "closed": "2026-12-02"
   },
   {
    "id": "faisal_orig:OMH:2026-11-17",
@@ -17560,7 +17566,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": true,
    "opened_at": "2026-11-17 21:15",
-   "result": "open",
+   "result": "expired",
    "horizon": 10,
    "symbol": "AVAT",
    "status": "near",
@@ -17588,13 +17594,14 @@
     "💀 منهار 92% من قمة السنة — خطر موت/شطب عالي جداً"
    ],
    "why": "🚀 طيران · أعلى 2% · RSI 39.1 · دعم 0.7918 (عنه 6.1%) · منطقة الطلب 0.7918–0.871 · ارتكاز، Former Runner، Gap Fill، استنفد النزول، زخم\n⛔ <b>تحذير شطب عالي</b>: تحت 1$ من 1 جلسة (الإنذار بعد 30 جلسة متتالية)، 💀 منهار 92% من قمة السنة — خطر موت/شطب عالي جداً",
-   "sessions": 9,
-   "last": 0.814,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 0.84,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-17",
    "max_gain_pct": 17.0,
    "max_dd_pct": -16.7,
-   "ret_pct": -3.1
+   "ret_pct": 0.0,
+   "closed": "2026-12-02"
   },
   {
    "id": "faisal_dev:CYCU:2026-11-17",
@@ -17740,12 +17747,12 @@
    "accum": null,
    "flag": "🇲🇾",
    "country_ar": "ماليزيا",
-   "sessions": 9,
-   "last": 7.9,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 8.25,
+   "last_date": "2026-12-02",
    "max_gain_pct": 32.0,
    "max_dd_pct": -9.6,
-   "ret_pct": 9.9,
+   "ret_pct": 14.7,
    "t1_date": "2026-11-27"
   },
   {
@@ -17770,12 +17777,12 @@
    "dilution": "none",
    "flag": "🇲🇾",
    "country_ar": "ماليزيا",
-   "sessions": 9,
-   "last": 7.9,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 8.25,
+   "last_date": "2026-12-02",
    "max_gain_pct": 32.0,
    "max_dd_pct": -9.6,
-   "ret_pct": 9.9,
+   "ret_pct": 14.7,
    "t1_date": "2026-11-27"
   },
   {
@@ -17784,7 +17791,7 @@
    "radar_name": "🧭 المدارس",
    "sub1": false,
    "opened_at": "2026-11-18 10:22",
-   "result": "open",
+   "result": "expired",
    "horizon": 10,
    "symbol": "AGRZ",
    "status": "near",
@@ -17801,13 +17808,14 @@
    "rand_p": 0.444,
    "flag": "🇲🇾",
    "country_ar": "ماليزيا",
-   "sessions": 9,
-   "last": 1.97,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.93,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.1,
    "max_dd_pct": -25.4,
-   "ret_pct": 4.2,
+   "ret_pct": 2.1,
    "sweeps": [
+    "2026-11-18",
     "2026-11-18",
     "2026-11-18",
     "2026-11-18",
@@ -17947,7 +17955,8 @@
     "2026-11-18",
     "2026-11-18",
     "2026-11-18"
-   ]
+   ],
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:CLGN:2026-11-12",
@@ -18060,13 +18069,14 @@
    "dilution": "none",
    "flag": "🇲🇾",
    "country_ar": "ماليزيا",
-   "sessions": 9,
-   "last": 1.97,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.93,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.1,
    "max_dd_pct": -25.4,
-   "ret_pct": 4.2,
+   "ret_pct": 2.1,
    "sweeps": [
+    "2026-11-18",
     "2026-11-18",
     "2026-11-18",
     "2026-11-18",
@@ -18722,6 +18732,8 @@
     "2026-11-25",
     "2026-11-30",
     "2026-11-25",
+    "2026-11-30",
+    "2026-11-25",
     "2026-11-30"
    ]
   },
@@ -18748,12 +18760,12 @@
    "rand_p": 0.385,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 8,
-   "last": 4.13,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 4.2,
+   "last_date": "2026-12-02",
    "max_gain_pct": -12.1,
    "max_dd_pct": -54.3,
-   "ret_pct": -47.8
+   "ret_pct": -46.9
   },
   {
    "id": "runners:FLYE:2026-11-18",
@@ -18782,12 +18794,12 @@
    "rand_p": 0.202,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 8,
-   "last": 1.83,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 1.86,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.1,
    "max_dd_pct": -20.6,
-   "ret_pct": 1.7
+   "ret_pct": 3.3
   },
   {
    "id": "merged:QUCY:2026-11-18",
@@ -18823,13 +18835,13 @@
     "منهار 83% + سعر 0.59$"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 31.8 · دعم 0.5435 (عنه 9.5%) · منطقة الطلب 0.5435–0.5978 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⚠ خطر شطب متوسط: تحت 1$ من 18 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 8,
-   "last": 0.8838,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 0.935,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-18",
    "max_gain_pct": 76.4,
    "max_dd_pct": -15.9,
-   "ret_pct": 48.5,
+   "ret_pct": 57.1,
    "t1_date": "2026-11-27"
   },
   {
@@ -19417,12 +19429,12 @@
     "⚠ تحت 1$ من 219 جلسة — المهلة تقريباً تنتهي 2026-08-18 (باقي 0 يوم). احتمال تقسيم عكسي قريب (وغالباً معه طرح)"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 53.6 · دعم 0.44 (عنه 16.4%) · منطقة الطلب 0.44–0.484 · ارتكاز، Former Runner، Gap Fill، W، تحت 1$ (امتثال)، استنفد النزول، ⚠ امتثال ناسداك\n⛔ <b>تحذير شطب عالي</b>: ⚠ تحت 1$ من 219 جلسة — المهلة تقريباً تنتهي 2026-08-18 (باقي 0 يوم). احتمال تقسيم عكسي قريب (وغالباً معه طرح)",
-   "sessions": 8,
-   "last": 0.4651,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 0.46,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.9,
-   "max_dd_pct": -12.1,
-   "ret_pct": -9.2,
+   "max_dd_pct": -13.6,
+   "ret_pct": -10.2,
    "zone_alerted": "2026-11-19"
   },
   {
@@ -19493,12 +19505,12 @@
     "منهار 81% + سعر 0.88$"
    ],
    "why": "🚀 طيران · أعلى 5% · RSI 32.2 · دعم 0.61 (عنه 44.3%) · منطقة الطلب 0.61–0.671 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⚠ خطر شطب متوسط: تحت 1$ من 5 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 8,
-   "last": 0.7557,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 0.7521,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.3,
    "max_dd_pct": -14.8,
-   "ret_pct": -14.1
+   "ret_pct": -14.5
   },
   {
    "id": "abdullah:WXM:2026-11-18",
@@ -19577,12 +19589,12 @@
    "accum": null,
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 8,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 17.0,
+   "sessions": 9,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 17.3,
    "max_dd_pct": -9.3,
-   "ret_pct": 9.5,
+   "ret_pct": 5.6,
    "t1_date": "2026-12-01"
   },
   {
@@ -19608,12 +19620,12 @@
    "rand_p": 0.15,
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 8,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 17.0,
+   "sessions": 9,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 17.3,
    "max_dd_pct": -9.3,
-   "ret_pct": 9.5
+   "ret_pct": 5.6
   },
   {
    "id": "faisal_dil:CABR:2026-11-18",
@@ -19829,13 +19841,14 @@
    "rand_p": 0.234,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 8,
-   "last": 8.39,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 49.2,
+   "sessions": 9,
+   "last": 8.9035,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 53.0,
    "max_dd_pct": -9.7,
-   "ret_pct": 43.4,
+   "ret_pct": 52.2,
    "sweeps": [
+    "2026-11-20",
     "2026-11-20",
     "2026-11-20",
     "2026-11-20",
@@ -19971,12 +19984,12 @@
    "name": "XMAX",
    "why": "قاعدة 10 جلسة بين 5.10 و 6.75",
    "dilution": "none",
-   "sessions": 7,
-   "last": 6.69,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 6.675,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.7,
    "max_dd_pct": -13.3,
-   "ret_pct": 3.4,
+   "ret_pct": 3.2,
    "t1_date": "2026-11-23"
   },
   {
@@ -20037,12 +20050,12 @@
    "rand_p": 0.133,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 1.84,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 13.9,
+   "sessions": 8,
+   "last": 1.87,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 19.5,
    "max_dd_pct": -11.0,
-   "ret_pct": 12.2
+   "ret_pct": 14.0
   },
   {
    "id": "merged:PASW:2026-11-19",
@@ -20202,12 +20215,12 @@
    },
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 7,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.9711,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.1,
    "max_dd_pct": 3.3,
-   "ret_pct": 12.3
+   "ret_pct": 9.1
   },
   {
    "id": "faisal_dev:NWTG:2026-11-19",
@@ -20248,12 +20261,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 55.5,
    "max_dd_pct": -3.6,
-   "ret_pct": 41.8,
+   "ret_pct": 41.0,
    "t1_date": "2026-11-23"
   },
   {
@@ -20327,12 +20340,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 52.2,
    "max_dd_pct": -5.6,
-   "ret_pct": 38.8,
+   "ret_pct": 38.0,
    "t1_date": "2026-11-23"
   },
   {
@@ -20401,12 +20414,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 8.39,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 57.9,
+   "sessions": 8,
+   "last": 8.9035,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 61.8,
    "max_dd_pct": -4.5,
-   "ret_pct": 51.7,
+   "ret_pct": 61.0,
    "t1_date": "2026-11-23"
   },
   {
@@ -20431,12 +20444,12 @@
    "dilution": "none",
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 7,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.9711,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.1,
    "max_dd_pct": 3.3,
-   "ret_pct": 12.3
+   "ret_pct": 9.1
   },
   {
    "id": "accumulation:POM:2026-11-19",
@@ -20563,12 +20576,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 39.3 · دعم 0.88 (عنه 17.0%) · منطقة الطلب 0.88–0.968 · ارتكاز، Former Runner، Gap Fill، W",
-   "sessions": 7,
-   "last": 0.9421,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.9251,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.9,
    "max_dd_pct": -11.7,
-   "ret_pct": -8.5,
+   "ret_pct": -10.2,
    "zone_alerted": "2026-11-20"
   },
   {
@@ -20642,12 +20655,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🚀 طيران · أعلى 2% · RSI 28.6 · دعم 1.09 (عنه 47.7%) · منطقة الطلب 1.09–1.199 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 7,
-   "last": 1.8,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 1.79,
+   "last_date": "2026-12-02",
    "max_gain_pct": 29.2,
    "max_dd_pct": -21.7,
-   "ret_pct": 11.8
+   "ret_pct": 11.2
   },
   {
    "id": "hunt:NXL:2026-11-19",
@@ -21062,12 +21075,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 52.0 · دعم 2.052 (عنه 26.5%) · منطقة الطلب 2.052–2.2572 · ارتكاز، Former Runner، W",
-   "sessions": 7,
-   "last": 2.2,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 2.19,
+   "last_date": "2026-12-02",
    "max_gain_pct": -2.5,
    "max_dd_pct": -22.2,
-   "ret_pct": -15.2,
+   "ret_pct": -15.6,
    "zone_alerted": "2026-11-20"
   },
   {
@@ -21103,9 +21116,9 @@
     "تحت 1$ من 2 جلسة (الإنذار بعد 30 جلسة متتالية)"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 29.7 · دعم 0.9001 (عنه 10.0%) · منطقة الطلب 0.9001–0.9901 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⚠ خطر شطب متوسط: تحت 1$ من 2 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 7,
+   "sessions": 8,
    "last": 1.25,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-19",
    "max_gain_pct": 34.3,
    "max_dd_pct": -18.2,
@@ -21353,12 +21366,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 7.25,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 7.28,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.9,
    "max_dd_pct": -7.3,
-   "ret_pct": -1.8
+   "ret_pct": -1.4
   },
   {
    "id": "faisal_dev:CXAI:2026-11-19",
@@ -21399,12 +21412,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 1.51,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 34.5,
+   "sessions": 8,
+   "last": 1.48,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 39.8,
    "max_dd_pct": -9.7,
-   "ret_pct": 33.6,
+   "ret_pct": 31.0,
    "t1_date": "2026-12-01"
   },
   {
@@ -21446,13 +21459,14 @@
    },
    "flag": "🇮🇱",
    "country_ar": "إسرائيل",
-   "sessions": 7,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 32.5,
    "max_dd_pct": -13.8,
-   "ret_pct": 21.2,
+   "ret_pct": 23.5,
    "sweeps": [
+    "2026-11-20",
     "2026-11-20",
     "2026-11-20",
     "2026-11-20",
@@ -21600,12 +21614,12 @@
     "avg_win": 0.16,
     "avg_miss": -0.073
    },
-   "sessions": 7,
-   "last": 8.0,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 7.66,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.4,
    "max_dd_pct": -11.6,
-   "ret_pct": 8.8,
+   "ret_pct": 4.2,
    "t1_date": "2026-12-01"
   },
   {
@@ -21756,12 +21770,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 7,
-   "last": 6.09,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 6.1301,
+   "last_date": "2026-12-02",
    "max_gain_pct": 33.2,
    "max_dd_pct": 3.0,
-   "ret_pct": 14.3,
+   "ret_pct": 15.0,
    "t1_date": "2026-11-20"
   },
   {
@@ -21860,12 +21874,12 @@
    "dilution": "none",
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 7,
-   "last": 2.66,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 2.8468,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.0,
    "max_dd_pct": -14.8,
-   "ret_pct": 3.9,
+   "ret_pct": 11.2,
    "t1_date": "2026-11-25"
   },
   {
@@ -22154,12 +22168,12 @@
    "why": "موجة 3.03→6.98 · دعم 5.61 · اختبر 2 مرات · تماسك 4 جلسة",
    "dilution": "none",
    "accum": null,
-   "sessions": 6,
-   "last": 6.69,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 6.675,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.5,
    "max_dd_pct": -0.6,
-   "ret_pct": 12.9,
+   "ret_pct": 12.7,
    "t1_date": "2026-11-23"
   },
   {
@@ -22244,12 +22258,12 @@
    "rand_p": 0.281,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 6,
-   "last": 2.15,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.1,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.1,
    "max_dd_pct": -5.0,
-   "ret_pct": -1.3
+   "ret_pct": -3.6
   },
   {
    "id": "runners:EUDA:2026-11-20",
@@ -22317,12 +22331,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 54.3 · دعم 1.63 (عنه 15.0%) · منطقة الطلب 1.63–1.793 · ارتكاز، Former Runner، Gap Fill",
-   "sessions": 6,
-   "last": 2.21,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.2,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.7,
    "max_dd_pct": -5.6,
-   "ret_pct": 17.9,
+   "ret_pct": 17.3,
    "t1_date": "2026-11-23"
   },
   {
@@ -22495,12 +22509,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 6,
-   "last": 2.93,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 54.3,
    "max_dd_pct": 4.1,
-   "ret_pct": 48.7,
+   "ret_pct": 49.7,
    "t1_date": "2026-11-24"
   },
   {
@@ -22540,12 +22554,12 @@
     "avg_win": 0.16,
     "avg_miss": -0.073
    },
-   "sessions": 6,
-   "last": 3.06,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 24.1,
+   "sessions": 7,
+   "last": 3.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 25.3,
    "max_dd_pct": -5.1,
-   "ret_pct": 20.9,
+   "ret_pct": 24.5,
    "t1_date": "2026-12-01"
   },
   {
@@ -22579,12 +22593,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 6,
-   "last": 2.93,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 54.3,
    "max_dd_pct": 4.1,
-   "ret_pct": 48.7,
+   "ret_pct": 49.7,
    "t1_date": "2026-11-24"
   },
   {
@@ -22616,12 +22630,12 @@
    "conf_label": null,
    "conf_base": null,
    "conf_similar": null,
-   "sessions": 6,
-   "last": 3.06,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 24.1,
+   "sessions": 7,
+   "last": 3.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 25.3,
    "max_dd_pct": -5.1,
-   "ret_pct": 20.9,
+   "ret_pct": 24.5,
    "t1_date": "2026-12-01"
   },
   {
@@ -22727,13 +22741,13 @@
     "💀 منهار 91% من قمة السنة — خطر موت/شطب عالي جداً"
    ],
    "why": "🚀 طيران · أعلى 2% · RSI 30.9 · دعم 0.5155 (عنه 2.4%) · منطقة الطلب 0.5155–0.5671 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: تحت 1$ من 11 جلسة (الإنذار بعد 30 جلسة متتالية)، 💀 منهار 91% من قمة السنة — خطر موت/شطب عالي جداً",
-   "sessions": 6,
-   "last": 0.9939,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 0.9999,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-20",
    "max_gain_pct": 102.7,
    "max_dd_pct": 3.2,
-   "ret_pct": 88.3,
+   "ret_pct": 89.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -22837,9 +22851,9 @@
     "منهار 87% + سعر 1.49$"
    ],
    "why": "🎯 ثبات · أعلى 20% · RSI 40.8 · دعم 1.36 (عنه 9.6%) · منطقة الطلب 1.36–1.496 · ارتكاز، Former Runner، Gap Fill، W، استنفد النزول\n⚠ خطر شطب متوسط: منهار 87% + سعر 1.49$",
-   "sessions": 6,
+   "sessions": 7,
    "last": 1.73,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-20",
    "max_gain_pct": 20.1,
    "max_dd_pct": 2.7,
@@ -22967,12 +22981,12 @@
     "تحت 1$ من 7 جلسة (الإنذار بعد 30 جلسة متتالية)"
    ],
    "why": "🎯 ثبات · أعلى 2% · RSI 44.8 · دعم 0.631 (عنه 23.6%) · منطقة الطلب 0.631–0.6941 · ارتكاز، Former Runner، Gap Fill\n⚠ خطر شطب متوسط: تحت 1$ من 7 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 6,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.8,
    "max_dd_pct": -12.0,
-   "ret_pct": 19.2,
+   "ret_pct": 18.6,
    "t1_date": "2026-11-23"
   },
   {
@@ -23054,12 +23068,12 @@
    },
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 6,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 36.9,
    "max_dd_pct": 0.0,
-   "ret_pct": 24.4,
+   "ret_pct": 31.9,
    "t1_date": "2026-11-24"
   },
   {
@@ -23093,12 +23107,12 @@
    "conf_similar": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 6,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 36.9,
    "max_dd_pct": 0.0,
-   "ret_pct": 24.4,
+   "ret_pct": 31.9,
    "t1_date": "2026-11-24"
   },
   {
@@ -23124,12 +23138,12 @@
    "rand_p": 0.113,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 6,
-   "last": 5.34,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 5.6202,
+   "last_date": "2026-12-02",
    "max_gain_pct": 36.4,
    "max_dd_pct": -4.0,
-   "ret_pct": 23.5
+   "ret_pct": 29.9
   },
   {
    "id": "merged:TLSI:2026-11-20",
@@ -23162,13 +23176,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 20% · RSI 32.4 · دعم 2.165 (عنه 7.2%) · منطقة الطلب 2.165–2.3815 · ارتكاز، Gap Fill، استنفد النزول، زخم",
-   "sessions": 6,
-   "last": 2.29,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.35,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-20",
    "max_gain_pct": 12.1,
    "max_dd_pct": -7.3,
-   "ret_pct": -1.3,
+   "ret_pct": 1.3,
    "t1_date": "2026-11-23"
   },
   {
@@ -23346,12 +23360,12 @@
    "rand_p": 0.337,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 5,
-   "last": 2.66,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.8468,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.8,
    "max_dd_pct": -3.3,
-   "ret_pct": 8.1,
+   "ret_pct": 15.7,
    "t1_date": "2026-11-25"
   },
   {
@@ -23381,12 +23395,12 @@
    "rand_p": 0.079,
    "flag": "🇨🇭",
    "country_ar": "سويسرا",
-   "sessions": 5,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 23.3,
    "max_dd_pct": 1.7,
-   "ret_pct": 9.8
+   "ret_pct": 6.3
   },
   {
    "id": "merged:NWGL:2026-11-23",
@@ -23465,13 +23479,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 20% · RSI 32.8 · دعم 1.105 (عنه 5.9%) · منطقة الطلب 1.105–1.2155 · ارتكاز، Gap Fill",
-   "sessions": 5,
-   "last": 1.27,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.31,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-23",
-   "max_gain_pct": 11.1,
+   "max_gain_pct": 15.4,
    "max_dd_pct": -11.1,
-   "ret_pct": 8.5,
+   "ret_pct": 12.0,
    "t1_date": "2026-11-24"
   },
   {
@@ -23556,12 +23570,12 @@
    "conf_similar": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 5,
-   "last": 2.66,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.8468,
+   "last_date": "2026-12-02",
    "max_gain_pct": 26.4,
    "max_dd_pct": -0.4,
-   "ret_pct": 11.3,
+   "ret_pct": 19.1,
    "t1_date": "2026-11-25"
   },
   {
@@ -23773,12 +23787,12 @@
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
    "why": "🏹 جمّع بالمنطقة 1.36–1.54 · الانطلاق فوق 1.80 · انهار 92.8% · طار 2× · فلووت 4.88M 🔥 ذري\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 91% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:9 قبل 84 يوم\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 5,
-   "last": 1.74,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 12.8,
    "max_dd_pct": -2.1,
-   "ret_pct": 7.8
+   "ret_pct": 8.5
   },
   {
    "id": "faisal_dev:VSA:2026-11-23",
@@ -23940,12 +23954,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 56.0 · دعم 1.22 (عنه 25.4%) · منطقة الطلب 1.22–1.342 · ارتكاز، Former Runner، Gap Fill، زخم",
-   "sessions": 5,
-   "last": 1.66,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 10.1,
+   "sessions": 6,
+   "last": 1.68,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 10.5,
    "max_dd_pct": -3.9,
-   "ret_pct": 8.5,
+   "ret_pct": 9.8,
    "t1_date": "2026-11-24"
   },
   {
@@ -24052,12 +24066,12 @@
    "rand_p": 0.127,
    "flag": "🇯🇵",
    "country_ar": "اليابان",
-   "sessions": 5,
-   "last": 2.14,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.1006,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.7,
    "max_dd_pct": -5.2,
-   "ret_pct": 1.4
+   "ret_pct": -0.4
   },
   {
    "id": "merged:YMT:2026-11-23",
@@ -24133,13 +24147,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 40.1 · دعم 1.69 (عنه 8.3%) · منطقة الطلب 1.69–1.859 · ارتكاز، Former Runner، Gap Fill، W، سحب سيولة، استنفد النزول",
-   "sessions": 5,
-   "last": 1.715,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.71,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-23",
    "max_gain_pct": 7.7,
-   "max_dd_pct": -6.6,
-   "ret_pct": -6.3,
+   "max_dd_pct": -8.2,
+   "ret_pct": -6.6,
    "t1_date": "2026-11-25"
   },
   {
@@ -24175,13 +24189,13 @@
     "منهار 83% + سعر 1.41$"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 50.9 · دعم 1.33 (عنه 6.0%) · منطقة الطلب 1.33–1.463 · ارتكاز، Former Runner، Gap Fill، سحب سيولة، استنفد النزول\n⚠ خطر شطب متوسط: منهار 83% + سعر 1.41$",
-   "sessions": 5,
-   "last": 1.56,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.5744,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-23",
    "max_gain_pct": 15.6,
    "max_dd_pct": -4.6,
-   "ret_pct": 10.6,
+   "ret_pct": 11.7,
    "t1_date": "2026-11-24"
   },
   {
@@ -24207,10 +24221,10 @@
    "rand_p": 0.135,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 5,
+   "sessions": 6,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.6,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 12.9,
    "max_dd_pct": -8.0,
    "ret_pct": 11.2
   },
@@ -24251,13 +24265,14 @@
     "avg_win": 0.16,
     "avg_miss": -0.073
    },
-   "sessions": 5,
-   "last": 7.73,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 7.91,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.0,
    "max_dd_pct": -13.4,
-   "ret_pct": 16.4,
+   "ret_pct": 19.1,
    "sweeps": [
+    "2026-11-25",
     "2026-11-25",
     "2026-11-25",
     "2026-11-25",
@@ -24394,12 +24409,12 @@
    "conf_similar": null,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 5,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": 16.0,
    "max_dd_pct": -2.2,
-   "ret_pct": 6.2,
+   "ret_pct": 12.0,
    "t1_date": "2026-11-27"
   },
   {
@@ -24425,12 +24440,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 5,
-   "last": 2.52,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.56,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.1,
    "max_dd_pct": -8.4,
-   "ret_pct": -3.8
+   "ret_pct": -2.3
   },
   {
    "id": "hunt:CCTG:2026-11-23",
@@ -24457,12 +24472,12 @@
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
    "why": "🏹 جمّع بالمنطقة 3.40–4.89 · الانطلاق فوق 7.11 · انهار 94.7% · طار 4× · فلووت 3.39M 🔥 ذري\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 5,
-   "last": 5.0,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 4.26,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.5,
    "max_dd_pct": -39.9,
-   "ret_pct": -16.0,
+   "ret_pct": -28.4,
    "zone_alerted": "2026-11-24"
   },
   {
@@ -24494,12 +24509,12 @@
    "conf_label": null,
    "conf_base": null,
    "conf_similar": null,
-   "sessions": 4,
-   "last": 1.07,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.02,
+   "last_date": "2026-12-02",
    "max_gain_pct": -6.7,
    "max_dd_pct": -25.1,
-   "ret_pct": -10.9
+   "ret_pct": -15.1
   },
   {
    "id": "merged:YHGJ:2026-11-24",
@@ -24532,9 +24547,9 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 44.4 · دعم 2.41 (عنه 18.3%) · منطقة الطلب 2.41–2.651 · ارتكاز، Former Runner، Gap Fill، W",
-   "sessions": 4,
+   "sessions": 5,
    "last": 3.31,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 33.3,
    "max_dd_pct": 11.6,
    "ret_pct": 16.1,
@@ -24574,12 +24589,12 @@
     "✂️ تقسيم عكسي 1:20 قبل 11 يوم"
    ],
    "why": "🎯 ثبات · أعلى 20% · RSI 20.1 · دعم 0.8515 (عنه 21.0%) · منطقة الطلب 0.8515–0.9367 · ارتكاز، Former Runner، Gap Fill، قروبات ⚠، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 11 يوم",
-   "sessions": 4,
-   "last": 0.9875,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 0.9684,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.8,
    "max_dd_pct": -10.7,
-   "ret_pct": -4.1,
+   "ret_pct": -6.0,
    "zone_alerted": "2026-11-25",
    "t1_date": "2026-11-27"
   },
@@ -24617,13 +24632,13 @@
     "✂️ تقسيم عكسي 1:50 قبل 5 يوم"
    ],
    "why": "🚀 طيران · أعلى 2% · RSI 19.8 · دعم 0.8561 (عنه 25.0%) · منطقة الطلب 0.8561–0.9417 · ارتكاز، Former Runner، Gap Fill، قروبات ⚠، تقسيم عكسي، استنفد النزول، زخم\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:50 قبل 5 يوم",
-   "sessions": 4,
-   "last": 1.07,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.02,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-24",
    "max_gain_pct": 4.8,
    "max_dd_pct": -15.9,
-   "ret_pct": 0.0
+   "ret_pct": -4.7
   },
   {
    "id": "hunt:MNTS:2026-11-24",
@@ -24650,12 +24665,12 @@
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
    "why": "🏹 جمّع بالمنطقة 1.56–1.79 · الانطلاق فوق 2.13 · انهار 91.1% · طار 2× · فلووت 22.34M\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 4,
-   "last": 2.3,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.309,
+   "last_date": "2026-12-02",
    "max_gain_pct": 37.1,
    "max_dd_pct": -7.6,
-   "ret_pct": 16.8,
+   "ret_pct": 17.2,
    "t1_date": "2026-11-30"
   },
   {
@@ -24720,12 +24735,12 @@
    "rand_p": 0.576,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 4,
-   "last": 0.9802,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.9,
    "max_dd_pct": -9.5,
-   "ret_pct": -6.6
+   "ret_pct": -4.8
   },
   {
    "id": "merged:ATYR:2026-11-24",
@@ -24760,12 +24775,12 @@
     "✂️ تقسيم عكسي 1:40 قبل 26 يوم"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 35.8 · دعم 3.69 (عنه 24.7%) · منطقة الطلب 3.69–4.059 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول",
-   "sessions": 4,
-   "last": 5.3,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 5.1768,
+   "last_date": "2026-12-02",
    "max_gain_pct": 23.7,
    "max_dd_pct": -14.1,
-   "ret_pct": 15.2,
+   "ret_pct": 12.5,
    "zone_alerted": "2026-11-30",
    "t1_date": "2026-12-01"
   },
@@ -24800,13 +24815,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 61.7 · دعم 4.02 (عنه 3.2%) · منطقة الطلب 4.02–4.422 · ارتكاز، Former Runner، Gap Fill، W، سحب سيولة",
-   "sessions": 4,
-   "last": 4.64,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 4.57,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-24",
-   "max_gain_pct": 13.3,
+   "max_gain_pct": 13.7,
    "max_dd_pct": 0.4,
-   "ret_pct": 11.8,
+   "ret_pct": 10.1,
    "t1_date": "2026-11-25"
   },
   {
@@ -24836,12 +24851,12 @@
    "accum": null,
    "flag": "🇨🇭",
    "country_ar": "سويسرا",
-   "sessions": 4,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.0,
    "max_dd_pct": -9.8,
-   "ret_pct": -2.6
+   "ret_pct": -5.7
   },
   {
    "id": "merged:ABLV:2026-11-24",
@@ -24874,12 +24889,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 56.1 · دعم 2.03 (عنه 24.4%) · منطقة الطلب 2.03–2.233 · ارتكاز، Former Runner، W",
-   "sessions": 4,
-   "last": 2.53,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.47,
+   "last_date": "2026-12-02",
    "max_gain_pct": 10.5,
    "max_dd_pct": -5.7,
-   "ret_pct": 0.2
+   "ret_pct": -2.2
   },
   {
    "id": "merged:MNTS:2026-11-24",
@@ -24914,12 +24929,12 @@
     "✂️ تقسيم عكسي 1:18 قبل 341 يوم"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 48.9 · دعم 1.645 (عنه 31.9%) · منطقة الطلب 1.645–1.8095 · ارتكاز، Former Runner، Gap Fill، W، استنفد النزول",
-   "sessions": 4,
-   "last": 2.3,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.309,
+   "last_date": "2026-12-02",
    "max_gain_pct": 24.4,
    "max_dd_pct": -16.1,
-   "ret_pct": 6.0,
+   "ret_pct": 6.4,
    "t1_date": "2026-11-27"
   },
   {
@@ -24928,7 +24943,7 @@
    "radar_name": "🏹 الصيد",
    "sub1": true,
    "opened_at": "2026-11-24 18:28",
-   "result": "open",
+   "result": "t1",
    "horizon": 7,
    "symbol": "CNSY",
    "status": "ready",
@@ -24947,12 +24962,13 @@
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
    "why": "🏹 جمّع بالمنطقة 0.429–0.729 · الانطلاق فوق 1.18 · انهار 95.4% · طار 1× · فلووت 9.66M\n⛔ <b>تحذير شطب عالي</b>: تحت 1$ من 15 جلسة (الإنذار بعد 30 جلسة متتالية)، 💀 منهار 95% من قمة السنة — خطر موت/شطب عالي جداً\n🩸 <b>خطر نزيف عالي</b> (68% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 4,
-   "last": 0.942,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 13.8,
+   "sessions": 5,
+   "last": 1.0382,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 27.9,
    "max_dd_pct": -12.0,
-   "ret_pct": 9.5
+   "ret_pct": 20.7,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_orig:ATXG:2026-11-24",
@@ -24960,7 +24976,7 @@
    "radar_name": "📜 فيصل الأصلي",
    "sub1": false,
    "opened_at": "2026-11-24 19:41",
-   "result": "t1",
+   "result": "t1_then_stop",
    "horizon": 20,
    "symbol": "ATXG",
    "status": "near",
@@ -24985,13 +25001,14 @@
    "conf_similar": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 4,
-   "last": 1.8827,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.88,
+   "last_date": "2026-12-02",
    "max_gain_pct": 10.0,
-   "max_dd_pct": -6.4,
-   "ret_pct": -5.9,
-   "t1_date": "2026-11-27"
+   "max_dd_pct": -7.8,
+   "ret_pct": -6.0,
+   "t1_date": "2026-11-27",
+   "closed": "2026-12-02"
   },
   {
    "id": "faisal_orig:OPHI:2026-11-24",
@@ -25102,12 +25119,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 4,
-   "last": 0.8889,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.3,
+   "sessions": 5,
+   "last": 0.9375,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 24.3,
    "max_dd_pct": -1.9,
-   "ret_pct": 15.4
+   "ret_pct": 21.7
   },
   {
    "id": "faisal_orig:SSM:2026-11-24",
@@ -25140,12 +25157,12 @@
    "conf_similar": null,
    "flag": "🇩🇪",
    "country_ar": "ألمانيا",
-   "sessions": 4,
-   "last": 0.7165,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 0.6922,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.7,
    "max_dd_pct": -11.9,
-   "ret_pct": -4.5
+   "ret_pct": -7.7
   },
   {
    "id": "faisal_orig:PLUT:2026-11-24",
@@ -25256,9 +25273,9 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 4,
+   "sessions": 5,
    "last": 3.31,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.0,
    "max_dd_pct": -10.4,
    "ret_pct": -6.8
@@ -25300,12 +25317,12 @@
     "avg_win": 0.4,
     "avg_miss": -0.055
    },
-   "sessions": 4,
-   "last": 1.07,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.02,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.9,
    "max_dd_pct": -11.8,
-   "ret_pct": 4.9
+   "ret_pct": 0.0
   },
   {
    "id": "abdullah:SGRX:2026-11-24",
@@ -25334,12 +25351,12 @@
    "accum": null,
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 4,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "max_gain_pct": 23.1,
    "max_dd_pct": -5.8,
-   "ret_pct": 5.4,
+   "ret_pct": 6.5,
    "t1_date": "2026-11-27"
   },
   {
@@ -25422,12 +25439,12 @@
     "✂️ تقسيم عكسي 1:20 قبل 85 يوم"
    ],
    "why": "🎯 ثبات · أعلى 2% · RSI 61.8 · دعم 4.18 (عنه 41.6%) · منطقة الطلب 4.18–4.598 · ارتكاز، Former Runner، Gap Fill، W، تقسيم عكسي",
-   "sessions": 3,
-   "last": 5.685,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 5.85,
+   "last_date": "2026-12-02",
    "max_gain_pct": 13.8,
    "max_dd_pct": -14.5,
-   "ret_pct": -4.0,
+   "ret_pct": -1.2,
    "t1_date": "2026-11-27"
   },
   {
@@ -25469,12 +25486,12 @@
    },
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 4,
-   "last": 0.7483,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 0.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 14.8,
    "max_dd_pct": -3.5,
-   "ret_pct": 14.6,
+   "ret_pct": 14.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -25508,12 +25525,12 @@
    "conf_similar": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 4,
-   "last": 0.7483,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 0.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 14.8,
    "max_dd_pct": -3.5,
-   "ret_pct": 14.6,
+   "ret_pct": 14.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -25547,12 +25564,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 4,
-   "last": 3.13,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 3.2099,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.6,
    "max_dd_pct": -9.1,
-   "ret_pct": -1.9
+   "ret_pct": 0.6
   },
   {
    "id": "insiders:CTSO:2026-11-24",
@@ -25612,12 +25629,12 @@
    "rand_p": 0.082,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 4,
-   "last": 2.13,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.18,
+   "last_date": "2026-12-02",
    "max_gain_pct": 26.7,
    "max_dd_pct": -3.3,
-   "ret_pct": 18.3
+   "ret_pct": 21.1
   },
   {
    "id": "merged:MKDW:2026-11-25",
@@ -25653,14 +25670,14 @@
     "✂️ تقسيم عكسي 1:20 قبل 7 يوم"
    ],
    "why": "🚀 طيران · أعلى 10% · RSI 19.9 · دعم 1.2358 (عنه 0.2%) · منطقة الطلب 1.2358–1.3594 · ارتكاز، Former Runner، Gap Fill، قروبات ⚠، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 99% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 7 يوم",
-   "sessions": 3,
-   "last": 1.66,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 1.595,
+   "last_date": "2026-12-02",
    "stop_warned": "2026-11-25",
    "zone_alerted": "2026-11-25",
    "max_gain_pct": 38.9,
    "max_dd_pct": 14.7,
-   "ret_pct": 34.1,
+   "ret_pct": 28.8,
    "t1_date": "2026-11-27"
   },
   {
@@ -25702,12 +25719,12 @@
    },
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 3,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.8,
    "max_dd_pct": -1.7,
-   "ret_pct": 5.2
+   "ret_pct": 6.2
   },
   {
    "id": "faisal_dil:GTBP:2026-11-25",
@@ -25748,12 +25765,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.87,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.99,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.0,
    "max_dd_pct": -13.8,
-   "ret_pct": -11.7
+   "ret_pct": -8.0
   },
   {
    "id": "faisal_orig:SGRX:2026-11-25",
@@ -25786,12 +25803,12 @@
    "conf_similar": null,
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 3,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.8,
    "max_dd_pct": -1.7,
-   "ret_pct": 5.2
+   "ret_pct": 6.2
   },
   {
    "id": "schools:ADXN:2026-11-25",
@@ -25816,12 +25833,12 @@
    "rand_p": 0.028,
    "flag": "🇨🇭",
    "country_ar": "سويسرا",
-   "sessions": 3,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 17.0,
    "max_dd_pct": 1.7,
-   "ret_pct": 5.6
+   "ret_pct": 2.2
   },
   {
    "id": "merged:OMH:2026-11-25",
@@ -25892,12 +25909,12 @@
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
    "why": "🏹 جمّع بالمنطقة 2.73–6.44 · الانطلاق فوق 12.00 · انهار 99.9% · طار 2× · فلووت ؟\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:8 قبل 9 يوم\n🩸 <b>خطر نزيف عالي</b> (65% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 3,
-   "last": 5.8,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 5.68,
+   "last_date": "2026-12-02",
    "max_gain_pct": -8.3,
    "max_dd_pct": -36.6,
-   "ret_pct": -27.0,
+   "ret_pct": -28.6,
    "zone_alerted": "2026-11-27"
   },
   {
@@ -25939,12 +25956,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 9.05,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 37.9,
+   "sessions": 4,
+   "last": 9.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 38.8,
    "max_dd_pct": 10.2,
-   "ret_pct": 35.2,
+   "ret_pct": 37.6,
    "t1_date": "2026-11-27"
   },
   {
@@ -25978,12 +25995,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 9.05,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 37.9,
+   "sessions": 4,
+   "last": 9.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 38.8,
    "max_dd_pct": 10.2,
-   "ret_pct": 35.2,
+   "ret_pct": 37.6,
    "t1_date": "2026-11-27"
   },
   {
@@ -26008,12 +26025,12 @@
    "dilution": "medium",
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 3,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.6,
+   "sessions": 4,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 23.9,
    "max_dd_pct": -4.2,
-   "ret_pct": 15.7
+   "ret_pct": 11.5
   },
   {
    "id": "schools:GP:2026-11-25",
@@ -26083,12 +26100,12 @@
     "✂️ تقسيم عكسي 1:15 قبل 257 يوم"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 64.1 · دعم 2.25 (عنه 24.2%) · منطقة الطلب 2.25–2.475 · ارتكاز، Former Runner، Gap Fill، W، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 99% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:15 قبل 257 يوم",
-   "sessions": 3,
-   "last": 2.66,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.8468,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.3,
    "max_dd_pct": -12.5,
-   "ret_pct": -4.8,
+   "ret_pct": 1.9,
    "t1_date": "2026-11-27"
   },
   {
@@ -26114,12 +26131,12 @@
    "rand_p": 0.05,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 9.05,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 31.9,
+   "sessions": 4,
+   "last": 9.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 32.8,
    "max_dd_pct": 5.4,
-   "ret_pct": 29.3
+   "ret_pct": 31.6
   },
   {
    "id": "schools:SWMR:2026-11-25",
@@ -26144,12 +26161,12 @@
    "rand_p": 0.106,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 7.73,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 7.91,
+   "last_date": "2026-12-02",
    "max_gain_pct": 37.4,
    "max_dd_pct": 6.8,
-   "ret_pct": 23.1
+   "ret_pct": 26.0
   },
   {
    "id": "merged:GLOO:2026-11-25",
@@ -26182,12 +26199,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 33.2 · دعم 2.14 (عنه 12.1%) · منطقة الطلب 2.14–2.354 · ارتكاز، Gap Fill، استنفد النزول",
-   "sessions": 3,
-   "last": 2.76,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 18.7,
+   "sessions": 4,
+   "last": 2.77,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 18.8,
    "max_dd_pct": -1.2,
-   "ret_pct": 15.0,
+   "ret_pct": 15.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -26229,12 +26246,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.29,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.7,
    "max_dd_pct": -5.5,
-   "ret_pct": 0.7
+   "ret_pct": 3.3
   },
   {
    "id": "faisal_dev:GLOO:2026-11-25",
@@ -26275,12 +26292,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.76,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.77,
+   "last_date": "2026-12-02",
    "max_gain_pct": 17.3,
    "max_dd_pct": -2.5,
-   "ret_pct": 13.6
+   "ret_pct": 14.0
   },
   {
    "id": "faisal_dev:SKYA:2026-11-25",
@@ -26321,12 +26338,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.45,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 57.9,
+   "sessions": 4,
+   "last": 2.61,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 59.2,
    "max_dd_pct": 0.6,
-   "ret_pct": 49.4,
+   "ret_pct": 59.1,
    "t1_date": "2026-11-27"
   },
   {
@@ -26360,12 +26377,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.29,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.9,
    "max_dd_pct": -5.3,
-   "ret_pct": 0.9
+   "ret_pct": 3.5
   },
   {
    "id": "faisal_orig:GLOO:2026-11-25",
@@ -26398,12 +26415,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.76,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.77,
+   "last_date": "2026-12-02",
    "max_gain_pct": 17.3,
    "max_dd_pct": -2.5,
-   "ret_pct": 13.6
+   "ret_pct": 14.0
   },
   {
    "id": "faisal_orig:SKYA:2026-11-25",
@@ -26436,12 +26453,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.45,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 57.9,
+   "sessions": 4,
+   "last": 2.61,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 59.2,
    "max_dd_pct": 0.6,
-   "ret_pct": 49.4,
+   "ret_pct": 59.1,
    "t1_date": "2026-11-27"
   },
   {
@@ -26475,12 +26492,12 @@
    "conf_similar": null,
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 3,
-   "last": 2.555,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.58,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.8,
    "max_dd_pct": 2.0,
-   "ret_pct": 15.9,
+   "ret_pct": 17.0,
    "t1_date": "2026-11-30"
   },
   {
@@ -26506,12 +26523,12 @@
    "rand_p": 0.578,
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 3,
-   "last": 4.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 18.2,
+   "sessions": 4,
+   "last": 4.5015,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 18.5,
    "max_dd_pct": 1.3,
-   "ret_pct": 14.5,
+   "ret_pct": 18.5,
    "t1_date": "2026-11-27"
   },
   {
@@ -26537,12 +26554,12 @@
    "rand_p": 0.112,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 5.04,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 5.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 49.6,
    "max_dd_pct": 5.3,
-   "ret_pct": 39.6
+   "ret_pct": 48.2
   },
   {
    "id": "merged:AUTL:2026-11-25",
@@ -26575,12 +26592,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 30.1 · دعم 0.8963 (عنه 12.7%) · منطقة الطلب 0.8963–0.9859 · ارتكاز، Gap Fill",
-   "sessions": 3,
-   "last": 0.9953,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 1.025,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.0,
    "max_dd_pct": -6.6,
-   "ret_pct": -1.5,
+   "ret_pct": 1.5,
    "zone_alerted": "2026-11-27"
   },
   {
@@ -26638,7 +26655,7 @@
    "radar_name": "📡 فيصل المطوّر",
    "sub1": true,
    "opened_at": "2026-11-25 21:04",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "ANPA",
    "status": "near",
@@ -26671,12 +26688,13 @@
    },
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 3,
-   "last": 1.08,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 34.5,
+   "sessions": 4,
+   "last": 1.28,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 66.0,
    "max_dd_pct": 0.0,
-   "ret_pct": 30.8
+   "ret_pct": 55.1,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_orig:ANPA:2026-11-25",
@@ -26684,7 +26702,7 @@
    "radar_name": "📜 فيصل الأصلي",
    "sub1": true,
    "opened_at": "2026-11-25 21:04",
-   "result": "open",
+   "result": "t1",
    "horizon": 20,
    "symbol": "ANPA",
    "status": "near",
@@ -26709,12 +26727,13 @@
    "conf_similar": null,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 3,
-   "last": 1.08,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 28.7,
+   "sessions": 4,
+   "last": 1.28,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 58.8,
    "max_dd_pct": -4.3,
-   "ret_pct": 25.2
+   "ret_pct": 48.4,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "merged:MWYN:2026-11-25",
@@ -26747,9 +26766,9 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 52.6 · دعم 1.35 (عنه 13.3%) · منطقة الطلب 1.35–1.485 · ارتكاز، Former Runner، Gap Fill، سحب سيولة",
-   "sessions": 3,
+   "sessions": 4,
    "last": 1.56,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.5,
    "max_dd_pct": -10.7,
    "ret_pct": 2.0,
@@ -26778,12 +26797,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 27.5,
    "max_dd_pct": -12.5,
-   "ret_pct": 16.2,
+   "ret_pct": 15.6,
    "t1_date": "2026-12-01"
   },
   {
@@ -26825,12 +26844,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 4.03,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 42.9,
+   "sessions": 4,
+   "last": 4.33,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 46.8,
    "max_dd_pct": -4.2,
-   "ret_pct": 30.8
+   "ret_pct": 40.6
   },
   {
    "id": "schools:NWTG:2026-11-25",
@@ -26855,12 +26874,12 @@
    "rand_p": 0.26,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 27.5,
    "max_dd_pct": -12.5,
-   "ret_pct": 16.2
+   "ret_pct": 15.6
   },
   {
    "id": "faisal_dev:KITT:2026-11-25",
@@ -26901,12 +26920,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 0.8216,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.7825,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.5,
    "max_dd_pct": -2.1,
-   "ret_pct": 9.1
+   "ret_pct": 3.9
   },
   {
    "id": "schools:PCLA:2026-11-25",
@@ -26959,12 +26978,12 @@
    "why": "〰️ إليوت · نهاية تصحيح ABC (إليوت) · توافق 1/3",
    "dilution": "medium",
    "rand_p": 0.191,
-   "sessions": 3,
-   "last": 2.77,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 22.7,
+   "sessions": 4,
+   "last": 3.1,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 25.5,
    "max_dd_pct": 2.4,
-   "ret_pct": 12.1
+   "ret_pct": 25.5
   },
   {
    "id": "schools:PAVS:2026-11-25",
@@ -26989,12 +27008,12 @@
    "rand_p": 0.201,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 2.93,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 21.6,
    "max_dd_pct": 0.2,
-   "ret_pct": 17.2
+   "ret_pct": 18.0
   },
   {
    "id": "merged:SGRX:2026-11-27",
@@ -27030,13 +27049,13 @@
     "✂️ تقسيم عكسي 1:8 قبل 9 يوم"
    ],
    "why": "🚀 طيران · أعلى 2% · RSI 32.5 · دعم 2.16 (عنه 10.2%) · منطقة الطلب 2.16–2.376 · ارتكاز، Former Runner، Gap Fill، قروبات ⚠، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:8 قبل 9 يوم",
-   "sessions": 2,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-27",
    "max_gain_pct": 19.7,
    "max_dd_pct": -3.4,
-   "ret_pct": 2.5
+   "ret_pct": 3.6
   },
   {
    "id": "faisal_orig:GALT:2026-11-25",
@@ -27069,12 +27088,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 3.13,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 11.8,
+   "sessions": 4,
+   "last": 3.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 13.8,
    "max_dd_pct": -3.1,
-   "ret_pct": 9.1,
+   "ret_pct": 11.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -27104,12 +27123,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 3.13,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 11.8,
+   "sessions": 4,
+   "last": 3.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 13.8,
    "max_dd_pct": -3.1,
-   "ret_pct": 9.1
+   "ret_pct": 11.8
   },
   {
    "id": "schools:CRE:2026-11-25",
@@ -27134,12 +27153,12 @@
    "rand_p": 0.192,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 3,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": 12.3,
    "max_dd_pct": -1.1,
-   "ret_pct": 2.8
+   "ret_pct": 8.4
   },
   {
    "id": "schools:CAST:2026-11-25",
@@ -27164,12 +27183,12 @@
    "rand_p": 0.022,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 3,
-   "last": 0.862,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.8573,
+   "last_date": "2026-12-02",
    "max_gain_pct": 13.7,
    "max_dd_pct": 0.7,
-   "ret_pct": 9.9
+   "ret_pct": 9.3
   },
   {
    "id": "accumulation:DPU:2026-11-27",
@@ -27191,12 +27210,12 @@
    "name": "Nexpu Ltd.",
    "why": "قاعدة 10 جلسة بين 0.762 و 1.01",
    "dilution": "none",
-   "sessions": 2,
-   "last": 0.892,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 0.873,
+   "last_date": "2026-12-02",
    "max_gain_pct": 13.7,
    "max_dd_pct": -1.5,
-   "ret_pct": 8.2
+   "ret_pct": 5.9
   },
   {
    "id": "schools:AIFF:2026-11-27",
@@ -27221,12 +27240,12 @@
    "rand_p": 0.088,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 0.92,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 16.3,
+   "sessions": 3,
+   "last": 0.95,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 18.7,
    "max_dd_pct": -3.6,
-   "ret_pct": 15.0
+   "ret_pct": 18.7
   },
   {
    "id": "schools:GALT:2026-11-27",
@@ -27251,12 +27270,12 @@
    "rand_p": 0.149,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 3.13,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 11.7,
+   "sessions": 3,
+   "last": 3.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 13.6,
    "max_dd_pct": 3.1,
-   "ret_pct": 8.9
+   "ret_pct": 11.7
   },
   {
    "id": "merged:WATT:2026-11-27",
@@ -27289,12 +27308,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 43.9 · دعم 6.29 (عنه 19.2%) · منطقة الطلب 6.29–6.919 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 2,
-   "last": 9.05,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.1,
+   "sessions": 3,
+   "last": 9.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 23.9,
    "max_dd_pct": 9.1,
-   "ret_pct": 20.7,
+   "ret_pct": 22.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -27331,13 +27350,13 @@
     "✂️ تقسيم عكسي 1:100 قبل 10 يوم"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 25.6 · دعم 1.4601 (عنه 19.2%) · منطقة الطلب 1.4601–1.6061 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 99% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:100 قبل 10 يوم",
-   "sessions": 2,
-   "last": 1.69,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.74,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-27",
-   "max_gain_pct": 0.0,
+   "max_gain_pct": 2.6,
    "max_dd_pct": -17.2,
-   "ret_pct": -2.9
+   "ret_pct": 0.0
   },
   {
    "id": "faisal_dev:AUUD:2026-11-27",
@@ -27378,12 +27397,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 2.855,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.1,
+   "sessions": 3,
+   "last": 2.85,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 12.5,
    "max_dd_pct": -6.2,
-   "ret_pct": 11.1
+   "ret_pct": 10.9
   },
   {
    "id": "faisal_dev:GNPX:2026-11-27",
@@ -27424,12 +27443,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 2.14,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 42.2,
+   "sessions": 3,
+   "last": 2.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 43.1,
    "max_dd_pct": 0.0,
-   "ret_pct": 39.9,
+   "ret_pct": 40.5,
    "t1_date": "2026-11-30"
   },
   {
@@ -27471,12 +27490,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 3.13,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 13.8,
+   "sessions": 3,
+   "last": 3.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 15.8,
    "max_dd_pct": 5.1,
-   "ret_pct": 11.0,
+   "ret_pct": 13.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -27518,12 +27537,12 @@
    },
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 2,
-   "last": 2.555,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 2.58,
+   "last_date": "2026-12-02",
    "max_gain_pct": 14.9,
    "max_dd_pct": 1.0,
-   "ret_pct": 12.1,
+   "ret_pct": 13.2,
    "t1_date": "2026-11-30"
   },
   {
@@ -27557,12 +27576,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 2.855,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.1,
+   "sessions": 3,
+   "last": 2.85,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 12.5,
    "max_dd_pct": -6.2,
-   "ret_pct": 11.1
+   "ret_pct": 10.9
   },
   {
    "id": "faisal_orig:RDZN:2026-11-27",
@@ -27595,12 +27614,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 1.06,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.09,
+   "last_date": "2026-12-02",
    "max_gain_pct": 14.7,
    "max_dd_pct": -3.9,
-   "ret_pct": 3.9,
+   "ret_pct": 6.9,
    "t1_date": "2026-11-30"
   },
   {
@@ -27609,7 +27628,7 @@
    "radar_name": "📜 فيصل الأصلي",
    "sub1": false,
    "opened_at": "2026-11-27 16:09",
-   "result": "open",
+   "result": "t1",
    "horizon": 20,
    "symbol": "BYAH",
    "status": "near",
@@ -27634,12 +27653,13 @@
    "conf_similar": null,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 2,
-   "last": 1.2,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 7.9,
+   "sessions": 3,
+   "last": 1.9703,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 84.2,
    "max_dd_pct": -2.6,
-   "ret_pct": 5.3
+   "ret_pct": 72.8,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_orig:GNPX:2026-11-27",
@@ -27672,12 +27692,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 2.14,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 42.2,
+   "sessions": 3,
+   "last": 2.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 43.1,
    "max_dd_pct": 0.0,
-   "ret_pct": 39.9,
+   "ret_pct": 40.5,
    "t1_date": "2026-11-30"
   },
   {
@@ -27711,12 +27731,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 3.44,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 3.52,
+   "last_date": "2026-12-02",
    "max_gain_pct": 41.2,
    "max_dd_pct": 19.7,
-   "ret_pct": 25.5,
+   "ret_pct": 28.5,
    "t1_date": "2026-11-30"
   },
   {
@@ -27746,12 +27766,12 @@
    "accum": null,
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 2,
-   "last": 2.18,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 2.04,
+   "last_date": "2026-12-02",
    "max_gain_pct": 42.2,
    "max_dd_pct": -3.7,
-   "ret_pct": 29.8,
+   "ret_pct": 21.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -27777,12 +27797,12 @@
    "rand_p": 0.447,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 1.06,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.09,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.8,
    "max_dd_pct": -3.0,
-   "ret_pct": 5.0,
+   "ret_pct": 7.9,
    "t1_date": "2026-11-30"
   },
   {
@@ -27808,12 +27828,12 @@
    "rand_p": 0.073,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 2,
-   "last": 1.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 16.4,
+   "sessions": 3,
+   "last": 1.55,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 27.0,
    "max_dd_pct": 2.5,
-   "ret_pct": 10.7
+   "ret_pct": 27.0
   },
   {
    "id": "merged:FATE:2026-11-27",
@@ -27846,12 +27866,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 31.3 · دعم 0.9 (عنه 20.0%) · منطقة الطلب 0.9–0.99 · ارتكاز، Former Runner، Gap Fill",
-   "sessions": 2,
-   "last": 1.08,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.105,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.7,
    "max_dd_pct": -5.6,
-   "ret_pct": 0.0
+   "ret_pct": 2.3
   },
   {
    "id": "merged:AGMB:2026-11-27",
@@ -27884,12 +27904,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 43.8 · دعم 5.39 (عنه 22.0%) · منطقة الطلب 5.39–5.929 · ارتكاز، Former Runner، Gap Fill",
-   "sessions": 2,
-   "last": 6.8,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 7.03,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.0,
    "max_dd_pct": -1.0,
-   "ret_pct": 3.4,
+   "ret_pct": 6.9,
    "t1_date": "2026-11-30"
   },
   {
@@ -27917,12 +27937,12 @@
    "flag": "🇨🇳",
    "country_ar": "الصين",
    "why": "🏹 جمّع بالمنطقة 1.06–1.19 · الانطلاق فوق 1.39 · انهار 98.6% · طار 6× · فلووت 3.00M 🔥 ذري\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 98% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:10 قبل 137 يوم\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 2,
-   "last": 1.22,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.21,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.2,
    "max_dd_pct": -6.3,
-   "ret_pct": -3.2,
+   "ret_pct": -4.0,
    "zone_alerted": "2026-12-01"
   },
   {
@@ -27948,12 +27968,12 @@
    "rand_p": 0.058,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 2,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.0001,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.9,
    "max_dd_pct": -7.4,
-   "ret_pct": -0.0
+   "ret_pct": 0.0
   },
   {
    "id": "merged:VUZI:2026-11-27",
@@ -27986,12 +28006,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 37.0 · دعم 1.08 (عنه 18.5%) · منطقة الطلب 1.08–1.188 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 2,
-   "last": 1.42,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 14.8,
    "max_dd_pct": -1.6,
-   "ret_pct": 10.9,
+   "ret_pct": 11.7,
    "t1_date": "2026-11-30"
   },
   {
@@ -28033,12 +28053,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 1.3,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.32,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.1,
    "max_dd_pct": -0.8,
-   "ret_pct": 3.2
+   "ret_pct": 4.8
   },
   {
    "id": "insiders:PDYN:2026-11-27",
@@ -28063,12 +28083,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 3.55,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 3.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 39.8,
    "max_dd_pct": 2.3,
-   "ret_pct": 36.0,
+   "ret_pct": 31.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -28133,12 +28153,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 1.19,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.175,
+   "last_date": "2026-12-02",
    "max_gain_pct": 16.8,
    "max_dd_pct": -1.9,
-   "ret_pct": 11.2
+   "ret_pct": 9.8
   },
   {
    "id": "schools:GOW:2026-11-27",
@@ -28193,12 +28213,12 @@
    "rand_p": 0.139,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 2,
-   "last": 1.25,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 10.8,
+   "sessions": 3,
+   "last": 1.3,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 20.8,
    "max_dd_pct": -4.2,
-   "ret_pct": 4.2
+   "ret_pct": 8.3
   },
   {
    "id": "schools:FMFC:2026-11-27",
@@ -28350,12 +28370,12 @@
    },
    "flag": "🇦🇺",
    "country_ar": "أستراليا",
-   "sessions": 1,
-   "last": 2.05,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.03,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.9,
    "max_dd_pct": -8.9,
-   "ret_pct": -4.2
+   "ret_pct": -5.1
   },
   {
    "id": "faisal_orig:GOW:2026-11-30",
@@ -28427,12 +28447,12 @@
    "conf_similar": null,
    "flag": "🇦🇺",
    "country_ar": "أستراليا",
-   "sessions": 1,
-   "last": 2.05,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.03,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.9,
    "max_dd_pct": -8.9,
-   "ret_pct": -4.2
+   "ret_pct": -5.1
   },
   {
    "id": "faisal_orig:UFG:2026-11-30",
@@ -28463,12 +28483,12 @@
    "conf_label": null,
    "conf_base": null,
    "conf_similar": null,
-   "sessions": 1,
-   "last": 1.75,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 1.57,
+   "last_date": "2026-12-02",
    "max_gain_pct": 4.3,
-   "max_dd_pct": -8.9,
-   "ret_pct": -8.9
+   "max_dd_pct": -19.3,
+   "ret_pct": -18.2
   },
   {
    "id": "abdullah:FMFC:2026-11-30",
@@ -28497,12 +28517,12 @@
    "accum": null,
    "flag": "🇰🇭",
    "country_ar": "كمبوديا",
-   "sessions": 1,
-   "last": 1.13,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 1.18,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.0,
    "max_dd_pct": -5.4,
-   "ret_pct": 1.8
+   "ret_pct": 6.3
   },
   {
    "id": "accumulation:SGRX:2026-11-30",
@@ -28526,12 +28546,12 @@
    "dilution": "medium",
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 1,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.3,
    "max_dd_pct": -2.0,
-   "ret_pct": 1.7
+   "ret_pct": 2.7
   },
   {
    "id": "schools:PFAI:2026-11-30",
@@ -28556,12 +28576,12 @@
    "rand_p": 0.022,
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 1,
-   "last": 2.555,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.58,
+   "last_date": "2026-12-02",
    "max_gain_pct": 12.1,
    "max_dd_pct": 1.3,
-   "ret_pct": 10.1
+   "ret_pct": 11.2
   },
   {
    "id": "schools:PDYN:2026-11-30",
@@ -28586,12 +28606,12 @@
    "rand_p": 0.192,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 3.55,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 3.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 22.9,
    "max_dd_pct": 10.8,
-   "ret_pct": 19.5
+   "ret_pct": 15.5
   },
   {
    "id": "merged:GMEX:2026-11-30",
@@ -28627,13 +28647,13 @@
     "✂️ تقسيم عكسي 1:19 قبل 3 يوم"
    ],
    "why": "🚀 طيران · أعلى 5% · RSI 18.6 · دعم 1.995 (عنه 16.3%) · منطقة الطلب 1.995–2.1945 · ارتكاز، Former Runner، Gap Fill، قروبات ⚠، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:19 قبل 3 يوم",
-   "sessions": 1,
-   "last": 2.05,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.03,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-30",
    "max_gain_pct": -6.0,
    "max_dd_pct": -15.9,
-   "ret_pct": -11.6
+   "ret_pct": -12.5
   },
   {
    "id": "faisal_dev:UFG:2026-11-30",
@@ -28641,7 +28661,7 @@
    "radar_name": "📡 فيصل المطوّر",
    "sub1": false,
    "opened_at": "2026-11-30 16:13",
-   "result": "open",
+   "result": "stop",
    "horizon": 10,
    "symbol": "UFG",
    "status": "ready",
@@ -28672,12 +28692,13 @@
     "avg_win": 0.08,
     "avg_miss": -0.114
    },
-   "sessions": 1,
-   "last": 1.75,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 1.57,
+   "last_date": "2026-12-02",
    "max_gain_pct": -3.3,
-   "max_dd_pct": -15.5,
-   "ret_pct": -15.5
+   "max_dd_pct": -25.1,
+   "ret_pct": -24.2,
+   "closed": "2026-12-02"
   },
   {
    "id": "faisal_dil:SDOT:2026-11-30",
@@ -28718,12 +28739,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 3.49,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 38.6,
+   "sessions": 2,
+   "last": 3.815,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 45.0,
    "max_dd_pct": 1.8,
-   "ret_pct": 24.0,
+   "ret_pct": 35.6,
    "t1_date": "2026-12-01"
   },
   {
@@ -28765,12 +28786,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 2.68,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.74,
+   "last_date": "2026-12-02",
    "max_gain_pct": 0.3,
    "max_dd_pct": -11.3,
-   "ret_pct": -5.3
+   "ret_pct": -3.2
   },
   {
    "id": "faisal_dil:RENT:2026-11-30",
@@ -28811,12 +28832,12 @@
    },
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 1.715,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 1.71,
+   "last_date": "2026-12-02",
    "max_gain_pct": -0.3,
-   "max_dd_pct": -3.7,
-   "ret_pct": -3.4
+   "max_dd_pct": -5.4,
+   "ret_pct": -3.7
   },
   {
    "id": "faisal_dil:WHLR:2026-11-30",
@@ -28886,12 +28907,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 2.06,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.04,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.2,
    "max_dd_pct": 2.8,
-   "ret_pct": 5.6
+   "ret_pct": 4.6
   },
   {
    "id": "schools:AIBZ:2026-11-30",
@@ -28916,12 +28937,12 @@
    "rand_p": 0.111,
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 1,
-   "last": 2.6,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.7,
+   "sessions": 2,
+   "last": 2.68,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 26.0,
    "max_dd_pct": 4.0,
-   "ret_pct": 20.9
+   "ret_pct": 24.7
   },
   {
    "id": "schools:WRAP:2026-11-30",
@@ -28944,12 +28965,12 @@
    "why": "⚖️ وايكوف · سبرنق + اختبار (وايكوف) · توافق 1/3",
    "dilution": "none",
    "rand_p": 0.343,
-   "sessions": 1,
-   "last": 1.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.1,
+   "sessions": 2,
+   "last": 1.38,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 14.5,
    "max_dd_pct": 6.5,
-   "ret_pct": 8.9
+   "ret_pct": 11.3
   },
   {
    "id": "merged:STFS:2026-11-30",
@@ -28984,10 +29005,10 @@
     "✂️ تقسيم عكسي 1:40 قبل 262 يوم"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 61.4 · دعم 4.45 (عنه 19.8%) · منطقة الطلب 4.45–4.895 · ارتكاز، Former Runner، Gap Fill، W، استنفد النزول",
-   "sessions": 1,
+   "sessions": 2,
    "last": 5.42,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 2.4,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 4.1,
    "max_dd_pct": -1.7,
    "ret_pct": 1.7
   },
@@ -29024,12 +29045,12 @@
     "تحت 1$ من 26 جلسة (الإنذار بعد 30 جلسة متتالية)"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 39.4 · دعم 0.66 (عنه 8.3%) · منطقة الطلب 0.66–0.726 · ارتكاز، Former Runner، Gap Fill، W\n⚠ خطر شطب متوسط: تحت 1$ من 26 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 1,
-   "last": 0.8,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 16.5,
+   "sessions": 2,
+   "last": 0.859,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 20.3,
    "max_dd_pct": 8.7,
-   "ret_pct": 12.0,
+   "ret_pct": 20.2,
    "t1_date": "2026-12-01"
   },
   {
@@ -29108,13 +29129,13 @@
     "✂️ تقسيم عكسي 1:12 قبل 357 يوم"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 50.3 · دعم 2.49 (عنه 0.0%) · منطقة الطلب 2.49–2.739 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 1,
-   "last": 3.6,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 3.7399,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-30",
-   "max_gain_pct": 55.8,
+   "max_gain_pct": 56.6,
    "max_dd_pct": 22.9,
-   "ret_pct": 44.6,
+   "ret_pct": 50.2,
    "t1_date": "2026-12-01"
   },
   {
@@ -29142,12 +29163,12 @@
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
    "why": "🏹 جمّع بالمنطقة 6.00–9.20 · الانطلاق فوق 14.00 · انهار 100.0% · طار 5× · فلووت ؟\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:16 قبل 66 يوم\n🩸 <b>خطر نزيف عالي</b> (40% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 1,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 9.7,
+   "sessions": 2,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 10.0,
    "max_dd_pct": -7.0,
-   "ret_pct": 2.7
+   "ret_pct": -1.0
   },
   {
    "id": "faisal_orig:ANIX:2026-11-30",
@@ -29219,13 +29240,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 30.8 · دعم 2.03 (عنه 5.2%) · منطقة الطلب 2.03–2.233 · ارتكاز، Gap Fill، استنفد النزول",
-   "sessions": 1,
-   "last": 2.045,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.115,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-11-30",
    "max_gain_pct": 3.0,
    "max_dd_pct": -5.9,
-   "ret_pct": -4.2
+   "ret_pct": -0.9
   },
   {
    "id": "merged:JYD:2026-11-30",
@@ -29258,12 +29279,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🚀 طيران · أعلى 2% · RSI 58.3 · دعم 1.32 (عنه 22.7%) · منطقة الطلب 1.32–1.452 · ارتكاز، Former Runner، Gap Fill، استنفد النزول",
-   "sessions": 1,
-   "last": 1.7,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 8.3,
+   "sessions": 2,
+   "last": 1.71,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 10.5,
    "max_dd_pct": -2.5,
-   "ret_pct": 4.9
+   "ret_pct": 5.6
   },
   {
    "id": "faisal_dil:SXTC:2026-11-30",
@@ -29304,12 +29325,12 @@
    },
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 1,
-   "last": 3.21,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 3.12,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.4,
    "max_dd_pct": -11.6,
-   "ret_pct": 0.6
+   "ret_pct": -2.2
   },
   {
    "id": "schools:WYHG:2026-11-30",
@@ -29334,12 +29355,12 @@
    "rand_p": 0.25,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 1,
-   "last": 3.06,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 4.7,
+   "sessions": 2,
+   "last": 3.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 5.7,
    "max_dd_pct": -4.0,
-   "ret_pct": 2.0
+   "ret_pct": 5.0
   },
   {
    "id": "accumulation:NWTG:2026-11-30",
@@ -29363,12 +29384,12 @@
    "dilution": "none",
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 1,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.9,
    "max_dd_pct": 0.8,
-   "ret_pct": 19.4,
+   "ret_pct": 18.7,
    "t1_date": "2026-12-01"
   },
   {
@@ -29394,9 +29415,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 0,
-   "last": 3.44,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 3.505,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 12.7,
+   "max_dd_pct": 9.9,
+   "ret_pct": 10.0
   },
   {
    "id": "insiders:BMR:2026-12-01",
@@ -29421,9 +29445,12 @@
    "accum": null,
    "flag": "🇮🇱",
    "country_ar": "إسرائيل",
-   "sessions": 0,
-   "last": 1.04,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.06,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 9.9,
+   "max_dd_pct": 5.0,
+   "ret_pct": 5.0
   },
   {
    "id": "schools:NMAD:2026-12-01",
@@ -29448,9 +29475,12 @@
    "rand_p": 0.221,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 0,
-   "last": 3.44,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 3.505,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 11.1,
+   "max_dd_pct": 8.4,
+   "ret_pct": 8.5
   },
   {
    "id": "merged:BGDE:2026-12-01",
@@ -29458,7 +29488,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-12-01 14:46",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "BGDE",
    "status": "near",
@@ -29483,10 +29513,14 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 10% · RSI 41.2 · دعم 2.37 (عنه 9.3%) · منطقة الطلب 2.37–2.607 · ارتكاز، Former Runner، Gap Fill، سحب سيولة، استنفد النزول",
-   "sessions": 0,
-   "last": 2.57,
-   "last_date": "2026-12-01",
-   "zone_alerted": "2026-12-01"
+   "sessions": 1,
+   "last": 2.625,
+   "last_date": "2026-12-02",
+   "zone_alerted": "2026-12-01",
+   "max_gain_pct": 7.3,
+   "max_dd_pct": -6.9,
+   "ret_pct": 1.4,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "merged:AMBR:2026-12-01",
@@ -29494,7 +29528,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": true,
    "opened_at": "2026-12-01 14:46",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "AMBR",
    "status": "ready",
@@ -29521,10 +29555,14 @@
     "تحت 1$ من 7 جلسة (الإنذار بعد 30 جلسة متتالية)"
    ],
    "why": "🚀 طيران · أعلى 10% · RSI 37.7 · دعم 0.8298 (عنه 4.0%) · منطقة الطلب 0.8298–0.9128 · ارتكاز، Former Runner، Gap Fill، سحب سيولة، زخم\n⚠ خطر شطب متوسط: تحت 1$ من 7 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 0,
-   "last": 1.43,
-   "last_date": "2026-12-01",
-   "zone_alerted": "2026-12-01"
+   "sessions": 1,
+   "last": 1.16,
+   "last_date": "2026-12-02",
+   "zone_alerted": "2026-12-01",
+   "max_gain_pct": 54.1,
+   "max_dd_pct": 33.3,
+   "ret_pct": 34.4,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "merged:BIAF:2026-12-01",
@@ -29532,7 +29570,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-12-01 14:46",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "BIAF",
    "status": "near",
@@ -29560,9 +29598,13 @@
     "✂️ تقسيم عكسي 1:15 قبل 99 يوم"
    ],
    "why": "🚀 طيران · أعلى 10% · RSI 32.5 · دعم 1.33 (عنه 22.2%) · منطقة الطلب 1.33–1.463 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول، زخم\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 98% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:15 قبل 99 يوم",
-   "sessions": 0,
-   "last": 2.65,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.1301,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 46.8,
+   "max_dd_pct": 28.0,
+   "ret_pct": 31.1,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "merged:BYAH:2026-12-01",
@@ -29570,7 +29612,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-12-01 14:46",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "BYAH",
    "status": "near",
@@ -29598,9 +29640,13 @@
     "✂️ تقسيم عكسي 1:8 قبل 117 يوم"
    ],
    "why": "🚀 طيران · أعلى 10% · RSI 37.7 · دعم 0.7928 (عنه 47.6%) · منطقة الطلب 0.7928–0.8721 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 99% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:8 قبل 117 يوم",
-   "sessions": 0,
-   "last": 1.2,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.9703,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 79.5,
+   "max_dd_pct": 43.6,
+   "ret_pct": 68.4,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_dev:NRSN:2026-12-01",
@@ -29608,7 +29654,7 @@
    "radar_name": "📡 فيصل المطوّر",
    "sub1": false,
    "opened_at": "2026-12-01 15:43",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "NRSN",
    "status": "near",
@@ -29641,9 +29687,13 @@
    },
    "flag": "🇮🇱",
    "country_ar": "إسرائيل",
-   "sessions": 0,
-   "last": 1.12,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.3001,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 18.5,
+   "max_dd_pct": -8.4,
+   "ret_pct": 9.3,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_dil:WSHP:2026-12-01",
@@ -29684,9 +29734,12 @@
    },
    "flag": "🇯🇪",
    "country_ar": "جيرسي",
-   "sessions": 0,
-   "last": 1.65,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.665,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 8.2,
+   "max_dd_pct": -0.7,
+   "ret_pct": 5.4
   },
   {
    "id": "faisal_orig:NRSN:2026-12-01",
@@ -29694,7 +29747,7 @@
    "radar_name": "📜 فيصل الأصلي",
    "sub1": false,
    "opened_at": "2026-12-01 15:43",
-   "result": "open",
+   "result": "t1",
    "horizon": 20,
    "symbol": "NRSN",
    "status": "near",
@@ -29719,9 +29772,13 @@
    "conf_similar": null,
    "flag": "🇮🇱",
    "country_ar": "إسرائيل",
-   "sessions": 0,
-   "last": 1.12,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.3001,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 14.6,
+   "max_dd_pct": -11.4,
+   "ret_pct": 5.7,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "faisal_orig:ANIX:2026-12-01",
@@ -29754,9 +29811,12 @@
    "conf_similar": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 0,
-   "last": 2.52,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.56,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 7.0,
+   "max_dd_pct": 2.5,
+   "ret_pct": 5.0
   },
   {
    "id": "abdullah:NWTG:2026-12-01",
@@ -29785,9 +29845,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 0,
-   "last": 0.9301,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 11.9,
+   "max_dd_pct": 6.1,
+   "ret_pct": 6.1
   },
   {
    "id": "merged:PLBY:2026-12-01",
@@ -29820,9 +29883,12 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 62.2 · دعم 1.05 (عنه 32.9%) · منطقة الطلب 1.05–1.155 · ارتكاز، Former Runner، Gap Fill، W",
-   "sessions": 0,
-   "last": 1.38,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.406,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 1.8,
+   "max_dd_pct": -1.8,
+   "ret_pct": 0.8
   },
   {
    "id": "merged:IMCC:2026-12-01",
@@ -29830,7 +29896,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-12-01 15:43",
-   "result": "open",
+   "result": "stop",
    "horizon": 10,
    "symbol": "IMCC",
    "status": "near",
@@ -29858,9 +29924,13 @@
     "✂️ تقسيم عكسي 1:3 قبل 8 يوم"
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 35.0 · دعم 1.08 (عنه 38.0%) · منطقة الطلب 1.08–1.188 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 99% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:3 قبل 8 يوم",
-   "sessions": 0,
-   "last": 1.61,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 0.5783,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -53.0,
+   "max_dd_pct": -65.1,
+   "ret_pct": -61.2,
+   "closed": "2026-12-02"
   },
   {
    "id": "merged:WXM:2026-12-01",
@@ -29896,10 +29966,13 @@
     "✂️ تقسيم عكسي 1:10 قبل 180 يوم"
    ],
    "why": "🚀 طيران · أعلى 5% · RSI 31.5 · دعم 1.0 (عنه 18.5%) · منطقة الطلب 1.0–1.1 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⚠ خطر شطب متوسط: منهار 85% + سعر 1.19$",
-   "sessions": 0,
-   "last": 1.11,
-   "last_date": "2026-12-01",
-   "zone_alerted": "2026-12-01"
+   "sessions": 1,
+   "last": 1.145,
+   "last_date": "2026-12-02",
+   "zone_alerted": "2026-12-01",
+   "max_gain_pct": -1.3,
+   "max_dd_pct": -10.5,
+   "ret_pct": -3.4
   },
   {
    "id": "merged:GENK:2026-12-01",
@@ -29934,9 +30007,12 @@
     "تحت 1$ من 13 جلسة (الإنذار بعد 30 جلسة متتالية)"
    ],
    "why": "🚀 طيران · أعلى 10% · RSI 30.8 · دعم 0.6786 (عنه 14.4%) · منطقة الطلب 0.6786–0.7465 · ارتكاز، Gap Fill، استنفد النزول\n⚠ خطر شطب متوسط: تحت 1$ من 13 جلسة (الإنذار بعد 30 جلسة متتالية)",
-   "sessions": 0,
-   "last": 0.7523,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 0.7801,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 1.2,
+   "max_dd_pct": -8.5,
+   "ret_pct": 0.5
   },
   {
    "id": "insiders:XGPU:2026-12-01",
@@ -29961,9 +30037,12 @@
    "accum": null,
    "flag": "🇺🇸",
    "country_ar": "أمريكا",
-   "sessions": 0,
-   "last": 1.74,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.77,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 6.0,
+   "max_dd_pct": 6.0,
+   "ret_pct": 6.0
   },
   {
    "id": "schools:YJ:2026-12-01",
@@ -29988,9 +30067,12 @@
    "rand_p": 0.174,
    "flag": "🇨🇳",
    "country_ar": "الصين",
-   "sessions": 0,
-   "last": 1.21,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -0.7,
+   "max_dd_pct": -5.7,
+   "ret_pct": -5.7
   },
   {
    "id": "merged:FEMY:2026-12-01",
@@ -30026,9 +30108,12 @@
     "✂️ تقسيم عكسي 1:20 قبل 176 يوم"
    ],
    "why": "🎯 ثبات · أعلى 10% · RSI 43.0 · دعم 1.07 (عنه 17.8%) · منطقة الطلب 1.07–1.177 · ارتكاز، Former Runner، Gap Fill، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 93% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 176 يوم",
-   "sessions": 0,
-   "last": 1.25,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.29,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 4.3,
+   "max_dd_pct": -2.4,
+   "ret_pct": 2.4
   },
   {
    "id": "merged:NCPL:2026-12-01",
@@ -30061,9 +30146,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🚀 طيران · أعلى 2% · RSI 40.8 · دعم 1.05 (عنه 9.5%) · منطقة الطلب 1.05–1.155 · ارتكاز، Former Runner، Gap Fill، سحب سيولة، استنفد النزول",
-   "sessions": 0,
-   "last": 1.24,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 4.3,
+   "max_dd_pct": -4.8,
+   "ret_pct": 0.0,
+   "zone_alerted": "2026-12-02"
   },
   {
    "id": "hunt:EDSA:2026-12-01",
@@ -30090,9 +30179,12 @@
    "flag": "🇨🇦",
    "country_ar": "كندا",
    "why": "🏹 جمّع بالمنطقة 1.73–2.04 · الانطلاق فوق 2.51 · انهار 88.3% · طار 1× · فلووت 5.04M\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
-   "sessions": 0,
-   "last": 2.36,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.47,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 4.0,
+   "max_dd_pct": -0.6,
+   "ret_pct": 3.6
   },
   {
    "id": "faisal_orig:INHD:2026-12-01",
@@ -30100,7 +30192,7 @@
    "radar_name": "📜 فيصل الأصلي",
    "sub1": false,
    "opened_at": "2026-12-01 22:00",
-   "result": "open",
+   "result": "stop",
    "horizon": 20,
    "symbol": "INHD",
    "status": "near",
@@ -30125,9 +30217,13 @@
    "conf_similar": null,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 0,
-   "last": 2.86,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.695,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 2.6,
+   "max_dd_pct": -18.2,
+   "ret_pct": -5.8,
+   "closed": "2026-12-02"
   },
   {
    "id": "accumulation:NTCL:2026-12-01",
@@ -30151,9 +30247,12 @@
    "dilution": "high",
    "flag": "🇸🇬",
    "country_ar": "سنغافورة",
-   "sessions": 0,
-   "last": 2.18,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.04,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -2.1,
+   "max_dd_pct": -7.3,
+   "ret_pct": -6.4
   },
   {
    "id": "accumulation:AIBZ:2026-12-01",
@@ -30177,9 +30276,12 @@
    "dilution": "medium",
    "flag": "🇨🇦",
    "country_ar": "كندا",
-   "sessions": 0,
-   "last": 2.6,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.68,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 4.2,
+   "max_dd_pct": -3.8,
+   "ret_pct": 3.1
   },
   {
    "id": "schools:INHD:2026-12-01",
@@ -30204,9 +30306,12 @@
    "rand_p": 0.37,
    "flag": "🇭🇰",
    "country_ar": "هونغ كونغ",
-   "sessions": 0,
-   "last": 2.86,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.695,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 2.6,
+   "max_dd_pct": -18.2,
+   "ret_pct": -5.8
   },
   {
    "id": "merged:YDES:2026-12-01",
@@ -30214,7 +30319,7 @@
    "radar_name": "🎯 الجاهزة (فيصل المدمج)",
    "sub1": false,
    "opened_at": "2026-12-01 22:00",
-   "result": "open",
+   "result": "t1",
    "horizon": 10,
    "symbol": "YDES",
    "status": "near",
@@ -30239,9 +30344,13 @@
    "delist_level": 0,
    "delist_reasons": [],
    "why": "🎯 ثبات · أعلى 5% · RSI 46.9 · دعم 4.135 (عنه 23.8%) · منطقة الطلب 4.135–4.5485 · ارتكاز، Former Runner، Gap Fill، W",
-   "sessions": 0,
-   "last": 5.12,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 5.54,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 9.2,
+   "max_dd_pct": 3.5,
+   "ret_pct": 8.2,
+   "t1_date": "2026-12-02"
   },
   {
    "id": "schools:VSA:2026-12-01",
@@ -30303,8 +30412,8 @@
    ],
    "why": "🎯 ثبات · أعلى 5% · RSI 49.4 · دعم 1.6 (عنه 24.4%) · منطقة الطلب 1.6–1.76 · ارتكاز، Former Runner، Gap Fill، W، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 109 يوم",
    "sessions": 0,
-   "last": 1.99,
-   "last_date": "2026-12-01"
+   "last": 2.11,
+   "last_date": "2026-12-02"
   },
   {
    "id": "merged:SDOT:2026-12-02",
@@ -30341,8 +30450,8 @@
    ],
    "why": "🚀 طيران · أعلى 5% · RSI 31.5 · دعم 2.7499 (عنه 26.9%) · منطقة الطلب 2.7499–3.0249 · ارتكاز، Former Runner، Gap Fill، استنفد النزول، زخم\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 95% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 188 يوم",
    "sessions": 0,
-   "last": 3.49,
-   "last_date": "2026-12-01"
+   "last": 3.815,
+   "last_date": "2026-12-02"
   },
   {
    "id": "merged:NRSN:2026-12-02",
@@ -30379,8 +30488,8 @@
    ],
    "why": "🚀 طيران · أعلى 5% · RSI 34.2 · دعم 1.05 (عنه 6.7%) · منطقة الطلب 1.05–1.155 · ارتكاز، Former Runner، Gap Fill، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 95% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:20 قبل 78 يوم",
    "sessions": 0,
-   "last": 1.12,
-   "last_date": "2026-12-01",
+   "last": 1.3001,
+   "last_date": "2026-12-02",
    "zone_alerted": "2026-12-01"
   },
   {
@@ -30408,9 +30517,424 @@
    "flag": null,
    "country_ar": null,
    "why": "🏹 جمّع بالمنطقة 0.380–0.652 · الانطلاق فوق 1.06 · انهار 94.5% · طار 3× · فلووت ؟\n⛔ <b>تحذير شطب عالي</b>: ⛔ سوّى تقسيم عكسي 1:15 (2025-12-02) خلال آخر سنة ورجع تحت 1$ — حسب قواعد ناسداك الجديدة ما له مهلة، معرّض للشطب. ما يترشح.، 💀 منهار 93% من قمة السنة — خطر موت/شطب عالي جداً\n🩸 <b>خطر نزيف عالي</b> (46% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
+   "sessions": 1,
+   "last": 0.84,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -1.5,
+   "max_dd_pct": -6.4,
+   "ret_pct": -1.8
+  },
+  {
+   "id": "faisal_dev:UPLD:2026-12-02",
+   "radar": "faisal_dev",
+   "radar_name": "📡 فيصل المطوّر",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 10,
+   "symbol": "UPLD",
+   "status": "ready",
+   "label": "✅ مطابق",
+   "entry": 1.4,
+   "stop": 1.1655,
+   "t1": 1.71,
+   "zone": [
+    1.295,
+    1.4245
+   ],
+   "t2": 2.775,
+   "score": 88.1,
+   "date": "2026-12-02",
+   "name": "UPLD",
+   "why": "RSI 24.7 · دعم 1.29 (عنه 8.1%) · منطقة الطلب 1.29–1.42",
+   "dilution": "none",
+   "accum": null,
+   "conf": 0.246,
+   "conf_label": "متوسطة",
+   "conf_base": 0.3193234238851871,
+   "conf_similar": {
+    "n": 975,
+    "hit": 0.294,
+    "lose": 0.503,
+    "mean": -0.004,
+    "median": -0.003,
+    "avg_win": 0.16,
+    "avg_miss": -0.073
+   },
    "sessions": 0,
-   "last": 0.855,
-   "last_date": "2026-12-01"
+   "last": 1.41,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "faisal_orig:UPLD:2026-12-02",
+   "radar": "faisal_orig",
+   "radar_name": "📜 فيصل الأصلي",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 20,
+   "symbol": "UPLD",
+   "status": "ready",
+   "label": "✅ مطابق",
+   "entry": 1.35,
+   "stop": 1.2561,
+   "t1": 1.71,
+   "zone": [
+    1.295,
+    1.4245
+   ],
+   "t2": 2.75,
+   "score": 75.5,
+   "date": "2026-12-02",
+   "name": "UPLD",
+   "why": "RSI 24.1 · دعم 1.29 (عنه 4.2%) · منطقة الطلب 1.29–1.42",
+   "dilution": "none",
+   "accum": null,
+   "conf": null,
+   "conf_label": null,
+   "conf_base": null,
+   "conf_similar": null,
+   "sessions": 0,
+   "last": 1.41,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "abdullah:COSM:2026-12-02",
+   "radar": "abdullah",
+   "radar_name": "🌊 عبدالله",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 20,
+   "symbol": "COSM",
+   "status": "near",
+   "label": "🟡 بدأ يتماسك",
+   "entry": 2.8242,
+   "stop": 2.4623,
+   "zone": [
+    2.7359,
+    2.8727
+   ],
+   "t1": 3.18,
+   "t2": 8.0,
+   "score": 63.2,
+   "date": "2026-12-02",
+   "name": "Cosmos Health Inc.",
+   "why": "موجة 3.56→8.00 · دعم 2.74 · اختبر 2 مرات · تماسك 4 جلسة",
+   "dilution": "none",
+   "accum": null,
+   "flag": "🇬🇷",
+   "country_ar": "اليونان",
+   "sessions": 0,
+   "last": 2.875,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "abdullah:ARTL:2026-12-02",
+   "radar": "abdullah",
+   "radar_name": "🌊 عبدالله",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 20,
+   "symbol": "ARTL",
+   "status": "near",
+   "label": "🟡 بدأ يتماسك",
+   "entry": 1.65,
+   "stop": 1.377,
+   "zone": [
+    1.53,
+    1.6065
+   ],
+   "t1": 1.79,
+   "t2": 15.73,
+   "score": 57.2,
+   "date": "2026-12-02",
+   "name": "Artelo Biosciences, Inc.",
+   "why": "موجة 3.45→15.73 · دعم 1.53 · اختبر 2 مرات · تماسك 4 جلسة",
+   "dilution": "none",
+   "accum": null,
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "sessions": 0,
+   "last": 1.65,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "accumulation:ARTL:2026-12-02",
+   "radar": "accumulation",
+   "radar_name": "🔍 التجميع",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 20,
+   "symbol": "ARTL",
+   "status": "near",
+   "label": "🟡 تجميع محتمل",
+   "entry": 1.64,
+   "stop": 1.17,
+   "t1": 1.799,
+   "t2": 7.31,
+   "score": 58.0,
+   "date": "2026-12-02",
+   "name": "Artelo Biosciences, Inc.",
+   "why": "قاعدة 12 جلسة بين 1.31 و 1.80",
+   "dilution": "none",
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "sessions": 0,
+   "last": 1.65,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "accumulation:JZXN:2026-12-02",
+   "radar": "accumulation",
+   "radar_name": "🔍 التجميع",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 20,
+   "symbol": "JZXN",
+   "status": "near",
+   "label": "🟡 تجميع محتمل",
+   "entry": 1.0001,
+   "stop": 0.657,
+   "t1": 1.099,
+   "t2": 1.6485,
+   "score": 56.0,
+   "date": "2026-12-02",
+   "name": "Jiuzi Holdings, Inc.",
+   "why": "قاعدة 10 جلسة بين 0.766 و 1.10",
+   "dilution": "none",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "sessions": 0,
+   "last": 1.0001,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "schools:AIXI:2026-12-02",
+   "radar": "schools",
+   "radar_name": "🧭 المدارس",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 10,
+   "symbol": "AIXI",
+   "status": "near",
+   "label": "🟡 جيد",
+   "entry": 2.2605,
+   "stop": 1.261,
+   "t1": 3.44,
+   "t2": null,
+   "score": 84,
+   "date": "2026-12-02",
+   "name": "XIAO-I Corporation",
+   "why": "〰️ إليوت · نهاية تصحيح ABC (إليوت) · توافق 1/3",
+   "dilution": "none",
+   "rand_p": 0.153,
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "sessions": 0,
+   "last": 2.21,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "merged:GPRO:2026-12-02",
+   "radar": "merged",
+   "radar_name": "🎯 الجاهزة (فيصل المدمج)",
+   "sub1": true,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 10,
+   "symbol": "GPRO",
+   "status": "near",
+   "label": "🟡 قريب",
+   "entry": 0.572,
+   "stop": 0.4512,
+   "t1": 0.5953,
+   "t2": 1.201,
+   "zone": [
+    0.5701,
+    0.6271
+   ],
+   "score": null,
+   "date": "2026-12-02",
+   "name": "GoPro, Inc.",
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "flavors": [
+    "steady"
+   ],
+   "tier": 3,
+   "delist_level": 1,
+   "delist_reasons": [
+    "تحت 1$ من 23 جلسة (الإنذار بعد 30 جلسة متتالية)"
+   ],
+   "why": "🎯 ثبات · أعلى 5% · RSI 34.2 · دعم 0.5701 (عنه 0.3%) · منطقة الطلب 0.5701–0.6271 · ارتكاز، Former Runner، Gap Fill، سحب سيولة، استنفد النزول\n⚠ خطر شطب متوسط: تحت 1$ من 23 جلسة (الإنذار بعد 30 جلسة متتالية)",
+   "sessions": 0,
+   "last": 0.5443,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "merged:FLX:2026-12-02",
+   "radar": "merged",
+   "radar_name": "🎯 الجاهزة (فيصل المدمج)",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 10,
+   "symbol": "FLX",
+   "status": "near",
+   "label": "🟡 قريب",
+   "entry": 1.5,
+   "stop": 1.2998,
+   "t1": 1.565,
+   "t2": 2.962,
+   "zone": [
+    1.34,
+    1.474
+   ],
+   "score": null,
+   "date": "2026-12-02",
+   "name": "BINGEX LIMITED",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "flavors": [
+    "steady"
+   ],
+   "tier": 3,
+   "delist_level": 0,
+   "delist_reasons": [],
+   "why": "🎯 ثبات · أعلى 5% · RSI 51.3 · دعم 1.34 (عنه 11.9%) · منطقة الطلب 1.34–1.474 · ارتكاز، Former Runner، Gap Fill، سحب سيولة",
+   "sessions": 0,
+   "last": 1.54,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "merged:LGCL:2026-12-02",
+   "radar": "merged",
+   "radar_name": "🎯 الجاهزة (فيصل المدمج)",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 10,
+   "symbol": "LGCL",
+   "status": "near",
+   "label": "🟡 قريب",
+   "entry": 1.2,
+   "stop": 0.963,
+   "t1": 2.0,
+   "t2": 2.3635,
+   "zone": [
+    1.07,
+    1.177
+   ],
+   "score": null,
+   "date": "2026-12-02",
+   "name": "Lucas GC Limited",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "flavors": [
+    "runner"
+   ],
+   "tier": 3,
+   "delist_level": 2,
+   "delist_reasons": [
+    "💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً",
+    "✂️ تقسيم عكسي 1:125 قبل 92 يوم"
+   ],
+   "why": "🚀 طيران · أعلى 5% · RSI 35.4 · دعم 1.07 (عنه 12.1%) · منطقة الطلب 1.07–1.177 · ارتكاز، Former Runner، Gap Fill، W، تقسيم عكسي، استنفد النزول\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:125 قبل 92 يوم",
+   "sessions": 0,
+   "last": 1.31,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "hunt:LBGJ:2026-12-02",
+   "radar": "hunt",
+   "radar_name": "🏹 الصيد",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 7,
+   "symbol": "LBGJ",
+   "status": "ready",
+   "label": "🎯 جاهز للصيد",
+   "entry": 1.8829,
+   "stop": 1.161,
+   "t1": 2.2595,
+   "t2": 2.8243,
+   "zone": [
+    1.29,
+    1.6409
+   ],
+   "score": 86.9,
+   "date": "2026-12-02",
+   "name": "Li Bang International Corporati",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "why": "🏹 جمّع بالمنطقة 1.29–1.64 · الانطلاق فوق 2.17 · انهار 100.0% · طار 2× · فلووت 621K 🔥 ذري\n⛔ <b>تحذير شطب عالي</b>: 💀 منهار 100% من قمة السنة — خطر موت/شطب عالي جداً، ✂️ تقسيم عكسي 1:200 قبل 121 يوم\n🩸 <b>خطر نزيف عالي</b> (44% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
+   "sessions": 0,
+   "last": 1.8829,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "hunt:CUE:2026-12-02",
+   "radar": "hunt",
+   "radar_name": "🏹 الصيد",
+   "sub1": false,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 7,
+   "symbol": "CUE",
+   "status": "ready",
+   "label": "🎯 جاهز للصيد",
+   "entry": 9.6751,
+   "stop": 2.547,
+   "t1": 11.6101,
+   "t2": 14.5127,
+   "zone": [
+    2.83,
+    7.106
+   ],
+   "score": 83.3,
+   "date": "2026-12-02",
+   "name": "Cue Biopharma, Inc.",
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "why": "🏹 جمّع بالمنطقة 2.83–7.11 · الانطلاق فوق 13.52 · انهار 78.7% · طار 3× · فلووت 6.77M\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
+   "sessions": 0,
+   "last": 9.4514,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "hunt:BMGL:2026-12-02",
+   "radar": "hunt",
+   "radar_name": "🏹 الصيد",
+   "sub1": true,
+   "opened_at": "2026-12-02 15:02",
+   "result": "open",
+   "horizon": 7,
+   "symbol": "BMGL",
+   "status": "ready",
+   "label": "🎯 جاهز للصيد",
+   "entry": 0.3901,
+   "stop": 0.2228,
+   "t1": 0.4681,
+   "t2": 0.5852,
+   "zone": [
+    0.2475,
+    0.3113
+   ],
+   "score": 79.7,
+   "date": "2026-12-02",
+   "name": "Basel Medical Group Ltd",
+   "flag": "🇸🇬",
+   "country_ar": "سنغافورة",
+   "why": "🏹 جمّع بالمنطقة 0.247–0.311 · الانطلاق فوق 0.407 · انهار 97.3% · طار 1× · فلووت 7.11M\n⛔ <b>تحذير شطب عالي</b>: ⛔ سوّى تقسيم عكسي 1:12 (2026-06-22) خلال آخر سنة ورجع تحت 1$ — حسب قواعد ناسداك الجديدة ما له مهلة، معرّض للشطب. ما يترشح.، 💀 منهار 97% من قمة السنة — خطر موت/شطب عالي جداً\n🩸 <b>خطر نزيف عالي</b> (76% يلمس −30%) — حجم صغير\n💡 البيع عليك: نص عند أول قفزة +15/+22% ثم trail · احتفاظ 3–7 أيام",
+   "sessions": 0,
+   "last": 0.398,
+   "last_date": "2026-12-02"
   }
  ],
  "stop_rule_version": 2,
@@ -32931,6 +33455,8 @@
     "2026-11-10",
     "2026-11-10",
     "2026-11-10",
+    "2026-11-10",
+    "2026-11-11",
     "2026-11-10",
     "2026-11-11",
     "2026-11-10",
@@ -37157,12 +37683,12 @@
    "stop": 0.7746,
    "t1": 3.28,
    "t2": null,
-   "sessions": 15,
-   "last": 2.0,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 1.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 119.5,
    "max_dd_pct": -16.5,
-   "ret_pct": 22.0,
+   "ret_pct": 18.9,
    "t1_date": "2026-11-27"
   },
   {
@@ -37178,12 +37704,12 @@
    "stop": 0.6612,
    "t1": 2.8,
    "t2": null,
-   "sessions": 15,
-   "last": 1.82,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 1.31,
+   "last_date": "2026-12-02",
    "max_gain_pct": 42.9,
    "max_dd_pct": -21.4,
-   "ret_pct": 30.0
+   "ret_pct": -6.4
   },
   {
    "id": "runners:JLHL:2026-11-09:r2",
@@ -37737,12 +38263,12 @@
    "stop": 3.4616,
    "t1": 14.96,
    "t2": null,
-   "sessions": 15,
-   "last": 10.48,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 12.1476,
+   "last_date": "2026-12-02",
    "max_gain_pct": 73.1,
    "max_dd_pct": -43.4,
-   "ret_pct": 40.1
+   "ret_pct": 62.4
   },
   {
    "id": "runners:KMRK:2026-11-09:r1",
@@ -37757,12 +38283,12 @@
    "stop": 1.0181,
    "t1": 4.4,
    "t2": null,
-   "sessions": 15,
-   "last": 1.28,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 1.32,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.4,
    "max_dd_pct": -45.5,
-   "ret_pct": -41.8
+   "ret_pct": -40.0
   },
   {
    "id": "runners:KMRK:2026-11-09:r2",
@@ -37777,12 +38303,12 @@
    "stop": 0.7173,
    "t1": 3.1,
    "t2": null,
-   "sessions": 15,
-   "last": 1.54,
-   "last_date": "2026-12-01",
+   "sessions": 16,
+   "last": 1.47,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.9,
    "max_dd_pct": -36.1,
-   "ret_pct": -0.6
+   "ret_pct": -5.2
   },
   {
    "id": "schools:UPLD:2026-11-09:r0",
@@ -38093,12 +38619,12 @@
    "stop": 0.4551,
    "t1": 2.0,
    "t2": null,
-   "sessions": 14,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 15,
+   "last": 0.9711,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.0,
    "max_dd_pct": -12.0,
-   "ret_pct": 0.0
+   "ret_pct": -2.9
   },
   {
    "id": "runners:BVC:2026-11-10:r1",
@@ -38113,9 +38639,9 @@
    "stop": 0.4779,
    "t1": 2.1,
    "t2": null,
-   "sessions": 14,
-   "last": 1.0,
-   "last_date": "2026-12-01",
+   "sessions": 15,
+   "last": 1.0001,
+   "last_date": "2026-12-02",
    "max_gain_pct": 12.4,
    "max_dd_pct": -30.5,
    "ret_pct": -4.8
@@ -38133,12 +38659,12 @@
    "stop": 2.1437,
    "t1": 9.42,
    "t2": null,
-   "sessions": 14,
-   "last": 4.68,
-   "last_date": "2026-12-01",
+   "sessions": 15,
+   "last": 4.865,
+   "last_date": "2026-12-02",
    "max_gain_pct": 13.2,
    "max_dd_pct": -10.2,
-   "ret_pct": -0.6
+   "ret_pct": 3.3
   },
   {
    "id": "highrisk:HKIT:2026-11-10:r0",
@@ -40309,12 +40835,12 @@
    "stop": 2.941,
    "t1": 13.0,
    "t2": null,
-   "sessions": 11,
-   "last": 7.07,
-   "last_date": "2026-12-01",
+   "sessions": 12,
+   "last": 6.7781,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.2,
    "max_dd_pct": -13.8,
-   "ret_pct": 8.8
+   "ret_pct": 4.3
   },
   {
    "id": "runners:SLSN:2026-11-13:r1",
@@ -40329,12 +40855,12 @@
    "stop": 2.7238,
    "t1": 12.04,
    "t2": null,
-   "sessions": 11,
-   "last": 3.49,
-   "last_date": "2026-12-01",
+   "sessions": 12,
+   "last": 3.815,
+   "last_date": "2026-12-02",
    "max_gain_pct": -7.1,
    "max_dd_pct": -54.3,
-   "ret_pct": -42.0
+   "ret_pct": -36.6
   },
   {
    "id": "runners:SLSN:2026-11-13:r2",
@@ -40349,12 +40875,12 @@
    "stop": 5.4883,
    "t1": 24.26,
    "t2": null,
-   "sessions": 11,
-   "last": 14.19,
-   "last_date": "2026-12-01",
+   "sessions": 12,
+   "last": 14.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 29.1,
    "max_dd_pct": -6.5,
-   "ret_pct": 17.0
+   "ret_pct": 15.9
   },
   {
    "id": "schools:LGCL:2026-11-13:r0",
@@ -40781,12 +41307,12 @@
    "stop": 0.9707,
    "t1": 4.314,
    "t2": null,
-   "sessions": 10,
-   "last": 1.715,
-   "last_date": "2026-12-01",
+   "sessions": 11,
+   "last": 1.71,
+   "last_date": "2026-12-02",
    "max_gain_pct": 4.2,
    "max_dd_pct": -22.1,
-   "ret_pct": -20.5
+   "ret_pct": -20.7
   },
   {
    "id": "runners:OMH:2026-11-16:r2",
@@ -41397,18 +41923,19 @@
    "symbol": "RWAY",
    "date": "2026-11-17",
    "entry": 6.2,
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "stop": 5.2325,
    "t1": 6.347,
    "t2": null,
-   "sessions": 9,
-   "last": 6.28,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 6.3289,
+   "last_date": "2026-12-02",
    "max_gain_pct": 3.7,
    "max_dd_pct": -4.7,
-   "ret_pct": 1.3,
-   "t1_date": "2026-11-27"
+   "ret_pct": 2.1,
+   "t1_date": "2026-11-27",
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:NWTG:2026-11-17:r0",
@@ -41460,18 +41987,19 @@
    "symbol": "NOMA",
    "date": "2026-11-17",
    "entry": 0.9482,
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "stop": 0.8134,
    "t1": 1.2134,
    "t2": null,
-   "sessions": 9,
-   "last": 1.25,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.19,
+   "last_date": "2026-12-02",
    "max_gain_pct": 58.2,
    "max_dd_pct": 7.6,
-   "ret_pct": 31.8,
-   "t1_date": "2026-11-18"
+   "ret_pct": 25.5,
+   "t1_date": "2026-11-18",
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:ELVA:2026-11-17:r0",
@@ -41550,18 +42078,19 @@
    "symbol": "TMS",
    "date": "2026-11-17",
    "entry": 3.835,
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "stop": 3.1295,
    "t1": 4.4437,
    "t2": null,
-   "sessions": 9,
-   "last": 4.55,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.3,
+   "sessions": 10,
+   "last": 4.8399,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 33.2,
    "max_dd_pct": -6.5,
-   "ret_pct": 18.6,
-   "t1_date": "2026-11-19"
+   "ret_pct": 26.2,
+   "t1_date": "2026-11-19",
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:AGRZ:2026-11-17:r1",
@@ -41592,18 +42121,19 @@
    "symbol": "DPU",
    "date": "2026-11-17",
    "entry": 0.8193,
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "stop": 0.6686,
    "t1": 0.9493,
    "t2": null,
-   "sessions": 9,
-   "last": 0.892,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 0.873,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.0,
    "max_dd_pct": -29.3,
-   "ret_pct": 8.9,
+   "ret_pct": 6.6,
    "sweeps": [
+    "2026-11-18",
     "2026-11-18",
     "2026-11-18",
     "2026-11-18",
@@ -41740,7 +42270,8 @@
     "2026-11-18",
     "2026-11-18"
    ],
-   "t1_date": "2026-11-19"
+   "t1_date": "2026-11-19",
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:CLGN:2026-11-12:r0",
@@ -41860,18 +42391,19 @@
    "symbol": "POM",
    "date": "2026-11-17",
    "entry": 1.61,
-   "result": "t1",
+   "result": "t1_expired",
    "horizon": 10,
    "stop": 1.3747,
    "t1": 2.4728,
    "t2": null,
-   "sessions": 9,
-   "last": 2.0,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 123.6,
    "max_dd_pct": -14.9,
-   "ret_pct": 24.2,
+   "ret_pct": 21.1,
    "sweeps": [
+    "2026-11-19",
     "2026-11-19",
     "2026-11-19",
     "2026-11-19",
@@ -41994,7 +42526,8 @@
     "2026-11-19",
     "2026-11-19"
    ],
-   "t1_date": "2026-11-27"
+   "t1_date": "2026-11-27",
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:BNAI:2026-11-17:r2",
@@ -42054,17 +42587,18 @@
    "symbol": "EHGO",
    "date": "2026-11-17",
    "entry": 1.45,
-   "result": "open",
+   "result": "expired",
    "horizon": 10,
    "stop": 1.0099,
    "t1": 1.9989,
    "t2": null,
-   "sessions": 9,
-   "last": 1.45,
-   "last_date": "2026-12-01",
+   "sessions": 10,
+   "last": 1.4899,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.8,
    "max_dd_pct": -20.0,
-   "ret_pct": 0.0
+   "ret_pct": 2.8,
+   "closed": "2026-12-02"
   },
   {
    "id": "schools:PAVS:2026-11-17:r2",
@@ -42103,12 +42637,12 @@
    "stop": 0.8541,
    "t1": 2.6331,
    "t2": null,
-   "sessions": 8,
-   "last": 1.75,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 1.57,
+   "last_date": "2026-12-02",
    "max_gain_pct": 57.1,
-   "max_dd_pct": -27.4,
-   "ret_pct": -20.1,
+   "max_dd_pct": -29.2,
+   "ret_pct": -28.3,
    "t1_date": "2026-11-27"
   },
   {
@@ -42124,12 +42658,12 @@
    "stop": 0.4003,
    "t1": 1.2341,
    "t2": null,
-   "sessions": 8,
-   "last": 1.25,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 1.19,
+   "last_date": "2026-12-02",
    "max_gain_pct": 46.1,
    "max_dd_pct": -0.6,
-   "ret_pct": 21.8,
+   "ret_pct": 15.9,
    "t1_date": "2026-11-19"
   },
   {
@@ -42145,12 +42679,12 @@
    "stop": 0.776,
    "t1": 2.3925,
    "t2": null,
-   "sessions": 8,
-   "last": 1.94,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 1.955,
+   "last_date": "2026-12-02",
    "max_gain_pct": 4.5,
    "max_dd_pct": -53.8,
-   "ret_pct": -2.5
+   "ret_pct": -1.8
   },
   {
    "id": "runners:FLYE:2026-11-18:r0",
@@ -42165,12 +42699,12 @@
    "stop": 3.4773,
    "t1": 11.4,
    "t2": null,
-   "sessions": 8,
-   "last": 6.6499,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 5.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.5,
    "max_dd_pct": -3.3,
-   "ret_pct": 16.7
+   "ret_pct": 0.9
   },
   {
    "id": "runners:FLYE:2026-11-18:r1",
@@ -42185,12 +42719,12 @@
    "stop": 0.1708,
    "t1": 0.56,
    "t2": null,
-   "sessions": 8,
-   "last": 1.77,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 1.66,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1296.4,
    "max_dd_pct": 276.1,
-   "ret_pct": 532.1,
+   "ret_pct": 492.9,
    "t1_date": "2026-11-19"
   },
   {
@@ -42206,12 +42740,12 @@
    "stop": 1.3543,
    "t1": 4.44,
    "t2": null,
-   "sessions": 8,
-   "last": 1.79,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 2.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.4,
    "max_dd_pct": -38.3,
-   "ret_pct": -19.4
+   "ret_pct": -9.9
   },
   {
    "id": "schools:BJDX:2026-11-18:r0",
@@ -42292,12 +42826,12 @@
    "stop": 2.6651,
    "t1": 4.9877,
    "t2": null,
-   "sessions": 8,
-   "last": 7.05,
-   "last_date": "2026-12-01",
+   "sessions": 9,
+   "last": 7.62,
+   "last_date": "2026-12-02",
    "max_gain_pct": 150.6,
    "max_dd_pct": -18.0,
-   "ret_pct": 111.1,
+   "ret_pct": 128.1,
    "t1_date": "2026-11-24"
   },
   {
@@ -42494,12 +43028,12 @@
    "stop": 2.6823,
    "t1": 10.29,
    "t2": null,
-   "sessions": 7,
-   "last": 4.6,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 4.53,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.5,
    "max_dd_pct": -14.5,
-   "ret_pct": -10.6
+   "ret_pct": -12.0
   },
   {
    "id": "runners:BCG:2026-11-19:r1",
@@ -42514,12 +43048,12 @@
    "stop": 1.2616,
    "t1": 4.84,
    "t2": null,
-   "sessions": 7,
-   "last": 2.41,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 2.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.7,
    "max_dd_pct": -7.0,
-   "ret_pct": -0.4
+   "ret_pct": 0.4
   },
   {
    "id": "runners:BCG:2026-11-19:r2",
@@ -42534,12 +43068,12 @@
    "stop": 1.0218,
    "t1": 3.92,
    "t2": null,
-   "sessions": 7,
-   "last": 1.8,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 1.805,
+   "last_date": "2026-12-02",
    "max_gain_pct": -3.6,
    "max_dd_pct": -23.0,
-   "ret_pct": -8.2
+   "ret_pct": -7.9
   },
   {
    "id": "schools:ODYS:2026-11-19:r0",
@@ -42571,12 +43105,12 @@
    "stop": 6.4749,
    "t1": 11.7015,
    "t2": null,
-   "sessions": 7,
-   "last": 14.83,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 14.5274,
+   "last_date": "2026-12-02",
    "max_gain_pct": 124.0,
    "max_dd_pct": -5.2,
-   "ret_pct": 104.7,
+   "ret_pct": 100.5,
    "t1_date": "2026-11-23"
   },
   {
@@ -42592,12 +43126,12 @@
    "stop": 2.1806,
    "t1": 3.9409,
    "t2": null,
-   "sessions": 7,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.0,
    "max_dd_pct": -9.8,
-   "ret_pct": -2.0
+   "ret_pct": 3.3
   },
   {
    "id": "schools:SLSN:2026-11-19:r0",
@@ -42612,12 +43146,12 @@
    "stop": 0.4255,
    "t1": 0.6545,
    "t2": null,
-   "sessions": 7,
-   "last": 2.35,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 2.18,
+   "last_date": "2026-12-02",
    "max_gain_pct": 400.0,
    "max_dd_pct": 228.0,
-   "ret_pct": 370.0,
+   "ret_pct": 336.0,
    "sweeps": [
     "2026-11-25",
     "2026-11-25",
@@ -42678,13 +43212,14 @@
    "stop": 3.4682,
    "t1": 5.3341,
    "t2": null,
-   "sessions": 7,
-   "last": 4.21,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 4.53,
+   "last_date": "2026-12-02",
    "max_gain_pct": 18.0,
    "max_dd_pct": -18.3,
-   "ret_pct": 3.3,
+   "ret_pct": 11.2,
    "sweeps": [
+    "2026-12-01",
     "2026-12-01",
     "2026-12-01",
     "2026-12-01",
@@ -42751,12 +43286,12 @@
    "stop": 3.1858,
    "t1": 4.5565,
    "t2": null,
-   "sessions": 7,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 25.1,
    "max_dd_pct": -4.6,
-   "ret_pct": 11.5
+   "ret_pct": 7.9
   },
   {
    "id": "schools:TDIC:2026-11-19:r2",
@@ -42856,12 +43391,12 @@
    "stop": 0.6121,
    "t1": 0.9729,
    "t2": null,
-   "sessions": 7,
-   "last": 0.7483,
-   "last_date": "2026-12-01",
+   "sessions": 8,
+   "last": 0.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 16.1,
    "max_dd_pct": -7.5,
-   "ret_pct": 9.8
+   "ret_pct": 10.1
   },
   {
    "id": "schools:PN:2026-11-20:r0",
@@ -42914,12 +43449,12 @@
    "stop": 2.1508,
    "t1": 2.7451,
    "t2": null,
-   "sessions": 6,
-   "last": 2.39,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.3,
    "max_dd_pct": -8.7,
-   "ret_pct": -0.8
+   "ret_pct": 4.6
   },
   {
    "id": "runners:EUDA:2026-11-20:r0",
@@ -42954,12 +43489,12 @@
    "stop": 0.8822,
    "t1": 3.22,
    "t2": null,
-   "sessions": 6,
-   "last": 1.84,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 14.9,
+   "sessions": 7,
+   "last": 1.87,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 21.7,
    "max_dd_pct": -9.3,
-   "ret_pct": 14.3
+   "ret_pct": 16.1
   },
   {
    "id": "runners:EUDA:2026-11-20:r2",
@@ -42974,12 +43509,12 @@
    "stop": 10.0109,
    "t1": 36.54,
    "t2": null,
-   "sessions": 6,
-   "last": 17.75,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 17.985,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.5,
    "max_dd_pct": -9.6,
-   "ret_pct": -2.8
+   "ret_pct": -1.6
   },
   {
    "id": "schools:WYHG:2026-11-20:r0",
@@ -42994,12 +43529,12 @@
    "stop": 0.7166,
    "t1": 1.1607,
    "t2": null,
-   "sessions": 6,
-   "last": 0.892,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 0.873,
+   "last_date": "2026-12-02",
    "max_gain_pct": 20.1,
    "max_dd_pct": -2.6,
-   "ret_pct": 14.3
+   "ret_pct": 11.9
   },
   {
    "id": "schools:WYHG:2026-11-20:r1",
@@ -43120,12 +43655,12 @@
    "stop": 8.1333,
    "t1": 13.518,
    "t2": null,
-   "sessions": 6,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 24.0,
+   "sessions": 7,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 24.4,
    "max_dd_pct": -3.9,
-   "ret_pct": 16.1
+   "ret_pct": 11.9
   },
   {
    "id": "schools:VSA:2026-11-20:r0",
@@ -43161,12 +43696,12 @@
    "stop": 2.2237,
    "t1": 3.3505,
    "t2": null,
-   "sessions": 6,
-   "last": 2.41,
-   "last_date": "2026-12-01",
+   "sessions": 7,
+   "last": 2.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.1,
    "max_dd_pct": -6.6,
-   "ret_pct": 0.0
+   "ret_pct": 0.8
   },
   {
    "id": "schools:KXIN:2026-11-23:r0",
@@ -43181,12 +43716,12 @@
    "stop": 1.0582,
    "t1": 1.5117,
    "t2": null,
-   "sessions": 5,
-   "last": 1.94,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.955,
+   "last_date": "2026-12-02",
    "max_gain_pct": 66.4,
    "max_dd_pct": 4.0,
-   "ret_pct": 55.2,
+   "ret_pct": 56.4,
    "t1_date": "2026-11-25"
   },
   {
@@ -43202,12 +43737,12 @@
    "stop": 6.1081,
    "t1": 8.7255,
    "t2": null,
-   "sessions": 5,
-   "last": 11.12,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 10.85,
+   "last_date": "2026-12-02",
    "max_gain_pct": 254.4,
    "max_dd_pct": -9.2,
-   "ret_pct": 54.1,
+   "ret_pct": 50.4,
    "t1_date": "2026-11-27"
   },
   {
@@ -43244,12 +43779,12 @@
    "stop": 0.5545,
    "t1": 1.6616,
    "t2": null,
-   "sessions": 5,
-   "last": 0.7119,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 0.7,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.4,
    "max_dd_pct": -24.1,
-   "ret_pct": -14.3
+   "ret_pct": -15.7
   },
   {
    "id": "runners:ADXN:2026-11-23:r1",
@@ -43285,12 +43820,12 @@
    "stop": 4.8156,
    "t1": 14.43,
    "t2": null,
-   "sessions": 5,
-   "last": 11.12,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 10.85,
+   "last_date": "2026-12-02",
    "max_gain_pct": 254.4,
    "max_dd_pct": -9.2,
-   "ret_pct": 54.1,
+   "ret_pct": 50.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -43306,10 +43841,10 @@
    "stop": 3.0031,
    "t1": 4.8431,
    "t2": null,
-   "sessions": 5,
+   "sessions": 6,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 17.7,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 18.0,
    "max_dd_pct": -3.9,
    "ret_pct": 16.2
   },
@@ -43326,12 +43861,12 @@
    "stop": 1.8488,
    "t1": 2.9815,
    "t2": null,
-   "sessions": 5,
-   "last": 2.14,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.1006,
+   "last_date": "2026-12-02",
    "max_gain_pct": 8.8,
    "max_dd_pct": -2.4,
-   "ret_pct": 4.4
+   "ret_pct": 2.5
   },
   {
    "id": "schools:FBGL:2026-11-23:r2",
@@ -43346,12 +43881,12 @@
    "stop": 3.1934,
    "t1": 5.15,
    "t2": null,
-   "sessions": 5,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 20.2,
    "max_dd_pct": -0.9,
-   "ret_pct": 7.0
+   "ret_pct": 3.6
   },
   {
    "id": "schools:ADVB:2026-11-23:r0",
@@ -43366,12 +43901,12 @@
    "stop": 0.886,
    "t1": 2.0217,
    "t2": null,
-   "sessions": 5,
-   "last": 1.43,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 28.5,
+   "sessions": 6,
+   "last": 1.54,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 31.1,
    "max_dd_pct": -3.8,
-   "ret_pct": 21.7
+   "ret_pct": 31.1
   },
   {
    "id": "schools:ADVB:2026-11-23:r1",
@@ -43386,12 +43921,12 @@
    "stop": 0.6636,
    "t1": 1.5141,
    "t2": null,
-   "sessions": 5,
-   "last": 2.27,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 1.9606,
+   "last_date": "2026-12-02",
    "max_gain_pct": 161.4,
    "max_dd_pct": 2.3,
-   "ret_pct": 158.0,
+   "ret_pct": 122.8,
    "t1_date": "2026-11-30"
   },
   {
@@ -43446,10 +43981,10 @@
    "stop": 2.9983,
    "t1": 4.3237,
    "t2": null,
-   "sessions": 5,
+   "sessions": 6,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 20.2,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 20.5,
    "max_dd_pct": -1.8,
    "ret_pct": 18.7
   },
@@ -43466,12 +44001,12 @@
    "stop": 1.5175,
    "t1": 2.1884,
    "t2": null,
-   "sessions": 5,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 6,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 32.7,
    "max_dd_pct": -3.0,
-   "ret_pct": 20.6,
+   "ret_pct": 27.9,
    "t1_date": "2026-12-01"
   },
   {
@@ -43578,6 +44113,8 @@
     "2026-11-25",
     "2026-11-30",
     "2026-11-25",
+    "2026-11-30",
+    "2026-11-25",
     "2026-11-30"
    ]
   },
@@ -43629,12 +44166,12 @@
    "stop": 2.0878,
    "t1": 3.3763,
    "t2": null,
-   "sessions": 4,
-   "last": 2.68,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 2.74,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.6,
    "max_dd_pct": -17.2,
-   "ret_pct": -11.6
+   "ret_pct": -9.6
   },
   {
    "id": "schools:CDTG:2026-11-24:r1",
@@ -43670,12 +44207,12 @@
    "stop": 1.1106,
    "t1": 1.796,
    "t2": null,
-   "sessions": 4,
-   "last": 2.0,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.95,
+   "last_date": "2026-12-02",
    "max_gain_pct": 123.4,
    "max_dd_pct": -0.7,
-   "ret_pct": 24.1,
+   "ret_pct": 21.0,
    "t1_date": "2026-11-27"
   },
   {
@@ -43691,12 +44228,12 @@
    "stop": 0.6325,
    "t1": 2.3,
    "t2": null,
-   "sessions": 4,
-   "last": 1.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 13.9,
+   "sessions": 5,
+   "last": 1.4005,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 46.1,
    "max_dd_pct": -15.6,
-   "ret_pct": 10.4
+   "ret_pct": 21.8
   },
   {
    "id": "runners:SILO:2026-11-24:r1",
@@ -43731,12 +44268,12 @@
    "stop": 0.847,
    "t1": 3.08,
    "t2": null,
-   "sessions": 4,
-   "last": 1.39,
-   "last_date": "2026-12-01",
+   "sessions": 5,
+   "last": 1.42,
+   "last_date": "2026-12-02",
    "max_gain_pct": -0.8,
    "max_dd_pct": -14.3,
-   "ret_pct": -9.7
+   "ret_pct": -7.8
   },
   {
    "id": "schools:ADXN:2026-11-25:r0",
@@ -43751,12 +44288,12 @@
    "stop": 2.7733,
    "t1": 6.1741,
    "t2": null,
-   "sessions": 3,
-   "last": 4.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 31.7,
+   "sessions": 4,
+   "last": 4.5015,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 32.0,
    "max_dd_pct": 12.9,
-   "ret_pct": 27.6
+   "ret_pct": 32.0
   },
   {
    "id": "schools:ADXN:2026-11-25:r1",
@@ -43771,12 +44308,12 @@
    "stop": 1.3826,
    "t1": 3.078,
    "t2": null,
-   "sessions": 3,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 28.8,
    "max_dd_pct": -5.9,
-   "ret_pct": 17.1
+   "ret_pct": 24.1
   },
   {
    "id": "schools:ADXN:2026-11-25:r2",
@@ -43791,12 +44328,12 @@
    "stop": 0.6575,
    "t1": 1.4639,
    "t2": null,
-   "sessions": 3,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 40.6,
    "max_dd_pct": 2.7,
-   "ret_pct": 28.6
+   "ret_pct": 31.1
   },
   {
    "id": "schools:GP:2026-11-25:r0",
@@ -43811,12 +44348,12 @@
    "stop": 1.0058,
    "t1": 1.9441,
    "t2": null,
-   "sessions": 3,
-   "last": 1.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 22.4,
+   "sessions": 4,
+   "last": 1.55,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 33.6,
    "max_dd_pct": 0.9,
-   "ret_pct": 16.4
+   "ret_pct": 33.6
   },
   {
    "id": "schools:GP:2026-11-25:r1",
@@ -43831,13 +44368,14 @@
    "stop": 0.5744,
    "t1": 1.1103,
    "t2": null,
-   "sessions": 3,
-   "last": 0.6658,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.63,
+   "last_date": "2026-12-02",
    "max_gain_pct": 44.6,
    "max_dd_pct": -14.0,
-   "ret_pct": 0.5,
+   "ret_pct": -4.9,
    "sweeps": [
+    "2026-12-01",
     "2026-12-01",
     "2026-12-01",
     "2026-12-01",
@@ -43884,10 +44422,10 @@
    "stop": 2.9286,
    "t1": 5.25,
    "t2": null,
-   "sessions": 3,
+   "sessions": 4,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 16.7,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 16.9,
    "max_dd_pct": 0.5,
    "ret_pct": 15.2
   },
@@ -43904,12 +44442,12 @@
    "stop": 1.813,
    "t1": 3.25,
    "t2": null,
-   "sessions": 3,
-   "last": 2.14,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.1006,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.2,
    "max_dd_pct": -0.5,
-   "ret_pct": 2.9
+   "ret_pct": 1.0
   },
   {
    "id": "schools:WATT:2026-11-25:r2",
@@ -43924,12 +44462,12 @@
    "stop": 0.716,
    "t1": 1.2836,
    "t2": null,
-   "sessions": 3,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 38.4,
    "max_dd_pct": 1.1,
-   "ret_pct": 26.6
+   "ret_pct": 29.0
   },
   {
    "id": "schools:SWMR:2026-11-25:r0",
@@ -43965,12 +44503,12 @@
    "stop": 7.8822,
    "t1": 14.0756,
    "t2": null,
-   "sessions": 3,
-   "last": 10.27,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 23.6,
+   "sessions": 4,
+   "last": 9.9,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 23.9,
    "max_dd_pct": -4.2,
-   "ret_pct": 15.7
+   "ret_pct": 11.5
   },
   {
    "id": "schools:SWMR:2026-11-25:r2",
@@ -43985,12 +44523,12 @@
    "stop": 1.9983,
    "t1": 3.5685,
    "t2": null,
-   "sessions": 3,
-   "last": 2.44,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.465,
+   "last_date": "2026-12-02",
    "max_gain_pct": 26.7,
    "max_dd_pct": 1.3,
-   "ret_pct": 8.4
+   "ret_pct": 9.6
   },
   {
    "id": "schools:USGO:2026-11-25:r0",
@@ -44027,12 +44565,15 @@
    "stop": 0.7126,
    "t1": 0.9306,
    "t2": null,
-   "sessions": 3,
-   "last": 0.7779,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.7201,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.8,
-   "max_dd_pct": -14.7,
-   "ret_pct": -8.0
+   "max_dd_pct": -17.3,
+   "ret_pct": -14.9,
+   "sweeps": [
+    "2026-12-02"
+   ]
   },
   {
    "id": "schools:USGO:2026-11-25:r2",
@@ -44047,12 +44588,12 @@
    "stop": 1.4329,
    "t1": 1.8711,
    "t2": null,
-   "sessions": 3,
-   "last": 3.01,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 3.03,
+   "last_date": "2026-12-02",
    "max_gain_pct": 110.5,
    "max_dd_pct": 9.3,
-   "ret_pct": 77.0,
+   "ret_pct": 78.1,
    "t1_date": "2026-11-27"
   },
   {
@@ -44068,12 +44609,12 @@
    "stop": 0.6264,
    "t1": 1.1758,
    "t2": null,
-   "sessions": 3,
-   "last": 0.8216,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.7825,
+   "last_date": "2026-12-02",
    "max_gain_pct": 21.6,
    "max_dd_pct": -0.4,
-   "ret_pct": 11.0
+   "ret_pct": 5.7
   },
   {
    "id": "schools:NUWE:2026-11-25:r1",
@@ -44088,13 +44629,14 @@
    "stop": 2.4716,
    "t1": 4.6388,
    "t2": null,
-   "sessions": 3,
-   "last": 2.66,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.8468,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.7,
    "max_dd_pct": -16.3,
-   "ret_pct": -8.9,
+   "ret_pct": -2.5,
    "sweeps": [
+    "2026-11-30",
     "2026-11-30",
     "2026-11-30",
     "2026-11-30",
@@ -44131,12 +44673,12 @@
    "stop": 0.5944,
    "t1": 1.1157,
    "t2": null,
-   "sessions": 3,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 45.2,
    "max_dd_pct": -0.3,
-   "ret_pct": 32.4
+   "ret_pct": 31.7
   },
   {
    "id": "schools:TWG:2026-11-25:r0",
@@ -44151,12 +44693,12 @@
    "stop": 5.9495,
    "t1": 17.7142,
    "t2": null,
-   "sessions": 3,
-   "last": 11.12,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 10.85,
+   "last_date": "2026-12-02",
    "max_gain_pct": 259.1,
    "max_dd_pct": 0.3,
-   "ret_pct": 56.2,
+   "ret_pct": 52.4,
    "t1_date": "2026-11-30"
   },
   {
@@ -44172,12 +44714,12 @@
    "stop": 3.2505,
    "t1": 9.6781,
    "t2": null,
-   "sessions": 3,
-   "last": 11.19,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 5.99,
+   "last_date": "2026-12-02",
    "max_gain_pct": 460.9,
    "max_dd_pct": 18.8,
-   "ret_pct": 187.7,
+   "ret_pct": 54.0,
    "t1_date": "2026-11-30"
   },
   {
@@ -44193,12 +44735,12 @@
    "stop": 1.0361,
    "t1": 3.0851,
    "t2": null,
-   "sessions": 3,
-   "last": 1.51,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 22.6,
+   "sessions": 4,
+   "last": 1.48,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 27.4,
    "max_dd_pct": -0.8,
-   "ret_pct": 21.8
+   "ret_pct": 19.4
   },
   {
    "id": "schools:NWTG:2026-11-25:r0",
@@ -44234,12 +44776,12 @@
    "stop": 5.0492,
    "t1": 8.5789,
    "t2": null,
-   "sessions": 3,
-   "last": 7.73,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 7.91,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.8,
    "max_dd_pct": 1.7,
-   "ret_pct": 17.1,
+   "ret_pct": 19.8,
    "t1_date": "2026-12-01"
   },
   {
@@ -44255,12 +44797,12 @@
    "stop": 6.235,
    "t1": 10.5937,
    "t2": null,
-   "sessions": 3,
-   "last": 16.49,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 102.5,
+   "sessions": 4,
+   "last": 16.15,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 115.3,
    "max_dd_pct": -12.8,
-   "ret_pct": 102.3,
+   "ret_pct": 98.2,
    "t1_date": "2026-11-30"
   },
   {
@@ -44296,10 +44838,10 @@
    "stop": 3.1427,
    "t1": 4.3466,
    "t2": null,
-   "sessions": 3,
+   "sessions": 4,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.8,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 13.1,
    "max_dd_pct": -2.8,
    "ret_pct": 11.4
   },
@@ -44355,12 +44897,12 @@
    "stop": 0.7397,
    "t1": 1.3999,
    "t2": null,
-   "sessions": 3,
-   "last": 0.9802,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 1.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 5.4,
    "max_dd_pct": -2.4,
-   "ret_pct": -1.6
+   "ret_pct": 0.4
   },
   {
    "id": "schools:WCT:2026-11-25:r1",
@@ -44375,12 +44917,12 @@
    "stop": 0.5381,
    "t1": 1.0185,
    "t2": null,
-   "sessions": 3,
-   "last": 0.7044,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 0.651,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.4,
    "max_dd_pct": -21.0,
-   "ret_pct": -2.8
+   "ret_pct": -10.2
   },
   {
    "id": "schools:WCT:2026-11-25:r2",
@@ -44395,12 +44937,12 @@
    "stop": 1.1134,
    "t1": 2.1073,
    "t2": null,
-   "sessions": 3,
-   "last": 1.75,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 25.3,
+   "sessions": 4,
+   "last": 1.88,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 27.3,
    "max_dd_pct": 0.0,
-   "ret_pct": 16.7
+   "ret_pct": 25.3
   },
   {
    "id": "schools:PAVS:2026-11-25:r0",
@@ -44415,13 +44957,14 @@
    "stop": 2.1794,
    "t1": 3.7606,
    "t2": null,
-   "sessions": 3,
-   "last": 2.85,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.7,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.5,
    "max_dd_pct": -25.2,
-   "ret_pct": 4.0,
+   "ret_pct": -1.5,
    "sweeps": [
+    "2026-11-27",
     "2026-11-27",
     "2026-11-27",
     "2026-11-27",
@@ -44493,12 +45036,12 @@
    "stop": 6.6973,
    "t1": 11.5563,
    "t2": null,
-   "sessions": 3,
-   "last": 9.63,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 9.4514,
+   "last_date": "2026-12-02",
    "max_gain_pct": 30.2,
    "max_dd_pct": -6.7,
-   "ret_pct": 14.4
+   "ret_pct": 12.2
   },
   {
    "id": "schools:CRE:2026-11-25:r0",
@@ -44513,12 +45056,12 @@
    "stop": 2.0653,
    "t1": 2.6525,
    "t2": null,
-   "sessions": 3,
-   "last": 2.41,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 2.43,
+   "last_date": "2026-12-02",
    "max_gain_pct": 11.1,
    "max_dd_pct": 2.2,
-   "ret_pct": 7.1
+   "ret_pct": 8.0
   },
   {
    "id": "schools:CRE:2026-11-25:r1",
@@ -44533,12 +45076,12 @@
    "stop": 2.7629,
    "t1": 3.5484,
    "t2": null,
-   "sessions": 3,
-   "last": 3.02,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 3.0,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.0,
    "max_dd_pct": -1.3,
-   "ret_pct": 0.3
+   "ret_pct": -0.3
   },
   {
    "id": "schools:CAST:2026-11-25:r0",
@@ -44553,12 +45096,12 @@
    "stop": 3.2634,
    "t1": 6.2801,
    "t2": null,
-   "sessions": 3,
-   "last": 4.11,
-   "last_date": "2026-12-01",
+   "sessions": 4,
+   "last": 4.025,
+   "last_date": "2026-12-02",
    "max_gain_pct": 17.3,
    "max_dd_pct": 3.4,
-   "ret_pct": 16.8
+   "ret_pct": 14.3
   },
   {
    "id": "schools:CAST:2026-11-25:r1",
@@ -44573,10 +45116,10 @@
    "stop": 3.2217,
    "t1": 6.1998,
    "t2": null,
-   "sessions": 3,
+   "sessions": 4,
    "last": 3.87,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 12.8,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 13.1,
    "max_dd_pct": -2.8,
    "ret_pct": 11.4
   },
@@ -44613,12 +45156,12 @@
    "stop": 2.3086,
    "t1": 3.7101,
    "t2": null,
-   "sessions": 2,
-   "last": 2.52,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 2.56,
+   "last_date": "2026-12-02",
    "max_gain_pct": -2.9,
    "max_dd_pct": -11.8,
-   "ret_pct": -7.4
+   "ret_pct": -5.9
   },
   {
    "id": "schools:GALT:2026-11-27:r0",
@@ -44633,12 +45176,12 @@
    "stop": 3.467,
    "t1": 4.9613,
    "t2": null,
-   "sessions": 2,
-   "last": 5.04,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 5.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 41.4,
    "max_dd_pct": -0.5,
-   "ret_pct": 31.9,
+   "ret_pct": 40.1,
    "t1_date": "2026-11-30"
   },
   {
@@ -44654,12 +45197,12 @@
    "stop": 0.7999,
    "t1": 1.1447,
    "t2": null,
-   "sessions": 2,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 29.0,
    "max_dd_pct": 3.4,
-   "ret_pct": 18.0
+   "ret_pct": 20.3
   },
   {
    "id": "schools:GALT:2026-11-27:r2",
@@ -44674,12 +45217,12 @@
    "stop": 2.396,
    "t1": 3.4288,
    "t2": null,
-   "sessions": 2,
-   "last": 3.21,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 3.12,
+   "last_date": "2026-12-02",
    "max_gain_pct": 28.0,
    "max_dd_pct": -0.6,
-   "ret_pct": 21.6
+   "ret_pct": 18.2
   },
   {
    "id": "schools:RDZN:2026-11-27:r0",
@@ -44694,12 +45237,12 @@
    "stop": 1.533,
    "t1": 1.9238,
    "t2": null,
-   "sessions": 2,
-   "last": 1.99,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 2.11,
+   "last_date": "2026-12-02",
    "max_gain_pct": 27.3,
    "max_dd_pct": -7.0,
-   "ret_pct": 15.7,
+   "ret_pct": 22.7,
    "t1_date": "2026-12-01"
   },
   {
@@ -44715,12 +45258,12 @@
    "stop": 0.7932,
    "t1": 0.9955,
    "t2": null,
-   "sessions": 2,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 27.7,
    "max_dd_pct": 2.4,
-   "ret_pct": 16.9,
+   "ret_pct": 19.1,
    "t1_date": "2026-11-30"
   },
   {
@@ -44756,12 +45299,12 @@
    "stop": 3.4418,
    "t1": 6.906,
    "t2": null,
-   "sessions": 2,
-   "last": 3.79,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 3.67,
+   "last_date": "2026-12-02",
    "max_gain_pct": 6.3,
    "max_dd_pct": -5.6,
-   "ret_pct": -1.9
+   "ret_pct": -5.0
   },
   {
    "id": "schools:CIIT:2026-11-27:r1",
@@ -44797,12 +45340,15 @@
    "stop": 0.7118,
    "t1": 1.4282,
    "t2": null,
-   "sessions": 2,
-   "last": 0.7779,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 0.7201,
+   "last_date": "2026-12-02",
    "max_gain_pct": 7.6,
-   "max_dd_pct": -9.7,
-   "ret_pct": -2.7
+   "max_dd_pct": -12.4,
+   "ret_pct": -9.9,
+   "sweeps": [
+    "2026-12-02"
+   ]
   },
   {
    "id": "schools:JZXN:2026-11-27:r0",
@@ -44817,12 +45363,12 @@
    "stop": 3.6303,
    "t1": 5.9173,
    "t2": null,
-   "sessions": 2,
-   "last": 5.04,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 5.35,
+   "last_date": "2026-12-02",
    "max_gain_pct": 37.1,
    "max_dd_pct": -3.6,
-   "ret_pct": 27.9
+   "ret_pct": 35.8
   },
   {
    "id": "schools:JZXN:2026-11-27:r1",
@@ -44837,12 +45383,12 @@
    "stop": 0.5093,
    "t1": 0.8301,
    "t2": null,
-   "sessions": 2,
-   "last": 0.635,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 16.2,
+   "sessions": 3,
+   "last": 0.64,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 19.4,
    "max_dd_pct": -4.1,
-   "ret_pct": 14.9
+   "ret_pct": 15.8
   },
   {
    "id": "schools:JZXN:2026-11-27:r2",
@@ -44857,12 +45403,12 @@
    "stop": 0.811,
    "t1": 1.3219,
    "t2": null,
-   "sessions": 2,
-   "last": 1.04,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.06,
+   "last_date": "2026-12-02",
    "max_gain_pct": 29.2,
    "max_dd_pct": 3.5,
-   "ret_pct": 18.2
+   "ret_pct": 20.4
   },
   {
    "id": "schools:GOW:2026-11-27:r0",
@@ -44877,12 +45423,12 @@
    "stop": 2.3071,
    "t1": 4.1874,
    "t2": null,
-   "sessions": 2,
-   "last": 2.855,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 10.8,
+   "sessions": 3,
+   "last": 2.85,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 11.2,
    "max_dd_pct": -7.3,
-   "ret_pct": 9.8
+   "ret_pct": 9.6
   },
   {
    "id": "schools:GOW:2026-11-27:r1",
@@ -44897,12 +45443,12 @@
    "stop": 6.3002,
    "t1": 11.4348,
    "t2": null,
-   "sessions": 2,
-   "last": 7.73,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 7.91,
+   "last_date": "2026-12-02",
    "max_gain_pct": 21.5,
    "max_dd_pct": -2.8,
-   "ret_pct": 8.9
+   "ret_pct": 11.4
   },
   {
    "id": "schools:GOW:2026-11-27:r2",
@@ -44980,12 +45526,12 @@
    "stop": 2.3746,
    "t1": 4.0347,
    "t2": null,
-   "sessions": 2,
-   "last": 2.77,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 11.4,
+   "sessions": 3,
+   "last": 3.1,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 14.0,
    "max_dd_pct": -2.9,
-   "ret_pct": 1.8
+   "ret_pct": 14.0
   },
   {
    "id": "schools:FMFC:2026-11-27:r0",
@@ -45000,12 +45546,12 @@
    "stop": 0.9964,
    "t1": 2.6816,
    "t2": null,
-   "sessions": 2,
-   "last": 1.09,
-   "last_date": "2026-12-01",
-   "max_gain_pct": -2.1,
+   "sessions": 3,
+   "last": 1.198,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 7.9,
    "max_dd_pct": -17.0,
-   "ret_pct": -9.5
+   "ret_pct": -0.6
   },
   {
    "id": "schools:FMFC:2026-11-27:r1",
@@ -45020,12 +45566,12 @@
    "stop": 3.1422,
    "t1": 8.4566,
    "t2": null,
-   "sessions": 2,
-   "last": 3.74,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 3.8423,
+   "last_date": "2026-12-02",
    "max_gain_pct": 9.5,
    "max_dd_pct": -6.6,
-   "ret_pct": -1.6
+   "ret_pct": 1.1
   },
   {
    "id": "schools:FMFC:2026-11-27:r2",
@@ -45040,12 +45586,12 @@
    "stop": 0.6212,
    "t1": 1.672,
    "t2": null,
-   "sessions": 2,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 35.8,
    "max_dd_pct": -6.8,
-   "ret_pct": 23.8
+   "ret_pct": 23.1
   },
   {
    "id": "runners:CTSO:2026-11-27:r0",
@@ -45084,12 +45630,12 @@
    "stop": 0.8914,
    "t1": 3.4522,
    "t2": null,
-   "sessions": 2,
-   "last": 1.49,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.48,
+   "last_date": "2026-12-02",
    "max_gain_pct": 2.5,
    "max_dd_pct": -14.3,
-   "ret_pct": -13.7
+   "ret_pct": -14.3
   },
   {
    "id": "runners:CTSO:2026-11-27:r2",
@@ -45104,12 +45650,12 @@
    "stop": 1.2342,
    "t1": 4.78,
    "t2": null,
-   "sessions": 2,
-   "last": 1.9,
-   "last_date": "2026-12-01",
+   "sessions": 3,
+   "last": 1.945,
+   "last_date": "2026-12-02",
    "max_gain_pct": -2.5,
    "max_dd_pct": -24.3,
-   "ret_pct": -20.5
+   "ret_pct": -18.6
   },
   {
    "id": "schools:PFAI:2026-11-30:r0",
@@ -45124,12 +45670,12 @@
    "stop": 4.075,
    "t1": 8.097,
    "t2": null,
-   "sessions": 1,
-   "last": 4.67,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 4.75,
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.6,
    "max_dd_pct": -0.9,
-   "ret_pct": 5.7
+   "ret_pct": 7.5
   },
   {
    "id": "schools:PFAI:2026-11-30:r1",
@@ -45165,12 +45711,12 @@
    "stop": 4.1579,
    "t1": 8.2619,
    "t2": null,
-   "sessions": 1,
-   "last": 5.49,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 24.2,
+   "sessions": 2,
+   "last": 5.4257,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 31.2,
    "max_dd_pct": 4.2,
-   "ret_pct": 21.7
+   "ret_pct": 20.3
   },
   {
    "id": "schools:PDYN:2026-11-30:r0",
@@ -45185,12 +45731,12 @@
    "stop": 3.4427,
    "t1": 5.9456,
    "t2": null,
-   "sessions": 1,
-   "last": 4.35,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 4.8,
+   "sessions": 2,
+   "last": 4.5015,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 5.1,
    "max_dd_pct": -6.7,
-   "ret_pct": 1.5
+   "ret_pct": 5.1
   },
   {
    "id": "schools:PDYN:2026-11-30:r1",
@@ -45205,12 +45751,12 @@
    "stop": 0.6082,
    "t1": 1.0504,
    "t2": null,
-   "sessions": 1,
-   "last": 0.9301,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 0.9249,
+   "last_date": "2026-12-02",
    "max_gain_pct": 34.7,
    "max_dd_pct": 3.7,
-   "ret_pct": 22.9
+   "ret_pct": 22.2
   },
   {
    "id": "schools:PDYN:2026-11-30:r2",
@@ -45225,12 +45771,12 @@
    "stop": 2.6754,
    "t1": 4.6205,
    "t2": null,
-   "sessions": 1,
-   "last": 3.44,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 3.52,
+   "last_date": "2026-12-02",
    "max_gain_pct": 16.2,
    "max_dd_pct": 1.2,
-   "ret_pct": 3.3
+   "ret_pct": 5.7
   },
   {
    "id": "schools:AIBZ:2026-11-30:r0",
@@ -45245,12 +45791,12 @@
    "stop": 2.4363,
    "t1": 4.2045,
    "t2": null,
-   "sessions": 1,
-   "last": 3.13,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.8301,
+   "last_date": "2026-12-02",
    "max_gain_pct": 19.3,
    "max_dd_pct": -0.4,
-   "ret_pct": 15.9
+   "ret_pct": 4.8
   },
   {
    "id": "schools:AIBZ:2026-11-30:r1",
@@ -45265,13 +45811,14 @@
    "stop": 2.5266,
    "t1": 4.3603,
    "t2": null,
-   "sessions": 1,
-   "last": 2.68,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.74,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.4,
    "max_dd_pct": -10.4,
-   "ret_pct": -4.3,
+   "ret_pct": -2.1,
    "sweeps": [
+    "2026-12-01",
     "2026-12-01",
     "2026-12-01",
     "2026-12-01",
@@ -45294,12 +45841,12 @@
    "stop": 2.1566,
    "t1": 3.7217,
    "t2": null,
-   "sessions": 1,
-   "last": 2.85,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.7,
+   "last_date": "2026-12-02",
    "max_gain_pct": 25.5,
    "max_dd_pct": 2.1,
-   "ret_pct": 19.2
+   "ret_pct": 13.0
   },
   {
    "id": "schools:WRAP:2026-11-30:r0",
@@ -45314,12 +45861,12 @@
    "stop": 1.1221,
    "t1": 1.8461,
    "t2": null,
-   "sessions": 1,
-   "last": 2.24,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 1.81,
+   "last_date": "2026-12-02",
    "max_gain_pct": 82.1,
-   "max_dd_pct": 8.6,
-   "ret_pct": 48.3,
+   "max_dd_pct": 6.6,
+   "ret_pct": 19.9,
    "t1_date": "2026-12-01"
   },
   {
@@ -45335,12 +45882,12 @@
    "stop": 6.2053,
    "t1": 10.2085,
    "t2": null,
-   "sessions": 1,
-   "last": 9.05,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 10.5,
+   "sessions": 2,
+   "last": 9.21,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 11.3,
    "max_dd_pct": 2.3,
-   "ret_pct": 8.4
+   "ret_pct": 10.3
   },
   {
    "id": "schools:WRAP:2026-11-30:r2",
@@ -45355,12 +45902,12 @@
    "stop": 2.6196,
    "t1": 4.3096,
    "t2": null,
-   "sessions": 1,
-   "last": 3.27,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 3.01,
+   "last_date": "2026-12-02",
    "max_gain_pct": -6.4,
    "max_dd_pct": -14.9,
-   "ret_pct": -7.2
+   "ret_pct": -14.6
   },
   {
    "id": "schools:WYHG:2026-11-30:r0",
@@ -45375,12 +45922,12 @@
    "stop": 2.9727,
    "t1": 5.0147,
    "t2": null,
-   "sessions": 1,
-   "last": 4.13,
-   "last_date": "2026-12-01",
-   "max_gain_pct": 9.9,
+   "sessions": 2,
+   "last": 4.2,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 11.5,
    "max_dd_pct": -3.9,
-   "ret_pct": 7.8
+   "ret_pct": 9.7
   },
   {
    "id": "schools:WYHG:2026-11-30:r1",
@@ -45395,9 +45942,9 @@
    "stop": 1.0711,
    "t1": 1.8069,
    "t2": null,
-   "sessions": 1,
+   "sessions": 2,
    "last": 1.48,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "max_gain_pct": 15.9,
    "max_dd_pct": -3.6,
    "ret_pct": 7.2
@@ -45415,12 +45962,12 @@
    "stop": 2.1733,
    "t1": 3.6661,
    "t2": null,
-   "sessions": 1,
-   "last": 2.68,
-   "last_date": "2026-12-01",
+   "sessions": 2,
+   "last": 2.74,
+   "last_date": "2026-12-02",
    "max_gain_pct": 1.4,
    "max_dd_pct": -10.4,
-   "ret_pct": -4.3
+   "ret_pct": -2.1
   },
   {
    "id": "schools:NMAD:2026-12-01:r0",
@@ -45435,9 +45982,12 @@
    "stop": 2.2958,
    "t1": 4.4786,
    "t2": null,
-   "sessions": 0,
-   "last": 3.13,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 3.2099,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -2.6,
+   "max_dd_pct": -5.6,
+   "ret_pct": -2.6
   },
   {
    "id": "schools:NMAD:2026-12-01:r1",
@@ -45452,9 +46002,12 @@
    "stop": 2.0198,
    "t1": 3.9401,
    "t2": null,
-   "sessions": 0,
-   "last": 2.85,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.7,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -2.4,
+   "max_dd_pct": -8.6,
+   "ret_pct": -6.9
   },
   {
    "id": "schools:NMAD:2026-12-01:r2",
@@ -45469,9 +46022,12 @@
    "stop": 3.7692,
    "t1": 7.3529,
    "t2": null,
-   "sessions": 0,
-   "last": 5.34,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 5.6202,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 3.9,
+   "max_dd_pct": -0.9,
+   "ret_pct": 3.9
   },
   {
    "id": "schools:YJ:2026-12-01:r0",
@@ -45503,9 +46059,12 @@
    "stop": 2.1591,
    "t1": 3.1961,
    "t2": null,
-   "sessions": 0,
-   "last": 2.39,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 2.5198,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -1.6,
+   "max_dd_pct": -3.9,
+   "ret_pct": -1.6
   },
   {
    "id": "schools:YJ:2026-12-01:r2",
@@ -45520,9 +46079,12 @@
    "stop": 1.6784,
    "t1": 2.4844,
    "t2": null,
-   "sessions": 0,
-   "last": 1.91,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.97,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -1.0,
+   "max_dd_pct": -1.0,
+   "ret_pct": -1.0
   },
   {
    "id": "schools:INHD:2026-12-01:r0",
@@ -45537,9 +46099,12 @@
    "stop": 4.3783,
    "t1": 9.3517,
    "t2": null,
-   "sessions": 0,
-   "last": 7.73,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 7.91,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 3.5,
+   "max_dd_pct": -1.6,
+   "ret_pct": 2.3
   },
   {
    "id": "schools:INHD:2026-12-01:r1",
@@ -45554,9 +46119,12 @@
    "stop": 1.0139,
    "t1": 2.1655,
    "t2": null,
-   "sessions": 0,
-   "last": 1.79,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.85,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 3.9,
+   "max_dd_pct": -1.1,
+   "ret_pct": 3.4
   },
   {
    "id": "schools:INHD:2026-12-01:r2",
@@ -45571,9 +46139,12 @@
    "stop": 0.776,
    "t1": 1.6574,
    "t2": null,
-   "sessions": 0,
-   "last": 1.37,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.33,
+   "last_date": "2026-12-02",
+   "max_gain_pct": -2.2,
+   "max_dd_pct": -8.0,
+   "ret_pct": -2.9
   },
   {
    "id": "schools:VSA:2026-12-01:r0",
@@ -45588,9 +46159,12 @@
    "stop": 1.5946,
    "t1": 2.5247,
    "t2": null,
-   "sessions": 0,
-   "last": 1.91,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 1.97,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 3.1,
+   "max_dd_pct": 3.1,
+   "ret_pct": 3.1
   },
   {
    "id": "schools:VSA:2026-12-01:r1",
@@ -45605,9 +46179,12 @@
    "stop": 0.7196,
    "t1": 1.1394,
    "t2": null,
-   "sessions": 0,
-   "last": 0.862,
-   "last_date": "2026-12-01"
+   "sessions": 1,
+   "last": 0.8573,
+   "last_date": "2026-12-02",
+   "max_gain_pct": 1.5,
+   "max_dd_pct": -1.4,
+   "ret_pct": -0.5
   },
   {
    "id": "schools:VSA:2026-12-01:r2",
@@ -45622,9 +46199,63 @@
    "stop": 3.2309,
    "t1": 5.1154,
    "t2": null,
-   "sessions": 0,
+   "sessions": 1,
    "last": 3.87,
-   "last_date": "2026-12-01"
+   "last_date": "2026-12-02",
+   "max_gain_pct": 1.5,
+   "max_dd_pct": -2.1,
+   "ret_pct": 0.0
+  },
+  {
+   "id": "schools:AIXI:2026-12-02:r0",
+   "of": "schools:AIXI:2026-12-02",
+   "radar": "schools",
+   "radar_name": "🎲 عشوائي مماثل",
+   "symbol": "RAYA",
+   "date": "2026-12-02",
+   "entry": 0.638,
+   "result": "open",
+   "horizon": 10,
+   "stop": 0.3559,
+   "t1": 0.9709,
+   "t2": null,
+   "sessions": 0,
+   "last": 0.63,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "schools:AIXI:2026-12-02:r1",
+   "of": "schools:AIXI:2026-12-02",
+   "radar": "schools",
+   "radar_name": "🎲 عشوائي مماثل",
+   "symbol": "GTBP",
+   "date": "2026-12-02",
+   "entry": 2.895,
+   "result": "open",
+   "horizon": 10,
+   "stop": 1.615,
+   "t1": 4.4056,
+   "t2": null,
+   "sessions": 0,
+   "last": 2.99,
+   "last_date": "2026-12-02"
+  },
+  {
+   "id": "schools:AIXI:2026-12-02:r2",
+   "of": "schools:AIXI:2026-12-02",
+   "radar": "schools",
+   "radar_name": "🎲 عشوائي مماثل",
+   "symbol": "PARA",
+   "date": "2026-12-02",
+   "entry": 2.929,
+   "result": "open",
+   "horizon": 10,
+   "stop": 1.6339,
+   "t1": 4.4573,
+   "t2": null,
+   "sessions": 0,
+   "last": 2.8301,
+   "last_date": "2026-12-02"
   }
  ],
  "hr_purge_v1": true
