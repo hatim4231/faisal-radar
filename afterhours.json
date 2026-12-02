@@ -1166,7 +1166,13 @@
    "t1": 2.4867,
    "t2": 2.5997,
    "stop": 2.0345,
-   "pm_min_vol": 304033
+   "pm_min_vol": 304033,
+   "N": "2026-12-02",
+   "pm_high_pct": 0.0,
+   "close_next_pct": -7.3,
+   "r10": "fail",
+   "r15": "fail",
+   "result": "stop"
   },
   {
    "symbol": "TWG",
@@ -1205,7 +1211,13 @@
     "pre": 1.71,
     "above_base": 0.92,
     "n_exp": 3
-   }
+   },
+   "N": "2026-12-02",
+   "pm_high_pct": 305.9,
+   "close_next_pct": 105.4,
+   "r10": "hit",
+   "r15": "hit",
+   "result": "t2"
   }
  ],
  "fire_sent": [
