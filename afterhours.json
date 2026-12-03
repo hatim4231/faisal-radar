@@ -1249,7 +1249,11 @@
    "t1": 1.5498,
    "t2": 1.6202,
    "stop": 1.268,
-   "pm_min_vol": 4320
+   "pm_min_vol": 4320,
+   "N": "2026-12-03",
+   "pm_high_pct": 111.0,
+   "close_next_pct": 38.9,
+   "result": "nofill"
   }
  ],
  "fire_sent": [
