@@ -1218,6 +1218,38 @@
    "r10": "hit",
    "r15": "hit",
    "result": "t2"
+  },
+  {
+   "symbol": "LICN",
+   "D": "2026-12-02",
+   "close": 1.3501,
+   "ah_high": 1.5546,
+   "ah_last": 1.5546,
+   "ah_vwap": 1.4089,
+   "jump_pct": 15.1,
+   "hold_pct": 100,
+   "ah_vol": 61720,
+   "rth_vol": 346898,
+   "limit": 1.4089,
+   "name": "Lichen International Limited",
+   "price": 1.5546,
+   "float": 162151,
+   "short": 20000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [],
+   "news": [],
+   "country": "China",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "tags": [
+    "⛔ تخفيف SEC"
+   ],
+   "dilution_level": "high",
+   "eligible": true,
+   "t1": 1.5498,
+   "t2": 1.6202,
+   "stop": 1.268,
+   "pm_min_vol": 4320
   }
  ],
  "fire_sent": [
