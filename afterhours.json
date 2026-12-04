@@ -1254,6 +1254,60 @@
    "pm_high_pct": 111.0,
    "close_next_pct": 38.9,
    "result": "nofill"
+  },
+  {
+   "symbol": "OXBR",
+   "D": "2026-12-03",
+   "close": 0.8003,
+   "ah_high": 0.94,
+   "ah_last": 0.909,
+   "ah_vwap": 0.8961,
+   "jump_pct": 17.5,
+   "hold_pct": 78,
+   "ah_vol": 121659,
+   "rth_vol": 550680,
+   "limit": 0.8961,
+   "name": "Oxbridge Re Holdings Limited",
+   "price": 0.909,
+   "float": 7122723,
+   "short": 0,
+   "short_src": "غير متاح للشورت عند IB",
+   "flags": [
+    "⛔ HRT من الملاك (2026-09-30)"
+   ],
+   "news": [],
+   "country": "Cayman Islands",
+   "flag": "🇰🇾",
+   "country_ar": "جزر كايمان",
+   "hrt": {
+    "shares": 14688,
+    "name13f": "OXBRIDGE RE HLDGS LTD",
+    "period": "2026-09-30",
+    "filed": "2026-11-13"
+   },
+   "tags": [],
+   "dilution_level": "none",
+   "eligible": false,
+   "t1": 0.9857,
+   "t2": 1.0305,
+   "stop": 0.8065,
+   "pm_min_vol": 8516,
+   "second_leg": {
+    "E": "2026-12-02",
+    "k": 1,
+    "jump_E": 127,
+    "hiE": 0.8686,
+    "pre": 0.383,
+    "above_base": 2.15,
+    "n_exp": 1
+   },
+   "fire": true,
+   "fire_plan": {
+    "t1": 1.0305,
+    "t2": 1.1649,
+    "stop": 0.8065,
+    "t2_is_high": false
+   }
   }
  ],
  "fire_sent": [
