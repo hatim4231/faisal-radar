@@ -1307,7 +1307,9 @@
     "t2": 1.1649,
     "stop": 0.8065,
     "t2_is_high": false
-   }
+   },
+   "fire_max_pct": -11.9,
+   "fire_result": "stop"
   }
  ],
  "fire_sent": [

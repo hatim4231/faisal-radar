@@ -11892,7 +11892,105 @@
       "country_ar": "اليابان"
      }
     }
-   ]
+   ],
+   "result": {
+    "GMEX": {
+     "ex": false,
+     "hi_o": 0.0,
+     "lo_o": -17.2,
+     "cl_o": -12.9,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": -0.4
+    },
+    "JAGX": {
+     "ex": false,
+     "hi_o": 3.8,
+     "lo_o": -55.0,
+     "cl_o": -52.4,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": -6.6
+    },
+    "NCT": {
+     "ex": false,
+     "hi_o": 16.6,
+     "lo_o": -15.4,
+     "cl_o": -7.3,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 19.5
+    },
+    "YMT": {
+     "ex": false,
+     "hi_o": 61.5,
+     "lo_o": 0.0,
+     "cl_o": 36.9,
+     "hit50": true,
+     "hit100": false,
+     "hi_prev": 54.1
+    },
+    "TWG": {
+     "ex": true,
+     "hi_o": 219.9,
+     "lo_o": -17.8,
+     "cl_o": 31.8,
+     "hit50": true,
+     "hit100": true,
+     "hi_prev": 222.1
+    },
+    "SCAG": {
+     "ex": false,
+     "hi_o": 6.0,
+     "lo_o": -11.2,
+     "cl_o": -6.0,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 7.9
+    },
+    "PASW": {
+     "ex": false,
+     "hi_o": 74.9,
+     "lo_o": -10.4,
+     "cl_o": 61.7,
+     "hit50": true,
+     "hit100": false,
+     "hi_prev": 72.4
+    },
+    "BOXL": {
+     "ex": false,
+     "hi_o": 7.1,
+     "lo_o": -70.5,
+     "cl_o": -66.6,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": -2.1
+    },
+    "NXAT": {
+     "ex": false,
+     "hi_o": 26.2,
+     "lo_o": -9.0,
+     "cl_o": 5.0,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 9.8
+    },
+    "PDC": {
+     "ex": false,
+     "hi_o": 38.0,
+     "lo_o": -22.8,
+     "cl_o": -7.1,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 31.2
+    }
+   },
+   "summary": {
+    "n": 10,
+    "ex": 1,
+    "hit50": 3,
+    "hit100": 1
+   }
   }
  ]
 }
