@@ -1316,6 +1316,120 @@
    "r10": "fail",
    "r15": "fail",
    "result": "stop"
+  },
+  {
+   "symbol": "DOGZ",
+   "D": "2026-12-04",
+   "close": 0.6501,
+   "ah_high": 0.75,
+   "ah_last": 0.7355,
+   "ah_vwap": 0.7151,
+   "jump_pct": 15.4,
+   "hold_pct": 85,
+   "ah_vol": 59468,
+   "rth_vol": 169721,
+   "limit": 0.7151,
+   "name": "Dogness (International) Corpora",
+   "price": 0.7355,
+   "float": 7476621,
+   "short": 1600000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [
+    "الشورت 1,600,000 فوق 50,000"
+   ],
+   "news": [],
+   "country": "China",
+   "flag": "🇨🇳",
+   "country_ar": "الصين",
+   "tags": [],
+   "dilution_level": "none",
+   "eligible": false,
+   "t1": 0.7866,
+   "t2": 0.8224,
+   "stop": 0.6436,
+   "pm_min_vol": 4162
+  },
+  {
+   "symbol": "TWG",
+   "D": "2026-12-04",
+   "close": 1.71,
+   "ah_high": 4.06,
+   "ah_last": 3.5487,
+   "ah_vwap": 3.2159,
+   "jump_pct": 137.4,
+   "hold_pct": 78,
+   "ah_vol": 7248779,
+   "rth_vol": 269710,
+   "limit": 3.2159,
+   "name": "TWG",
+   "price": 3.5487,
+   "float": null,
+   "short": 0,
+   "short_src": "غير متاح للشورت عند IB",
+   "flags": [],
+   "news": [],
+   "country": null,
+   "tags": [
+    "⚠ تخفيف محتمل SEC"
+   ],
+   "dilution_level": "medium",
+   "eligible": true,
+   "t1": 3.5375,
+   "t2": 3.6983,
+   "stop": 2.8943,
+   "pm_min_vol": 507414,
+   "second_leg": {
+    "E": "2026-12-02",
+    "k": 2,
+    "jump_E": 196,
+    "hiE": 4.67,
+    "pre": 1.58,
+    "above_base": 1.08,
+    "n_exp": 4
+   }
+  },
+  {
+   "symbol": "WFF",
+   "D": "2026-12-04",
+   "close": 0.7199,
+   "ah_high": 0.95,
+   "ah_last": 0.9077,
+   "ah_vwap": 0.8227,
+   "jump_pct": 32.0,
+   "hold_pct": 82,
+   "ah_vol": 3605209,
+   "rth_vol": 2197626,
+   "limit": 0.8227,
+   "name": "WFF",
+   "price": 0.9077,
+   "float": null,
+   "short": 100000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [
+    "الشورت 100,000 فوق 50,000",
+    "⛔ تخفيف/طرح متكرر"
+   ],
+   "news": [],
+   "country": null,
+   "tags": [
+    "⚠ تخفيف محتمل SEC"
+   ],
+   "dilution_events": [
+    {
+     "date": "2026-10-15",
+     "what": "SEC 424B5"
+    },
+    {
+     "date": "2026-10-28",
+     "what": "SEC 424B5"
+    }
+   ],
+   "dilution_level": "medium",
+   "eligible": false,
+   "t1": 0.905,
+   "t2": 0.9461,
+   "stop": 0.7404,
+   "pm_min_vol": 252364
   }
  ],
  "fire_sent": [
