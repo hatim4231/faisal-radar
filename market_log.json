@@ -51,6 +51,16 @@
    "res": "target",
    "ret_pct": 20.0,
    "max_pct": 27.7
+  },
+  {
+   "symbol": "WFF",
+   "D": "2026-12-04",
+   "N": "2026-12-07",
+   "entry": 1.9492,
+   "target": 2.339,
+   "stop": 0.7201,
+   "tested": false,
+   "jump_pct": 32.0
   }
  ]
 }
