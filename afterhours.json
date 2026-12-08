@@ -1470,10 +1470,17 @@
    "t1": 0.7533,
    "t2": 0.7875,
    "stop": 0.6163,
-   "pm_min_vol": 10816
+   "pm_min_vol": 10816,
+   "N": "2026-12-08",
+   "pm_high_pct": -23.9,
+   "close_next_pct": -25.5,
+   "r10": "fail",
+   "r15": "fail",
+   "result": "stop"
   }
  ],
  "fire_sent": [
+  "FGL:2026-12-08",
   "GP:2026-11-16"
  ]
 }

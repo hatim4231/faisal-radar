@@ -60,7 +60,10 @@
    "target": 2.339,
    "stop": 0.7201,
    "tested": false,
-   "jump_pct": 32.0
+   "jump_pct": 32.0,
+   "res": "target",
+   "ret_pct": 20.0,
+   "max_pct": 45.7
   }
  ]
 }
