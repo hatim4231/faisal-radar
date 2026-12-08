@@ -1430,6 +1430,47 @@
    "t2": 0.9461,
    "stop": 0.7404,
    "pm_min_vol": 252364
+  },
+  {
+   "symbol": "CLIK",
+   "D": "2026-12-07",
+   "close": 0.5183,
+   "ah_high": 0.7603,
+   "ah_last": 0.6996,
+   "ah_vwap": 0.6848,
+   "jump_pct": 46.7,
+   "hold_pct": 75,
+   "ah_vol": 154520,
+   "rth_vol": 111243,
+   "limit": 0.6848,
+   "name": "CLICK HOLDINGS LIMITED",
+   "price": 0.6996,
+   "float": 621591,
+   "short": 95000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [
+    "الشورت 95,000 فوق 50,000",
+    "⛔ HRT من الملاك (2026-09-30)"
+   ],
+   "news": [],
+   "country": "Hong Kong",
+   "flag": "🇭🇰",
+   "country_ar": "هونغ كونغ",
+   "hrt": {
+    "shares": 15189,
+    "name13f": "CLICK HLDGS LTD",
+    "period": "2026-09-30",
+    "filed": "2026-11-13"
+   },
+   "tags": [
+    "⚠ تخفيف محتمل SEC"
+   ],
+   "dilution_level": "medium",
+   "eligible": false,
+   "t1": 0.7533,
+   "t2": 0.7875,
+   "stop": 0.6163,
+   "pm_min_vol": 10816
   }
  ],
  "fire_sent": [
