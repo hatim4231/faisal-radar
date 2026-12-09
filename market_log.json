@@ -64,6 +64,26 @@
    "res": "target",
    "ret_pct": 20.0,
    "max_pct": 45.7
+  },
+  {
+   "symbol": "FRSX",
+   "D": "2026-12-08",
+   "N": "2026-12-09",
+   "entry": 3.7226,
+   "target": 4.4671,
+   "stop": 3.4101,
+   "tested": false,
+   "jump_pct": 32.8
+  },
+  {
+   "symbol": "GNLX",
+   "D": "2026-12-08",
+   "N": "2026-12-09",
+   "entry": 1.8,
+   "target": 2.16,
+   "stop": 1.4458,
+   "tested": false,
+   "jump_pct": 15.2
   }
  ]
 }
