@@ -550,7 +550,15 @@ def run():
 # 3) تيليجرام
 # ----------------------------------------------------------------------------
 
-def telegram(events: list[str]):
+def telegram(events: list[str], source: str | None = None):
+    # قرار أبوفرح (2026-12-10): «ماعاد فيه رسايل تليجرام ماعدا رادار الأفتر» — المصادر المسموحة من config.json → telegram.allowed_sources
+    try:
+        allowed = json.loads((ROOT / "config.json").read_text(encoding="utf-8")).get("telegram", {}).get("allowed_sources", ["afterhours"])
+    except Exception:
+        allowed = ["afterhours"]
+    if events and source not in allowed:
+        log(f"تيليجرام: موقّف لـ «{source or 'السجل'}» (المسموح: {', '.join(allowed)}) — {len(events)} تنبيه ما انرسل")
+        return
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     if not token:
         log("تيليجرام: ما فيه TELEGRAM_BOT_TOKEN — تخطي")

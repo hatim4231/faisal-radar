@@ -210,7 +210,7 @@ def notify_fire(found: list[dict], store: dict, final: bool) -> None:
         sent.add(key)
     store["fire_sent"] = sorted(sent)
     if msgs:
-        tracker.telegram(msgs)
+        tracker.telegram(msgs, source="afterhours")
         log(f"[الأفتر] 🔥 انرسل {len(msgs)} تنبيه موجة ثانية")
 
 

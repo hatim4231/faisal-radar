@@ -136,5 +136,11 @@
     "stop_below_low_pct": 10,
     "report_min_score": 40,
     "deep_max": 40
+  },
+  "telegram": {
+    "allowed_sources": [
+      "afterhours"
+    ],
+    "_note": "قرار أبوفرح 2026-12-10: تيليجرام للأفتر بس (🔥 الموجة الثانية المؤهلة). للإرجاع أضف: tracker / delist / weekly"
   }
 }
