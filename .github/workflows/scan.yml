@@ -125,6 +125,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
 
+      - name: رادار أبو بدر (توصيات المقاطع الثلاثة — صامت)
+        run: python abubadr_radar/abubadr_scanner.py --out site/abubadr/index.html || echo "رادار أبو بدر تعطل — نكمل"
+        continue-on-error: true
+        timeout-minutes: 10
+
       - name: قائمة الأسبوع (أعلى 10 احتمال طيران ← تيليجرام نهاية كل أسبوع)
         run: python weekly_radar/weekly_scanner.py --out site/weekly/index.html || echo "قائمة الأسبوع تعطلت — نكمل"
         continue-on-error: true
@@ -196,6 +201,9 @@ jobs:
           fi
           if [ -f site/watch/index.html ]; then
             npx --yes staticrypt@3.5.4 site/watch/index.html "${OPTS[@]}" --template-title "👁 رادار المراقبة" -d site/watch
+          fi
+          if [ -f site/abubadr/index.html ]; then
+            npx --yes staticrypt@3.5.4 site/abubadr/index.html "${OPTS[@]}" --template-title "🎙 رادار أبو بدر" -d site/abubadr
           fi
           if [ -f site/weekly/index.html ]; then
             npx --yes staticrypt@3.5.4 site/weekly/index.html "${OPTS[@]}" --template-title "📅 قائمة الأسبوع" -d site/weekly
