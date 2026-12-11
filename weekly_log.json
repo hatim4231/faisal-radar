@@ -12427,7 +12427,105 @@
       "country_ar": "أمريكا"
      }
     }
-   ]
+   ],
+   "result": {
+    "FGL": {
+     "ex": false,
+     "hi_o": 4.6,
+     "lo_o": -48.4,
+     "cl_o": -48.1,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": -35.8
+    },
+    "BOXL": {
+     "ex": false,
+     "hi_o": 50.2,
+     "lo_o": -38.1,
+     "cl_o": -30.2,
+     "hit50": true,
+     "hit100": false,
+     "hi_prev": 19.2
+    },
+    "JEM": {
+     "ex": false,
+     "hi_o": 0.0,
+     "lo_o": -66.4,
+     "cl_o": -54.1,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 19.3
+    },
+    "IMCC": {
+     "ex": false,
+     "hi_o": 54.3,
+     "lo_o": -8.3,
+     "cl_o": 14.4,
+     "hit50": true,
+     "hit100": false,
+     "hi_prev": 38.3
+    },
+    "NIVF": {
+     "ex": false,
+     "hi_o": 7.6,
+     "lo_o": -79.5,
+     "cl_o": -79.2,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": -2.4
+    },
+    "HDRN": {
+     "ex": false,
+     "hi_o": 36.1,
+     "lo_o": -17.6,
+     "cl_o": -0.6,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 33.3
+    },
+    "YMT": {
+     "ex": false,
+     "hi_o": 3.8,
+     "lo_o": -14.6,
+     "cl_o": -13.1,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 5.5
+    },
+    "TWG": {
+     "ex": false,
+     "hi_o": 25.7,
+     "lo_o": -48.7,
+     "cl_o": -46.5,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 108.8
+    },
+    "CYAB": {
+     "ex": false,
+     "hi_o": 24.1,
+     "lo_o": -9.2,
+     "cl_o": 9.9,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 10.1
+    },
+    "CIRC": {
+     "ex": false,
+     "hi_o": 10.0,
+     "lo_o": -37.0,
+     "cl_o": -31.9,
+     "hit50": false,
+     "hit100": false,
+     "hi_prev": 15.8
+    }
+   },
+   "summary": {
+    "n": 10,
+    "ex": 0,
+    "hit50": 2,
+    "hit100": 0
+   }
   }
  ]
 }

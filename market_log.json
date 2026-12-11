@@ -90,6 +90,16 @@
    "res": "flat",
    "ret_pct": -1.1,
    "max_pct": 12.2
+  },
+  {
+   "symbol": "SFIX",
+   "D": "2026-12-10",
+   "N": "2026-12-11",
+   "entry": 3.1,
+   "target": 3.72,
+   "stop": 2.5,
+   "tested": true,
+   "jump_pct": 23.3
   }
  ]
 }
