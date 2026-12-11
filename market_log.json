@@ -73,7 +73,10 @@
    "target": 4.4671,
    "stop": 3.4101,
    "tested": false,
-   "jump_pct": 32.8
+   "jump_pct": 32.8,
+   "res": "flat",
+   "ret_pct": 4.1,
+   "max_pct": 6.1
   },
   {
    "symbol": "GNLX",
@@ -83,7 +86,10 @@
    "target": 2.16,
    "stop": 1.4458,
    "tested": false,
-   "jump_pct": 15.2
+   "jump_pct": 15.2,
+   "res": "flat",
+   "ret_pct": -1.1,
+   "max_pct": 12.2
   }
  ]
 }
