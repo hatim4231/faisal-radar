@@ -103,6 +103,16 @@
    "res": "flat",
    "ret_pct": 11.3,
    "max_pct": 12.4
+  },
+  {
+   "symbol": "SPWH",
+   "D": "2026-12-14",
+   "N": "2026-12-15",
+   "entry": 2.8002,
+   "target": 3.3602,
+   "stop": 1.49,
+   "tested": false,
+   "jump_pct": 111.6
   }
  ]
 }
