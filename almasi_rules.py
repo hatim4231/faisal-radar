@@ -40,7 +40,8 @@ def _prior_rise(h, l, end, look=63, window=30, pct=0.50):
     return best >= pct, round(best * 100)
 
 
-def detect(d: pd.DataFrame) -> dict | None:
+def detect(d: pd.DataFrame, fast: bool = False) -> dict | None:
+    """fast=True (للاختبار التاريخي): بدون الأهداف وشموع القروبات والتقسيم — الشروط الفنية للحالة بس."""
     if d is None or len(d) < 90:
         return None
     o = d["Open"].to_numpy(float); h = d["High"].to_numpy(float); l = d["Low"].to_numpy(float)
@@ -99,22 +100,24 @@ def detect(d: pd.DataFrame) -> dict | None:
     ema50 = d["Close"].ewm(span=50, adjust=False).mean().to_numpy(float)
     above_ma = [nm for nm, m in (("30", ema30), ("50", ema50)) if c[-1] > m[-1]]
     rng3 = float(h[-3:].max() / l[-3:].min() - 1) * 100
-    pumps = pump_candles(d, look=40)
+    pumps = 0 if fast else pump_candles(d, look=40)
 
     # 📊 فوليوم القاع (منطقة تجميع): متوسط فوليوم من القاع لين الآن ≥ متوسط 50 جلسة قبل القاع
     v_base = float(v[max(0, i - 50):i].mean()) if i > 5 else 0
     accum = bool(v_base and v[i:].mean() >= v_base)
 
     # الأهداف: رؤوس الشموع الهابطة + المقاومات فوق السعر (فصل 38: سلم أهداف، آخرها أعلى شمعة هابطة)
-    try:
-        res = sorted([x["level"] for x in resistances_above(d, px, lookback=250)])
-    except Exception:
-        res = []
-    try:
-        fcs = [f for f in falling_candles(d, lookback=250) if f["top"] > px * 1.03]
-        top_fall = max((f["top"] for f in fcs), default=None)
-    except Exception:
-        top_fall = None
+    res, top_fall = [], None
+    if not fast:
+        try:
+            res = sorted([x["level"] for x in resistances_above(d, px, lookback=250)])
+        except Exception:
+            res = []
+        try:
+            fcs = [f for f in falling_candles(d, lookback=250) if f["top"] > px * 1.03]
+            top_fall = max((f["top"] for f in fcs), default=None)
+        except Exception:
+            top_fall = None
     ladder = [x for x in res if x > px * 1.03][:5]
     if top_fall and (not ladder or top_fall > ladder[-1] * 1.02):
         ladder.append(top_fall)
@@ -124,7 +127,7 @@ def detect(d: pd.DataFrame) -> dict | None:
 
     # التقسيم العكسي (فصل 3): مر عليه 20 يوم+، وما صعد أول ما قسم >20%
     split = None
-    if "Stock Splits" in d.columns:
+    if not fast and "Stock Splits" in d.columns:
         s = d["Stock Splits"]
         s = s[(s > 0) & (s < 1)]
         if len(s):
