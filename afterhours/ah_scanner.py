@@ -188,7 +188,7 @@ def evaluate_fire(sig: dict) -> None:
 
 
 def notify_fire(found: list[dict], store: dict, final: bool) -> None:
-    """تيليجرام لـ 🔥 المؤهلة بس (قرار المستخدم: باقي الأفتر صامت) — مرة وحدة لكل سهم ويوم."""
+    """تيليجرام: 🔥 المؤهلة + كل إشارة أفتر مؤهلة (قرار أبوفرح 2026-12-19) — مرة وحدة لكل سهم ويوم."""
     sent = set(store.setdefault("fire_sent", []))
     msgs = []
     import tracker
@@ -209,9 +209,29 @@ def notify_fire(found: list[dict], store: dict, final: bool) -> None:
             f"القفزات تذوب بسرعة — بيع وقت القفزة والتزم بالوقف.")
         sent.add(key)
     store["fire_sent"] = sorted(sent)
+    nfire = len(msgs)
+    # قرار أبوفرح (2026-12-19): «ركز على الأفتر نعم وأرسل» — كل إشارة أفتر مؤهلة (مو بس 🔥) تنرسل مرة وحدة لكل سهم ويوم
+    ah_sent = set(store.setdefault("ah_sent", []))
+    st = stats(store.get("signals") or [])["eligible"]
+    for f in found:
+        key = f"{f['symbol']}:{f['D']}"
+        if not f.get("eligible") or f.get("fire") or key in ah_sent or key in sent:
+            continue
+        msgs.append(
+            f"🌙 رادار الأفتر — سهم مؤهل{'' if final else ' (مبدئي: الأفتر ما خلص)'}\n"
+            f"{f.get('flag') or ''} <b>{f['symbol']}</b> ({f.get('name') or ''})\n"
+            f"إغلاق الجلسة {fp(f['close'])} · قفز بالأفتر +{f['jump_pct']}% (أعلى {fp(f['ah_high'])}) وحافظ {f['hold_pct']}% · "
+            f"آخر سعر {fp(f['ah_last'])} · فوليوم الأفتر {f['ah_vol']:,} · الشورت {f['short'] or 0:,}\n"
+            f"الخطة: Limit عند {fp(f['limit'])} بالبري (ادخل بس إذا فوليوم البري ≥ {f['pm_min_vol']:,}) · "
+            f"الهدف {fp(f['t1'])} (+10%) ثم {fp(f['t2'])} (+15%) · الوقف {fp(f['stop'])} (−10%)\n"
+            f"النتيجة يوم التداول التالي بس — بيع بالقفزة ولا تبيع عند الافتتاح."
+            + (f"\nسجل الرادار (المؤهلة، {st['n']} إشارة — عينة صغيرة): وصل +10% {st['t1']}% · +15% {st['t2']}% · وقف {st['stop']}%"
+               if st.get("n") else ""))
+        ah_sent.add(key)
+    store["ah_sent"] = sorted(ah_sent)[-400:]
     if msgs:
         tracker.telegram(msgs, source="afterhours")
-        log(f"[الأفتر] 🔥 انرسل {len(msgs)} تنبيه موجة ثانية")
+        log(f"[الأفتر] انرسل {len(msgs)} تنبيه ({nfire} 🔥 موجة ثانية)")
 
 
 def stats(sigs: list[dict]) -> dict:
@@ -347,7 +367,7 @@ def run(cfg) -> dict:
         have = {(s["symbol"], s["D"]) for s in sigs}
         new = [f for f in found if (f["symbol"], f["D"]) not in have]
         sigs.extend(new)
-        log(f"[الأفتر] انسجلت {len(new)} إشارة جديدة (صامت، بدون تيليجرام)")
+        log(f"[الأفتر] انسجلت {len(new)} إشارة جديدة")
     if STORE.parent.exists():
         STORE.write_text(json.dumps(store, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 
