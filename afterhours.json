@@ -1651,6 +1651,58 @@
    "r10": "hit",
    "r15": "hit",
    "result": "t2"
+  },
+  {
+   "symbol": "MRLN",
+   "D": "2026-12-21",
+   "close": 0.72,
+   "ah_high": 0.8327,
+   "ah_last": 0.8,
+   "ah_vwap": 0.7251,
+   "jump_pct": 15.7,
+   "hold_pct": 71,
+   "ah_vol": 235723,
+   "rth_vol": 2196558,
+   "limit": 0.7251,
+   "name": "Merlin, Inc.",
+   "price": 0.8,
+   "float": 42769121,
+   "short": 50000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [
+    "⛔ تخفيف/طرح متكرر"
+   ],
+   "news": [],
+   "country": "United States",
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "tags": [
+    "⚠ تخفيف محتمل SEC"
+   ],
+   "dilution_events": [
+    {
+     "date": "2026-10-27",
+     "what": "SEC 424B3 + SEC 424B3"
+    },
+    {
+     "date": "2026-11-13",
+     "what": "SEC 424B3 + SEC 424B3"
+    },
+    {
+     "date": "2026-11-20",
+     "what": "SEC 424B3 + SEC 424B3"
+    },
+    {
+     "date": "2026-12-09",
+     "what": "SEC 424B3 + SEC 424B3"
+    }
+   ],
+   "dilution_level": "medium",
+   "eligible": false,
+   "t1": 0.7976,
+   "t2": 0.8339,
+   "stop": 0.6526,
+   "pm_min_vol": 16500
   }
  ],
  "fire_sent": [
