@@ -1702,7 +1702,13 @@
    "t1": 0.7976,
    "t2": 0.8339,
    "stop": 0.6526,
-   "pm_min_vol": 16500
+   "pm_min_vol": 16500,
+   "N": "2026-12-22",
+   "pm_high_pct": -6.2,
+   "close_next_pct": -19.6,
+   "r10": "fail",
+   "r15": "fail",
+   "result": "stop"
   }
  ],
  "fire_sent": [
