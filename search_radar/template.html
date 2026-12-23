@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البحث في الرادارات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --panel2:#f0f2f5; --line:#e2e5ea; --text:#15181d; --muted:#667085;
+  --accent:#2f6fde; --good:#13955c; --good-bg:#e5f6ee; --warn:#b7791f; --warn-bg:#fdf3e1;
+  --bad:#d23c3c; --bad-bg:#fdeaea; --info:#5b5bd6; --info-bg:#ececfd;
+  --up:#16a36a; --down:#e04848; --ma20:#e39a1c; --ma50:#7c5cd6; --zone:rgba(19,149,92,.13);
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1013; --panel:#161a1f; --panel2:#1d2228; --line:#2a3038; --text:#e9edf2; --muted:#94a0b0;
+    --accent:#5b93f0; --good:#35c486; --good-bg:#12291f; --warn:#e3a63c; --warn-bg:#2c2312;
+    --bad:#f06464; --bad-bg:#2e1717; --info:#9a9af5; --info-bg:#1f1f3a;
+    --up:#2fc07f; --down:#f05a5a; --zone:rgba(53,196,134,.14); --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1013; --panel:#161a1f; --panel2:#1d2228; --line:#2a3038; --text:#e9edf2; --muted:#94a0b0;
+  --accent:#5b93f0; --good:#35c486; --good-bg:#12291f; --warn:#e3a63c; --warn-bg:#2c2312;
+  --bad:#f06464; --bad-bg:#2e1717; --info:#9a9af5; --info-bg:#1f1f3a;
+  --up:#2fc07f; --down:#f05a5a; --zone:rgba(53,196,134,.14); --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"Twemoji Country Flags","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:15px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+.num,.ltr{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-size:22px;margin:0;font-weight:700}
+.sub{color:var(--muted);font-size:13px}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+
+.wrap{max-width:1000px;margin:0 auto;padding:20px 16px 60px}
+.num,.ltr{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-size:22px;margin:0;font-weight:700}
+.sub{color:var(--muted);font-size:13px}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow);margin-bottom:12px}
+.sbox{display:flex;gap:8px;margin:4px 0 14px}
+.sbox input{flex:1;min-width:0;border:2px solid var(--accent);background:var(--panel);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit;font-size:19px;font-weight:700;letter-spacing:1px;direction:ltr;text-align:left;text-transform:uppercase}
+.sbox button{font-size:16px;padding:0 18px}
+.hd{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.hd .sym{font-size:24px;font-weight:700}
+.hd .nm{color:var(--muted);font-size:14px}
+.sum{margin-top:6px;font-size:14.5px}
+.ent{display:grid;grid-template-columns:170px 1fr;gap:6px 14px;padding:10px 0;border-top:1px solid var(--line)}
+.ent:first-of-type{border-top:0}
+.rn{font-weight:700}
+.rn a{color:var(--accent);text-decoration:none;font-size:12.5px;font-weight:500;display:block}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;margin-left:6px}
+.pill.g{background:var(--good-bg);color:var(--good)} .pill.w{background:var(--warn-bg);color:var(--warn)}
+.pill.i{background:var(--info-bg);color:var(--info)} .pill.b{background:var(--bad-bg);color:var(--bad)}
+.meta{color:var(--muted);font-size:12.5px;margin-top:3px}
+.x{font-size:13px;margin-top:3px}
+.miss{color:var(--muted);font-size:13px;line-height:1.9}
+.risk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.risk div{background:var(--panel2);border-radius:10px;padding:8px 10px}
+.risk b{display:block;font-size:17px}
+.risk span{color:var(--muted);font-size:12px}
+.bad{color:var(--bad)} .good{color:var(--good)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12.5px}
+td.s a{font-weight:700;color:var(--accent);text-decoration:none;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:3px 10px;font-size:12.5px;cursor:pointer;color:var(--text)}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+@media (max-width:600px){ .ent{grid-template-columns:1fr} .risk{grid-template-columns:repeat(2,1fr)} .hide-m{display:none} }
+</style>
+<script>
+/* أعلام الدول: ويندوز (كروم/إيدج) يعرض العلم حرفين مثل «US» ← خط أعلام Twemoji (CC-BY 4.0، country-flag-emoji-polyfill)
+   يتحمّل بس على الأجهزة اللي ما تعرض الأعلام. الملف في assets/ والاحتياط من jsDelivr. */
+(function(){try{
+  var F='"Twemoji Mozilla","Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji","EmojiOne Color","Android Emoji",sans-serif';
+  function px(t,s,c){t.clearRect(0,0,100,100);t.fillStyle=c;t.fillText(s,0,0);return t.getImageData(0,0,1,1).data.join(",");}
+  function ok(s){var c=document.createElement("canvas");c.width=c.height=1;var t=c.getContext("2d",{willReadFrequently:true});
+    t.textBaseline="top";t.font="100px "+F;t.scale(.01,.01);var w=px(t,s,"#fff"),b=px(t,s,"#000");return b===w&&b.indexOf("0,0,0,")!==0;}
+  if(window.FORCE_FLAG_FONT||(ok("\uD83D\uDE0A")&&!ok("\uD83C\uDDE8\uD83C\uDDED"))){
+    var p="../",st=document.createElement("style");
+    st.textContent='@font-face{font-family:"Twemoji Country Flags";unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F;'+
+      'src:url("'+p+'assets/TwemojiCountryFlags.woff2") format("woff2"),url("https://cdn.jsdelivr.net/npm/country-flag-emoji-polyfill@0.1.10/dist/TwemojiCountryFlags.woff2") format("woff2");font-display:swap}';
+    document.head.appendChild(st);
+  }
+}catch(e){}})();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>🔎 البحث في كل الرادارات</h1><div class="sub" id="meta"></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <a class="btn primary" href="../ready/" style="text-decoration:none">🎯 الجاهزة</a>
+      <a class="btn" href="../" style="text-decoration:none">📡 فيصل المطوّر</a>
+      <a class="btn" href="../original/" style="text-decoration:none">📜 فيصل الأصلي</a>
+      <a class="btn" href="../abdullah/" style="text-decoration:none">🌊 عبدالله</a>
+      <a class="btn" href="../insiders/" style="text-decoration:none">🟢 المطّلعين</a>
+      <a class="btn" href="../accumulation/" style="text-decoration:none">🔍 التجميع</a>
+      <a class="btn" href="../afterhours/" style="text-decoration:none">🌙 الأفتر</a>
+      <a class="btn" href="../schools/" style="text-decoration:none">🧭 المدارس</a>
+      <a class="btn" href="../hunt/" style="text-decoration:none">🏹 الصيد</a>
+      <a class="btn" href="../revsplit/" style="text-decoration:none">🔄 التقسيم</a>
+      <a class="btn" href="../rahib/" style="text-decoration:none">🔥 الرهيب</a>
+      <a class="btn" href="../highrisk/" style="text-decoration:none">🧨 عالي مخاطرة</a>
+      <a class="btn" href="../delisting/" style="text-decoration:none">⛔ الشطب</a>
+      <a class="btn" href="../zero/" style="text-decoration:none">0️⃣ المصفّر</a>
+      <a class="btn" href="../market/" style="text-decoration:none">🕘 الماركت</a>
+      <a class="btn" href="../abubadr/" style="text-decoration:none">🎙 أبو بدر</a>
+      <a class="btn" href="../almasi/" style="text-decoration:none">💎 الماسي</a>
+      <a class="btn" href="../search/" style="text-decoration:none">🔎 البحث</a>
+      <a class="btn" href="../irtikaz/" style="text-decoration:none">⚓ الارتكاز</a>
+      <a class="btn" href="../watch/" style="text-decoration:none">👁 المراقبة</a>
+      <a class="btn" href="../weekly/" style="text-decoration:none">📅 الأسبوع</a>
+      <a class="btn" href="../runners/" style="text-decoration:none">🚀 الطيارات</a>
+      <a class="btn" href="../track/" style="text-decoration:none">📈 السجل</a>
+      <a class="btn primary" id="ghrun" style="display:none;text-decoration:none" target="_blank" rel="noopener">🔄 تحديث الآن</a>
+      <button class="btn" id="theme">🌓</button>
+    </div>
+  </header>
+  <div class="card">
+    <div class="sbox"><input id="q" type="text" placeholder="اكتب رمز السهم… مثل NUWE" autocomplete="off" autocapitalize="characters" spellcheck="false" list="syms" enterkeyhint="search"><button class="btn primary" id="go">بحث</button></div>
+    <datalist id="syms"></datalist>
+    <div class="sub" id="cov"></div>
+  </div>
+  <div id="res"></div>
+  <div class="card" id="multi"></div>
+  <div class="note">⚠ هذي الصفحة تجمع نتائج نفس المسح من كل الرادارات — ما تغيّر شي فيها. وجود السهم برادار مو توصية شراء، ومو موجود ما يعني إنه سيئ (كل رادار له مجال وفلاتر). ليس توصية شراء أو بيع.</div>
+</div>
+<script>
+const DATA = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+try{ const t = localStorage.getItem("fr-theme"); if(t) document.documentElement.dataset.theme = t; }catch(e){}
+$("#theme").onclick = () => { const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const nx = cur === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = nx; try{ localStorage.setItem("fr-theme", nx); }catch(e){} };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = v => v == null ? "-" : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 1 ? (+v).toFixed(2) : (+v).toFixed(3));
+if (!DATA) { $("#res").innerHTML = '<div class="card">ما فيه بيانات (تشغيل تجريبي).</div>'; }
+else {
+  if (DATA.actions_url){ const g = $("#ghrun"); if (g){ g.href = DATA.actions_url; g.style.display = ""; } }
+  $("#meta").textContent = "آخر تحديث: " + DATA.generated_at + " · يجمع نتائج نفس المسح من كل الرادارات";
+  const R = {}; DATA.radars.forEach(r => R[r.k] = r);
+  const ok = DATA.radars.filter(r => r.ok), bad = DATA.radars.filter(r => !r.ok);
+  $("#cov").innerHTML = `يبحث في <b>${ok.length}</b> رادار (${Object.keys(DATA.idx).length} سهم ظاهر فيها)` +
+    (Object.keys(DATA.hr).length ? ` · + خطر النزيف لـ <b>${Object.keys(DATA.hr).length.toLocaleString("en")}</b> سهم أمريكي` : "") +
+    (bad.length ? `<br><span class="bad">ما انقرا هالمرة: ${bad.map(r => esc(r.name)).join("، ")}</span>` : "");
+  $("#syms").innerHTML = Object.keys(DATA.idx).sort().map(s => `<option value="${s}">`).join("");
+  const live = e => e.kind !== "excluded" && e.k !== "track";
+  function riskBox(sym){
+    const h = DATA.hr[sym]; if (!h) return "";
+    const [close, pb, dd, nep, dv] = h;
+    const pbt = pb == null ? "-" : Math.round(pb*100) + "%";
+    const pbc = pb == null ? "" : pb >= .40 ? "bad" : pb >= .25 ? "bad" : pb < .06 ? "good" : "";
+    const pbw = pb == null ? "" : pb >= .40 ? "عالي جداً" : pb >= .25 ? "عالي" : pb < .06 ? "منخفض" : "عادي (المعتاد ~12%)";
+    return `<div class="card"><b>🩸 خطر السهم (لكل الأسهم، من حساب عالي مخاطرة — آخر جلسة ${esc(DATA.hr_date || "")})</b>
+      <div class="risk">
+        <div><b class="num">${fmt(close)}$</b><span>آخر إغلاق</span></div>
+        <div><b class="num ${pbc}">${pbt}</b><span>خطر النزيف −30% خلال 20 جلسة · ${pbw}</span></div>
+        <div><b class="num">${dd == null ? "-" : Math.round(dd*100) + "%"}</b><span>نزل من قمة السنة</span></div>
+        <div><b class="num">${nep == null ? "-" : nep}</b><span>انفجارات ×2 خلال سنة</span></div>
+      </div><div class="note">السيولة اليومية (متوسط 20 جلسة): <span class="num">${dv == null ? "-" : Math.round(dv).toLocaleString("en")}$</span></div></div>`;
+  }
+  function show(sym){
+    sym = (sym || "").toUpperCase().replace(/[^A-Z0-9.\-]/g, "");
+    if (!sym){ $("#res").innerHTML = ""; return; }
+    try{ history.replaceState(null, "", "#" + sym); }catch(e){}
+    const v = DATA.idx[sym], h = DATA.hr[sym];
+    if (!v){
+      $("#res").innerHTML = `<div class="card"><div class="hd"><span class="sym ltr">${esc(sym)}</span><span class="nm">${esc(h && h[5] || "")}</span></div>
+        <div class="sum">❌ <b>مو موجود بأي رادار</b> بهالمسح.</div>
+        <div class="note">${h ? "السهم موجود بالسوق بس ما انطبقت عليه شروط أي رادار (أو انفلتر بالسعر/الفوليوم/الشورت/HRT قبل ما يوصل)." : "الرمز ما لقيناه حتى بقائمة الأسهم الأمريكية النشطة — تأكد من الكتابة."}</div></div>` + riskBox(sym);
+      return;
+    }
+    const L = v.e.filter(live), ex = v.e.filter(e => e.kind === "excluded"), tr = v.e.filter(e => e.k === "track");
+    const inK = new Set(v.e.map(e => e.k));
+    const missing = DATA.radars.filter(r => r.ok && !inK.has(r.k) && r.k !== "track");
+    const ent = e => { const r = R[e.k] || {name: e.k, url: "#"};
+      const pos = e.r && e.of ? `ترتيبه ${e.r} من ${e.of}` : "";
+      return `<div class="ent"><div class="rn">${esc(r.name)}<a href="${r.url}${e.k === "track" ? "" : ""}">افتح الرادار ←</a></div>
+        <div><span class="pill ${e.t}">${esc(e.l)}</span><span class="meta">${esc(e.sec)}</span>
+        <div class="meta">${[e.s != null ? (e.k === "track" ? "العائد الحين " + e.s + "%" : e.k === "weekly" ? "الاحتمال " + e.s + "%" : "النقاط " + e.s) : "",
+          e.p != null ? "السعر " + fmt(e.p) + "$" : "", pos].filter(Boolean).join(" · ")}</div>
+        ${e.x ? `<div class="x">${esc(e.x)}</div>` : ""}</div></div>`; };
+    const best = L.filter(e => e.t === "g").length, near = L.filter(e => e.t === "w").length;
+    $("#res").innerHTML = `<div class="card"><div class="hd"><span class="sym ltr">${esc(sym)}</span>${v.f ? `<span>${v.f}</span>` : ""}<span class="nm">${esc(v.n || (h && h[5]) || "")}</span></div>
+      <div class="sum">موجود في <b>${new Set(L.map(e => e.k)).size}</b> رادار${best ? ` · <span class="good">${best} بحالة قوية</span>` : ""}${near ? ` · ${near} قريب` : ""}${ex.length ? ` · <span class="bad">مستبعد من ${ex.length}</span>` : ""}${tr.length ? ` · 📈 له ${tr.length} توصية بالسجل` : ""}</div></div>
+      ${L.length ? `<div class="card"><b>📡 الرادارات اللي فيها السهم</b>${L.map(ent).join("")}</div>` : ""}
+      ${ex.length ? `<div class="card" style="border-color:var(--bad)"><b>⛔ مستبعد من</b>${ex.map(ent).join("")}</div>` : ""}
+      ${tr.length ? `<div class="card"><b>📈 بالسجل (المفتوحة + آخر 60 يوم)</b>${tr.map(ent).join("")}</div>` : ""}
+      ${riskBox(sym)}
+      <div class="card"><b>مو موجود في</b><div class="miss">${missing.map(r => esc(r.name)).join(" · ") || "-"}</div></div>`;
+  }
+  // أكثر الأسهم ظهوراً
+  const rows = Object.entries(DATA.idx).map(([s, v]) => { const L = v.e.filter(live); return [s, v, new Set(L.map(e => e.k)).size, L.filter(e => e.t === "g").length]; })
+    .filter(x => x[2] >= 2).sort((a, b) => b[2] - a[2] || b[3] - a[3]).slice(0, 40);
+  $("#multi").innerHTML = `<b>🔁 الأسهم اللي طالعة بأكثر من رادار</b><div class="note" style="margin-top:2px">اضغط الرمز يطلع لك وضعه</div>
+    <table><thead><tr><th>السهم</th><th>عدد الرادارات</th><th class="hide-m">الحالة بكل رادار</th></tr></thead><tbody>` +
+    rows.map(([s, v, n]) => `<tr><td class="s"><a data-s="${s}" class="ltr">${s}</a> ${v.f || ""}</td><td class="num">${n}</td>
+      <td class="hide-m">${v.e.filter(live).map(e => `<span class="pill ${e.t}" style="font-size:11.5px;margin:1px">${esc((R[e.k]||{}).name || e.k)}: ${esc(e.l)}</span>`).join("")}</td></tr>`).join("") +
+    `</tbody></table>` + (rows.length ? "" : '<div class="note">ولا سهم بأكثر من رادار هالمرة.</div>');
+  document.addEventListener("click", ev => { const a = ev.target.closest("a[data-s]"); if (a){ ev.preventDefault(); $("#q").value = a.dataset.s; show(a.dataset.s); scrollTo({top: 0, behavior: "smooth"}); } });
+  $("#go").onclick = () => show($("#q").value);
+  $("#q").addEventListener("keydown", ev => { if (ev.key === "Enter") show($("#q").value); });
+  $("#q").addEventListener("change", () => { if (DATA.idx[$("#q").value.toUpperCase()]) show($("#q").value); });
+  const h0 = decodeURIComponent(location.hash.slice(1)); if (h0){ $("#q").value = h0; show(h0); }
+}
+</script>
+</body>
+</html>

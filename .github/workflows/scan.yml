@@ -145,6 +145,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
 
+      - name: البحث في كل الرادارات (يجمع نتائج نفس المسح — صامت)
+        run: python search_radar/search_scanner.py --out site/search/index.html || echo "صفحة البحث تعطلت — نكمل"
+        continue-on-error: true
+        timeout-minutes: 5
+
       - name: متابعة التوصيات + تيليجرام
         run: python tracker.py
 
@@ -212,6 +217,9 @@ jobs:
           fi
           if [ -f site/almasi/index.html ]; then
             npx --yes staticrypt@3.5.4 site/almasi/index.html "${OPTS[@]}" --template-title "💎 الرادار الماسي" -d site/almasi
+          fi
+          if [ -f site/search/index.html ]; then
+            npx --yes staticrypt@3.5.4 site/search/index.html "${OPTS[@]}" --template-title "🔎 البحث في الرادارات" -d site/search
           fi
           if [ -f site/weekly/index.html ]; then
             npx --yes staticrypt@3.5.4 site/weekly/index.html "${OPTS[@]}" --template-title "📅 قائمة الأسبوع" -d site/weekly
