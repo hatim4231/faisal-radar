@@ -1709,6 +1709,45 @@
    "r10": "fail",
    "r15": "fail",
    "result": "stop"
+  },
+  {
+   "symbol": "CMRC",
+   "D": "2026-12-23",
+   "close": 3.24,
+   "ah_high": 4.15,
+   "ah_last": 4.07,
+   "ah_vwap": 3.99,
+   "jump_pct": 28.1,
+   "hold_pct": 91,
+   "ah_vol": 711114,
+   "rth_vol": 233411,
+   "limit": 3.99,
+   "name": "Commerce.com, Inc. - Series 1",
+   "price": 4.07,
+   "float": 57932607,
+   "short": 7200000,
+   "short_src": "المتاح للاقتراض (IB)",
+   "flags": [
+    "الشورت 7,200,000 فوق 50,000",
+    "⛔ HRT من الملاك (2026-09-30)"
+   ],
+   "news": [],
+   "country": "United States",
+   "flag": "🇺🇸",
+   "country_ar": "أمريكا",
+   "hrt": {
+    "shares": 341921,
+    "name13f": "COMMERCE BANCSHARES INC",
+    "period": "2026-09-30",
+    "filed": "2026-11-13"
+   },
+   "tags": [],
+   "dilution_level": "none",
+   "eligible": false,
+   "t1": 4.389,
+   "t2": 4.5885,
+   "stop": 3.591,
+   "pm_min_vol": 49777
   }
  ],
  "fire_sent": [
