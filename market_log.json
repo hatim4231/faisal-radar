@@ -125,7 +125,10 @@
    "target": 2.5127,
    "stop": 1.6,
    "tested": false,
-   "jump_pct": 40.4
+   "jump_pct": 40.4,
+   "res": "flat",
+   "ret_pct": -7.1,
+   "max_pct": 6.5
   },
   {
    "symbol": "VRAX",
