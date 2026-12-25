@@ -162,6 +162,16 @@
    "stop": 1.56,
    "tested": false,
    "jump_pct": 16.3
+  },
+  {
+   "symbol": "FBLG",
+   "D": "2026-12-23",
+   "N": "2026-12-24",
+   "entry": 0.0351,
+   "target": 0.0421,
+   "stop": 0.0285,
+   "tested": true,
+   "jump_pct": 85.1
   }
  ]
 }
