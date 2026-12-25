@@ -1747,7 +1747,11 @@
    "t1": 4.389,
    "t2": 4.5885,
    "stop": 3.591,
-   "pm_min_vol": 49777
+   "pm_min_vol": 49777,
+   "N": "2026-12-24",
+   "pm_high_pct": 1.7,
+   "close_next_pct": 1.0,
+   "result": "nofill"
   }
  ],
  "fire_sent": [

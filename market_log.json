@@ -138,7 +138,10 @@
    "target": 0.5392,
    "stop": 0.37,
    "tested": false,
-   "jump_pct": 46.0
+   "jump_pct": 46.0,
+   "res": "target",
+   "ret_pct": 20.0,
+   "max_pct": 54.7
   },
   {
    "symbol": "CMRC",
