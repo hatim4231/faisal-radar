@@ -151,7 +151,10 @@
    "target": 4.926,
    "stop": 3.49,
    "tested": true,
-   "jump_pct": 28.1
+   "jump_pct": 28.1,
+   "res": "flat",
+   "ret_pct": 0.1,
+   "max_pct": 2.3
   },
   {
    "symbol": "JDZG",
@@ -161,7 +164,10 @@
    "target": 2.352,
    "stop": 1.56,
    "tested": false,
-   "jump_pct": 16.3
+   "jump_pct": 16.3,
+   "res": "flat",
+   "ret_pct": -5.1,
+   "max_pct": 3.6
   },
   {
    "symbol": "FBLG",
@@ -171,7 +177,10 @@
    "target": 0.0421,
    "stop": 0.0285,
    "tested": true,
-   "jump_pct": 85.1
+   "jump_pct": 85.1,
+   "res": "flat",
+   "ret_pct": -12.5,
+   "max_pct": 14.0
   }
  ]
 }
