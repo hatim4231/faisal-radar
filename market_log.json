@@ -181,6 +181,16 @@
    "res": "flat",
    "ret_pct": -12.5,
    "max_pct": 14.0
+  },
+  {
+   "symbol": "SGLY",
+   "D": "2026-12-29",
+   "N": "2026-12-30",
+   "entry": 8.55,
+   "target": 10.26,
+   "stop": 7.21,
+   "tested": false,
+   "jump_pct": 30.1
   }
  ]
 }
