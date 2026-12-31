@@ -191,6 +191,16 @@
    "stop": 7.21,
    "tested": false,
    "jump_pct": 30.1
+  },
+  {
+   "symbol": "VIVK",
+   "D": "2026-12-30",
+   "N": "2026-12-31",
+   "entry": 1.09,
+   "target": 1.308,
+   "stop": 0.675,
+   "tested": false,
+   "jump_pct": 43.7
   }
  ]
 }
