@@ -190,7 +190,10 @@
    "target": 10.26,
    "stop": 7.21,
    "tested": false,
-   "jump_pct": 30.1
+   "jump_pct": 30.1,
+   "res": "stop",
+   "ret_pct": -15.7,
+   "max_pct": 10.5
   },
   {
    "symbol": "VIVK",
